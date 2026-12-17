@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 2: Komponen Biotik dan Abiotik serta Perannya dalam Ekosistem — BIOLOGI</title>
+<meta name="description" content="Materi Pertemuan 2 Buku BIOLOGI: Peran komponen biotik (produsen, konsumen, dekomposer) dan abiotik (cahaya, air, suhu, tanah, udara) dalam ekosistem, hukum toleransi Shelford, hukum minimum Liebig, adaptasi organisme, serta uji formatif interaktif.">
+<style>
+  :root{
+    --hijau-gelap:#14532d; --hijau:#16a34a; --hijau-muda:#dcfce7; --krem:#f0fdf4;
+    --teks:#1f2937; --abu:#6b7280; --kuning:#fef3c7; --coklat:#92400e;
+    --biru:#e0f2fe; --biru-tks:#075985; --ungu:#f3e8ff; --ungu-tks:#6b21a8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}
+  html{scroll-behavior:smooth}
+  body{color:var(--teks);background:var(--krem);line-height:1.7}
+  a{text-decoration:none}
+  .container{width:min(980px,94%);margin:0 auto}
+
+  nav{position:sticky;top:0;z-index:50;background:rgba(20,83,45,.97);backdrop-filter:blur(6px)}
+  nav .container{display:flex;justify-content:space-between;align-items:center;padding:13px 0;flex-wrap:wrap;gap:8px}
+  .logo{color:#fff;font-weight:800;font-size:1.05rem}
+  .logo span{color:#86efac}
+  nav ul{display:flex;gap:18px;list-style:none;flex-wrap:wrap}
+  nav ul a{color:#d1fae5;font-size:.88rem;font-weight:600;transition:.2s}
+  nav ul a:hover{color:#fff}
+
+  header.bab{background:linear-gradient(135deg,#14532d,#166534 60%,#15803d);color:#fff;padding:64px 0 56px;text-align:center}
+  header.bab .label{display:inline-block;background:rgba(134,239,172,.2);border:1px solid rgba(134,239,172,.6);color:#bbf7d0;padding:5px 18px;border-radius:999px;font-weight:700;font-size:.85rem;margin-bottom:16px}
+  header.bab h1{font-size:clamp(1.6rem,4vw,2.5rem);margin-bottom:12px;line-height:1.25}
+  header.bab p{color:#dcfce7;max-width:680px;margin:0 auto 26px}
+  .btn{display:inline-block;padding:12px 24px;border-radius:10px;font-weight:700;transition:.25s;margin:5px}
+  .btn-primary{background:#86efac;color:#14532d}
+  .btn-primary:hover{background:#bbf7d0;transform:translateY(-2px)}
+  .btn-outline{border:2px solid #86efac;color:#86efac}
+  .btn-outline:hover{background:#86efac;color:#14532d}
+  .btn-kecil{padding:9px 18px;font-size:.85rem}
+
+  main{padding:48px 0}
+  .section{background:#fff;border-radius:14px;padding:34px;margin-bottom:30px;box-shadow:0 6px 20px rgba(20,83,45,.07)}
+  .section h2{color:var(--hijau-gelap);font-size:1.5rem;margin-bottom:16px;padding-bottom:10px;border-bottom:3px solid var(--hijau)}
+  .section h3{color:var(--hijau);font-size:1.15rem;margin:22px 0 10px}
+  .section h4{color:var(--hijau-gelap);font-size:1.02rem;margin:18px 0 8px}
+  .section p{margin-bottom:12px;text-align:justify}
+  .section ul,.section ol{margin:0 0 14px 26px}
+  .section li{margin-bottom:6px}
+  .section strong{color:var(--hijau-gelap)}
+
+  .box{border-radius:12px;padding:20px 22px;margin:18px 0;border-left:6px solid}
+  .box .judul{font-weight:800;margin-bottom:8px}
+  .box-konsep{background:var(--hijau-muda);border-color:var(--hijau)}
+  .box-kasus{background:var(--biru);border-color:var(--biru-tks)}
+  .box-kasus .judul{color:var(--biru-tks)}
+  .box-refleksi{background:var(--ungu);border-color:var(--ungu-tks)}
+  .box-refleksi .judul{color:var(--ungu-tks)}
+  .box-dalil{background:#ecfdf5;border:1px solid #059669;border-left:6px solid #059669}
+  .box-dalil .judul{color:#047857}
+  .box-dalil .arab{font-size:1.35rem;text-align:right;direction:rtl;font-family:'Traditional Arabic','Scheherazade New',serif;line-height:2;margin:8px 0;color:#065f46}
+  .box-dalil .terjemah{font-style:italic;color:#374151}
+  .box-dalil .sumber{font-size:.85rem;color:var(--abu);margin-top:6px}
+  .box-tips{background:#fefce8;border-color:#eab308}
+  .box-tips .judul{color:#a16207}
+  .box-waspada{background:#fef2f2;border-color:#dc2626}
+  .box-waspada .judul{color:#b91c1c}
+  .box-video{background:#111827;color:#e5e7eb;text-align:center;padding:26px}
+  .box-video .judul{color:#fbbf24}
+  .box-video small{color:#9ca3af}
+
+  .tabel-wrap{overflow-x:auto;margin:16px 0}
+  table{width:100%;border-collapse:collapse;font-size:.92rem;background:#fff}
+  th{background:var(--hijau-gelap);color:#fff;padding:11px 12px;text-align:left}
+  td{padding:10px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top}
+  tr:nth-child(even) td{background:#f8fafc}
+  table.kunci td:first-child{font-weight:700;color:var(--hijau-gelap)}
+
+  .uji{background:#fff;border-radius:14px;padding:34px;box-shadow:0 6px 20px rgba(20,83,45,.1);border-top:6px solid var(--hijau-gelap)}
+  .uji h2{color:var(--hijau-gelap);text-align:center;font-size:1.5rem;margin-bottom:6px}
+  .uji .sub{text-align:center;color:var(--abu);font-size:.9rem;margin-bottom:22px}
+  .fieldset{border:2px solid var(--hijau-muda);border-radius:12px;padding:20px;margin-bottom:22px}
+  .fieldset legend{font-weight:800;color:var(--hijau-gelap);padding:0 10px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font-weight:600;font-size:.9rem;margin-bottom:5px;color:#374151}
+  input[type=text],input[type=date],select,textarea{width:100%;padding:11px 13px;border:1.5px solid #d1d5db;border-radius:8px;font-size:.95rem;font-family:inherit;background:#fff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--hijau);box-shadow:0 0 0 3px rgba(22,163,74,.15)}
+  textarea{min-height:90px;resize:vertical}
+  .soal{margin-bottom:20px;padding-bottom:14px;border-bottom:1px dashed #e5e7eb}
+  .soal p.tanya{font-weight:600;margin-bottom:10px}
+  .opsi{display:block;margin-bottom:7px;padding:9px 13px;border:1.5px solid #e5e7eb;border-radius:8px;cursor:pointer;transition:.15s;font-size:.93rem}
+  .opsi:hover{border-color:var(--hijau);background:var(--krem)}
+  .opsi input{margin-right:10px;accent-color:var(--hijau)}
+  .opsi.terpilih{border-color:var(--hijau);background:var(--hijau-muda)}
+  .wajib{color:#dc2626}
+  .peringatan{display:none;background:#fef2f2;border:1.5px solid #fca5a5;color:#b91c1c;padding:14px 18px;border-radius:10px;margin-bottom:18px;font-weight:600}
+  .hasil{display:none;background:var(--hijau-muda);border:2px solid var(--hijau);border-radius:12px;padding:24px;margin:20px 0;text-align:center}
+  .hasil .angka{font-size:3rem;font-weight:800;color:var(--hijau-gelap)}
+  .hasil .rincian{color:#374151;margin:8px 0}
+  .hasil .predikat{display:inline-block;background:var(--hijau-gelap);color:#fff;padding:6px 20px;border-radius:999px;font-weight:700;margin-top:8px}
+  .hasil .feedback{text-align:left;margin-top:16px;font-size:.9rem;background:#fff;border-radius:10px;padding:16px}
+  .aksi{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
+  .aksi .btn{margin:0;font-size:.9rem}
+  .btn-kirim{background:var(--hijau-gelap);color:#fff}
+  .btn-kirim:hover{background:#166534}
+  .btn-hijau{background:var(--hijau);color:#fff}
+  .btn-hijau:hover{background:#15803d}
+  .btn-abu{background:#e5e7eb;color:#374151}
+  .btn-merah{background:#fff;border:2px solid #dc2626;color:#dc2626}
+  .btn-merah:hover{background:#dc2626;color:#fff}
+  .status-kirim{display:none;margin-top:14px;padding:12px 16px;border-radius:10px;font-weight:600;text-align:center}
+  .sukses{background:#dcfce7;color:#166534;border:1.5px solid #86efac}
+  .gagal{background:#fef2f2;color:#b91c1c;border:1.5px solid #fca5a5}
+
+  .footnav{text-align:center;margin:34px 0;font-size:.95rem}
+  .footnav a{color:var(--hijau-gelap);font-weight:700}
+  .footnav a:hover{text-decoration:underline}
+
+  footer.site{background:#0f2e1c;color:#9ca3af;text-align:center;padding:28px 0;font-size:.85rem}
+  footer.site a{color:#86efac}
+
+  @media(max-width:700px){.grid2{grid-template-columns:1fr}}
+  @media print{
+    nav,.btn,header.bab .aksi-top,.footnav,.aksi,.status-kirim,.peringatan{display:none!important}
+    .section,.uji{box-shadow:none;border:1px solid #ddd}
+    body{background:#fff}
+  }
+</style>
+</head>
+<body id="top">
+
+<nav>
+  <div class="container">
+    <div class="logo">🌿 BIOLOGI <span>— SMA IT ABI CENTER</span></div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+      <li><a href="respon-pembaca.html" target="_blank">Respon Pembaca</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="bab">
+  <div class="container">
+    <span class="label">📘 BAB 1 • Pertemuan 2 dari 18</span>
+    <h1>Komponen Biotik dan Abiotik serta Perannya dalam Ekosistem</h1>
+    <p>Mendalami peran ekologis produsen, konsumen, dekomposer, dan detritivor; pengaruh faktor abiotik (cahaya, air, suhu, tanah, udara); hukum toleransi Shelford, hukum minimum Liebig, serta adaptasi organisme — dilengkapi perspektif Al-Qur'an dan Hadits tentang rezeki dan kelestarian alam.</p>
+    <div class="aksi-top">
+      <a class="btn btn-outline btn-kecil" href="1.html">← Pertemuan 1</a>
+      <a class="btn btn-primary btn-kecil" href="#sub1">📖 Mulai Membaca</a>
+      <a class="btn btn-outline btn-kecil" href="3.html">Pertemuan 3 →</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="container">
+
+  <!-- PENDAHULUAN -->
+  <div class="section">
+    <h2>Pendahuluan</h2>
+    <p>Pada Pertemuan 1, kita telah mengenal ekosistem sebagai satu kesatuan fungsional antara makhluk hidup (biotik) dan lingkungannya (abiotik). Namun, mengetahui <em>"apa saja"</em> komponen ekosistem belum cukup — kita perlu memahami <em>"bagaimana"</em> masing-masing komponen itu berperan, saling memengaruhi, dan menjaga keseimbangan kehidupan. Itulah fokus Pertemuan 2.</p>
+    <p>Setiap organisme menempati <strong>relung ekologi (niche)</strong> — bukan sekadar "alamat" (habitat), melainkan "pekerjaan" dalam ekosistem. Produsen mengubah energi matahari menjadi makanan; konsumen memindahkan energi itu melalui rantai makanan; dekomposer menguraikan sisa kehidupan menjadi hara yang siap digunakan kembali. Tanpa salah satu dari mereka, ekosistem akan runtuh.</p>
+    <p>Di sisi lain, faktor abiotik — cahaya, air, suhu, tanah, udara, kelembapan, salinitas, pH — bekerja sebagai <strong>"wasit tak kasat mata"</strong> yang menentukan siapa yang boleh hidup, di mana, dan seberapa banyak. Hukum Toleransi Shelford (1913) dan Hukum Minimum Liebig (1840) menjadi dua prinsip kunci yang menjelaskan bagaimana faktor abiotik membatasi kehidupan.</p>
+    <p>Pertemuan ini menjadi jembatan penting menuju materi selanjutnya: tingkatan organisasi kehidupan (Pertemuan 3), interaksi antarorganisme (Pertemuan 4–5), aliran energi (Pertemuan 6), dan daur biogeokimia (Pertemuan 7).</p>
+
+    <div class="box box-video">
+      <div class="judul">🎬 Video: Peran Setiap Komponen dalam Ekosistem</div>
+      <p>Saksikan bagaimana produsen, konsumen, dan dekomposer bekerja sama dalam satu ekosistem, serta bagaimana faktor abiotik memengaruhi distribusi organisme.</p>
+      <small>Sumber: Youtube / Kanal Pendidikan Biologi</small>
+    </div>
+
+    <div class="box box-konsep">
+      <div class="judul">🔑 Konsep Kunci</div>
+      <p><strong>Relung Ekologi (Niche):</strong> peran fungsional organisme dalam ekosistem — bukan hanya "di mana ia hidup", tetapi "apa yang ia lakukan".</p>
+      <p><strong>Hukum Toleransi Shelford:</strong> setiap organisme memiliki batas minimum–optimum–maksimum terhadap setiap faktor abiotik.</p>
+      <p><strong>Hukum Minimum Liebig:</strong> pertumbuhan organisme dibatasi oleh faktor esensial yang berada dalam jumlah paling sedikit (faktor pembatas).</p>
+      <p><strong>Adaptasi:</strong> penyesuaian morfologi, fisiologi, atau perilaku organisme terhadap lingkungannya.</p>
+      <p><strong>Bioindikator:</strong> organisme yang keberadaannya mencerminkan kualitas lingkungan.</p>
+    </div>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 1: Terumbu Karang sebagai Bioindikator Kesehatan Laut</div>
+      <p>Di perairan Kepulauan Seribu, terumbu karang yang seharusnya berwarna-warni mulai memutih (<em>coral bleaching</em>). Penelitian menunjukkan suhu permukaan laut naik 1,5°C di atas normal selama 3 bulan berturut-turut akibat El Niño. Zooxanthellae — alga simbiotik yang memberi warna dan nutrisi pada karang — keluar dari jaringan karang, sehingga karang memutih dan akhirnya mati.</p>
+      <p><strong>Pembelajaran:</strong> karang adalah <em>bioindikator</em> sensitif. Perubahan satu faktor abiotik (suhu) langsung merambat ke komponen biotik (zooxanthellae → karang → ikan → nelayan). Ini membuktikan betapa rapuhnya interaksi biotik-abiotik.</p>
+    </div>
+
+    <div class="box box-refleksi">
+      <div class="judul">💭 Refleksi & Tadabbur: Setiap Makhluk Punya Peran dan Rezeki</div>
+      <p>Al-Qur'an menegaskan bahwa Allah tidak hanya menciptakan makhluk, tetapi juga menjamin rezeki dan peran masing-masing. Dalam QS. Al-Hud [11]: 6, Allah berfirman: <em>"Dan tidak ada suatu binatang melata pun di bumi melainkan Allah-lah yang memberi rezekinya."</em> Memahami peran ekologis tiap komponen adalah bentuk syukur atas keteraturan ciptaan-Nya — sekaligus tanggung jawab kita sebagai khalifah untuk tidak mengganggu keseimbangan itu.</p>
+    </div>
+  </div>
+
+  <!-- 1.1 -->
+  <div class="section" id="sub1">
+    <h2>1.1 Komponen Biotik dan Peran Ekologisnya</h2>
+    <p>Komponen biotik adalah seluruh organisme yang menghuni suatu ekosistem. Berdasarkan cara memperoleh energi dan perannya, komponen biotik dibagi menjadi empat kelompok fungsional utama.</p>
+
+    <h3>1.1.1 Produsen (Organisme Autotrof)</h3>
+    <p><strong>Produsen</strong> adalah organisme yang mampu menyusun bahan organik dari bahan anorganik. Mereka adalah <strong>"pintu masuk energi"</strong> ke dalam ekosistem. Ada dua jalur produksi:</p>
+    <ul>
+      <li><strong>Fotoautotrof:</strong> menggunakan energi cahaya (fotosintesis). Contoh: tumbuhan hijau, alga, fitoplankton, cyanobacteria. Reaksi umum: 6CO₂ + 6H₂O + cahaya → C₆H₁₂O₆ + 6O₂.</li>
+      <li><strong>Kemoautotrof:</strong> menggunakan energi dari reaksi kimia anorganik (kemosintesis). Contoh: bakteri sulfur (<em>Beggiatoa</em>), bakteri nitrifikasi (<em>Nitrosomonas</em>, <em>Nitrobacter</em>), bakteri besi, bakteri metanogen di ventilasi hidrotermal dasar laut.</li>
+    </ul>
+    <p>Di ekosistem darat, produsen didominasi tumbuhan hijau. Di ekosistem perairan, produsen utama adalah fitoplankton (<em>diatom</em>, <em>dinoflagellata</em>) yang menghasilkan lebih dari 50% oksigen atmosfer Bumi.</p>
+
+    <h3>1.1.2 Konsumen (Organisme Heterotrof)</h3>
+    <p><strong>Konsumen</strong> memperoleh energi dengan memakan organisme lain. Berdasarkan jenis makanannya:</p>
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Jenis Konsumen</th><th>Sumber Makanan</th><th>Contoh Konkret</th><th>Peran Ekologis</th></tr>
+        <tr><td>Herbivora (Konsumen I)</td><td>Tumbuhan/alga</td><td>Sapi, belalang, zooplankton, ulat, rusa</td><td>Mengendalikan populasi produsen; transfer energi ke tingkat trofik lebih tinggi</td></tr>
+        <tr><td>Karnivora (Konsumen II/III)</td><td>Hewan lain</td><td>Katak, ular, elang, harimau, hiu putih</td><td>Mengendalikan populasi herbivora; seleksi alam</td></tr>
+        <tr><td>Omnivora</td><td>Tumbuhan & hewan</td><td>Manusia, ayam, tikus, beruang, babi hutan</td><td>Fleksibel; dapat menempati beberapa tingkat trofik</td></tr>
+        <tr><td>Detritivor</td><td>Serasah/bahan organik mati</td><td>Cacing tanah, rayap, kutu kayu, kepiting, teripang</td><td>Memecah bahan organik besar menjadi partikel kecil untuk dekomposer</td></tr>
+        <tr><td>Scavenger (Pemakan bangkai)</td><td>Bangkai hewan</td><td>Hyena, burung nasar, kepiting</td><td>Membersihkan ekosistem dari bangkai; mencegah penyebaran penyakit</td></tr>
+      </table>
+    </div>
+
+    <h3>1.1.3 Dekomposer (Pengurai)</h3>
+    <p><strong>Dekomposer</strong> — terutama jamur (fungi) dan bakteri — menguraikan bahan organik mati menjadi zat anorganik (CO₂, H₂O, mineral) yang dapat diserap kembali oleh produsen. Tanpa dekomposer, dunia akan tertimbun bangkai dan serasah; hara tanah akan habis dalam beberapa musim.</p>
+    <ul>
+      <li><strong>Jamur saprofit:</strong> <em>Volvariella volvacea</em> (jamur merang), <em>Auricularia</em> (jamur kuping), <em>Mucor</em>, <em>Rhizopus</em>.</li>
+      <li><strong>Bakteri dekomposer:</strong> <em>Bacillus</em>, <em>Pseudomonas</em>, <em>Actinomycetes</em>.</li>
+    </ul>
+
+    <h3>1.1.4 Peran Ekologis Lain: Bioindikator dan Spesies Kunci</h3>
+    <ul>
+      <li><strong>Bioindikator:</strong> organisme yang sensitif terhadap perubahan lingkungan. Contoh: lumut kerak (lichen) menandakan udara bersih; larva capung menandakan air bersih; cacing <em>Tubifex</em> menandakan air tercemar organik.</li>
+      <li><strong>Spesies kunci (keystone species):</strong> organisme yang perannya tidak sebanding dengan kelimpahannya. Contoh: berang-berang laut mengendalikan populasi bulu babi sehingga hutan rumput laut lestari; serigala di Taman Nasional Yellowstone mengendalikan populasi rusa sehingga vegetasi pulih.</li>
+    </ul>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 2: Ketika Serigala Mengubah Sungai</div>
+      <p>Pada 1995, serigala abu-abu (<em>Canis lupus</em>) reintroduksi ke Taman Nasional Yellowstone, AS, setelah 70 tahun punah lokal. Hasilnya mengejutkan: populasi rusa elk turun → vegetasi tepi sungai (willow, aspen) tumbuh kembali → burung dan berang-berang kembali → bendungan berang-berang memperlambat aliran sungai → erosi berkurang → sungai menjadi lebih stabil dan dalam. Fenomena ini disebut <em>trofik cascade</em>: satu predator puncak mengubah seluruh lanskap ekosistem, bahkan bentuk fisik sungai.</p>
+      <p><strong>Pembelajaran:</strong> peran ekologis satu spesies dapat berdampak sistemik pada seluruh ekosistem — termasuk komponen abiotik.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 1 — Allah Menjamin Rezeki Setiap Makhluk</div>
+      <div class="arab">وَمَا مِنْ دَابَّةٍ فِي الْأَرْضِ إِلَّا عَلَى اللَّهِ رِزْقُهَا وَيَعْلَمُ مُسْتَقَرَّهَا وَمُسْتَوْدَعَهَا ۚ كُلٌّ فِي كِتَابٍ مُبِينٍ</div>
+      <p class="terjemah">"Dan tidak ada suatu binatang melata pun di bumi melainkan Allah-lah yang memberi rezekinya, dan Dia mengetahui tempat tinggalnya dan tempat simpanannya. Semuanya tertulis dalam Kitab yang nyata (Lauh Mahfuzh)." (QS. Hud [11]: 6)</p>
+      <p class="sumber">Ayat ini selaras dengan konsep relung ekologi: setiap makhluk memiliki "tempat" (habitat) dan "peran" (niche) yang telah Allah tentukan, beserta rezeki yang mencukupi.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 2 — Menanam adalah Sedekah yang Terus Mengalir</div>
+      <p class="terjemah" style="font-style:normal">Rasulullah ﷺ bersabda: <em>"Tidaklah seorang muslim menanam tanaman atau menanam pohon, kemudian burung, manusia, atau hewan memakan darinya, melainkan itu menjadi sedekah baginya."</em></p>
+      <p class="sumber">HR. Bukhari no. 2320 dan Muslim no. 1553. Hadits ini menegaskan peran produsen (tumbuhan) sebagai sumber rezeki bagi banyak organisme — sekaligus mendorong kita menjadi "produsen" kebaikan bagi ekosistem.</p>
+    </div>
+  </div>
+
+  <!-- 1.2 -->
+  <div class="section">
+    <h2>1.2 Komponen Abiotik dan Pengaruhnya terhadap Kehidupan</h2>
+    <p>Komponen abiotik adalah faktor fisika-kimia lingkungan yang menentukan <em>distribusi</em>, <em>kelimpahan</em>, dan <strong>adaptasi</strong> organisme. Berikut penjabaran tujuh faktor abiotik utama.</p>
+
+    <h3>1.2.1 Cahaya Matahari</h3>
+    <p>Cahaya adalah sumber energi utama fotosintesis dan pengatur ritme biologis. Pengaruhnya:</p>
+    <ul>
+      <li><strong>Fotosintesis:</strong> intensitas cahaya menentukan laju produksi makanan produsen.</li>
+      <li><strong>Fotoperiodisme:</strong> lama penyinaran memengaruhi pembungaan tumbuhan (tumbuhan hari pendek: krisan; hari panjang: gandum).</li>
+      <li><strong>Ritme sirkadian:</strong> mengatur pola aktivitas hewan (diurnal, nokturnal, krepuskular).</li>
+      <li><strong>Zonasi perairan:</strong> zona fotik (terang, 0–200 m), zona disfotik (remang, 200–1000 m), zona afotik (gelap, >1000 m).</li>
+    </ul>
+
+    <h3>1.2.2 Air</h3>
+    <p>Air adalah pelarut universal, medium reaksi biokimia, dan habitat. Ketersediaan air menentukan tipe bioma: hutan hujan (>2000 mm/th), sabana (1000–2000 mm), gurun (<250 mm). Adaptasi organisme terhadap air:</p>
+    <ul>
+      <li><strong>Xerofit:</strong> tumbuhan gurun (kaktus, lidah buaya) — daun termodifikasi jadi duri, batang menyimpan air, stomata tersembunyi.</li>
+      <li><strong>Hidrofit:</strong> tumbuhan air (teratai, eceng gondok) — daun lebar, rongga udara (aerenkim) untuk mengapung.</li>
+      <li><strong>Halofit:</strong> tumbuhan saline (bakau, <em>Salicornia</em>) — akar napas (pneumatofor), kelenjar garam.</li>
+    </ul>
+
+    <h3>1.2.3 Suhu</h3>
+    <p>Suhu memengaruhi laju metabolisme melalui pengaruhnya pada enzim. Berdasarkan regulasi suhu tubuh:</p>
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Kelompok</th><th>Ciri</th><th>Contoh</th><th>Adaptasi</th></tr>
+        <tr><td>Poikiloterm (ektoterm)</td><td>Suhu tubuh mengikuti lingkungan</td><td>Reptil, amfibi, ikan, serangga</td><td>Berjemur di pagi hari; berlindung di siang terik</td></tr>
+        <tr><td>Homeoterm (endoterm)</td><td>Suhu tubuh relatif konstan</td><td>Burung, mamalia</td><td>Bulu/rambut tebal, lemak subkutan, keringat, menggigil</td></tr>
+      </table>
+    </div>
+    <p><strong>Hukum Q₁₀:</strong> setiap kenaikan suhu 10°C, laju reaksi metabolisme meningkat 2–3 kali (hingga batas toleransi).</p>
+
+    <h3>1.2.4 Tanah (Faktor Edafik)</h3>
+    <p>Tanah menyediakan media tumbuh, hara (N, P, K, Ca, Mg), dan air. Karakteristik tanah yang memengaruhi kehidupan:</p>
+    <ul>
+      <li><strong>Tekstur:</strong> pasir (poros), debu, liat (padat). Tanah lempung ideal untuk pertanian.</li>
+      <li><strong>pH:</strong> memengaruhi ketersediaan hara. pH 6–7 optimal untuk kebanyakan tanaman.</li>
+      <li><strong>Bahan organik:</strong> meningkatkan kesuburan dan kemampuan menahan air.</li>
+      <li><strong>Aerasi:</strong> ketersediaan O₂ untuk respirasi akar dan mikroba tanah.</li>
+    </ul>
+
+    <h3>1.2.5 Udara dan Gas</h3>
+    <ul>
+      <li><strong>Oksigen (O₂):</strong> untuk respirasi aerob. Kadar O₂ terlarut di air menentukan kehidupan akuatik.</li>
+      <li><strong>Karbon dioksida (CO₂):</strong> bahan baku fotosintesis. Kadar CO₂ atmosfer meningkat dari 280 ppm (pra-industri) menjadi 420 ppm (2024) — memicu pemanasan global (Bab 2).</li>
+      <li><strong>Nitrogen (N₂):</strong> 78% atmosfer, namun hanya dapat dimanfaatkan setelah difiksasi oleh bakteri (<em>Rhizobium</em>, <em>Azotobacter</em>) atau petir.</li>
+    </ul>
+
+    <h3>1.2.6 Kelembapan, Salinitas, Tekanan, Arus</h3>
+    <ul>
+      <li><strong>Kelembapan:</strong> memengaruhi laju transpirasi tumbuhan dan aktivitas mikroba.</li>
+      <li><strong>Salinitas:</strong> kadar garam terlarut. Organisme air tawar (0–0,5‰), payau (0,5–30‰), laut (30–35‰). Ikan osmoregulasi berbeda di tiap salinitas.</li>
+      <li><strong>Tekanan:</strong> meningkat 1 atm tiap 10 m kedalaman laut. Organisme laut dalam memiliki tubuh lunak dan enzim tahan tekanan.</li>
+      <li><strong>Arus air & angin:</strong> mendistribusikan nutrisi, spora, biji, dan larva organisme.</li>
+    </ul>
+
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Faktor Abiotik</th><th>Peran Utama</th><th>Organisme yang Dipengaruhi</th><th>Contoh Adaptasi</th></tr>
+        <tr><td>Cahaya</td><td>Energi fotosintesis, ritme biologis</td><td>Tumbuhan, fitoplankton, hewan diurnal/nokturnal</td><td>Daun lebar di tempat teduh; mata besar pada hewan nokturnal</td></tr>
+        <tr><td>Air</td><td>Pelarut, habitat, transportasi hara</td><td>Semua makhluk hidup</td><td>Xerofit, hidrofit, halofit</td></tr>
+        <tr><td>Suhu</td><td>Laju metabolisme & enzim</td><td>Semua makhluk hidup</td><td>Bulu tebal, lemak, hibernasi, estivasi</td></tr>
+        <tr><td>Tanah</td><td>Media tumbuh, sumber hara</td><td>Tumbuhan, organisme tanah</td><td>Akar tunggang di tanah kering; akar serabut di tanah basah</td></tr>
+        <tr><td>O₂ & CO₂</td><td>Respirasi & fotosintesis</td><td>Semua makhluk hidup</td><td>Insang, paru-paru, stomata, lentisel</td></tr>
+        <tr><td>Salinitas</td><td>Keseimbangan osmotik</td><td>Organisme akuatik</td><td>Kelenjar garam, osmoregulasi aktif</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- 1.3 -->
+  <div class="section">
+    <h2>1.3 Interaksi Biotik-Abiotik: Hukum Toleransi dan Faktor Pembatas</h2>
+
+    <h3>1.3.1 Hukum Toleransi Shelford (1913)</h3>
+    <p>Victor E. Shelford merumuskan: <strong>keberadaan dan kelimpahan suatu organisme ditentukan oleh apakah faktor-faktor lingkungan berada dalam rentang toleransi organisme tersebut.</strong> Setiap organisme memiliki:</p>
+    <ul>
+      <li><strong>Batas minimum:</strong> di bawah ini organisme tidak dapat bertahan.</li>
+      <li><strong>Zona optimum:</strong> kondisi terbaik untuk pertumbuhan dan reproduksi.</li>
+      <li><strong>Batas maksimum:</strong> di atas ini organisme mengalami stres hingga mati.</li>
+    </ul>
+    <p>Contoh: ikan salmon hidup optimal pada suhu 10–14°C; di bawah 4°C atau di atas 20°C, salmon stres dan dapat mati.</p>
+
+    <h3>1.3.2 Hukum Minimum Liebig (1840)</h3>
+    <p>Justus von Liebig menyatakan: <strong>pertumbuhan organisme dibatasi oleh faktor esensial yang berada dalam jumlah paling sedikit (faktor pembatas/limiting factor)</strong>, bukan oleh faktor yang berlimpah.</p>
+    <p>Contoh: meskipun tanah kaya nitrogen, fosfor, dan kalium, jika air sangat kurang, maka <strong>air</strong> menjadi faktor pembatas — tanaman tetap tidak tumbuh optimal.</p>
+
+    <h3>Perbandingan Hukum Shelford dan Liebig</h3>
+    <div class="tabel-wrap">
+      <table class="kunci">
+        <tr><th>Aspek</th><th>Hukum Toleransi Shelford</th><th>Hukum Minimum Liebig</th></tr>
+        <tr><td>Tahun</td><td>1913</td><td>1840</td></tr>
+        <tr><td>Fokus</td><td>Rentang toleransi (min–opt–maks)</td><td>Faktor esensial paling sedikit</td></tr>
+        <tr><td>Aplikasi</td><td>Distribusi organisme di berbagai habitat</td><td>Produktivitas pertanian & ekosistem</td></tr>
+        <tr><td>Contoh</td><td>Ikan salmon hanya hidup pada suhu 4–20°C</td><td>Tanaman tidak tumbuh jika fosfor kurang, walau N & K melimpah</td></tr>
+        <tr><td>Keterkaitan</td><td colspan="2">Keduanya saling melengkapi: Shelford menjelaskan "di mana organisme dapat hidup", Liebig menjelaskan "seberapa banyak organisme dapat tumbuh di tempat itu".</td></tr>
+      </table>
+    </div>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 3: El Niño dan Rantai Dampak Ekologis</div>
+      <p>El Niño 2015–2016 menyebabkan suhu permukaan laut Pasifik naik 2–3°C di atas normal. Dampak berantai:</p>
+      <ol>
+        <li>Suhu laut naik → <strong>faktor abiotik</strong> berubah.</li>
+        <li>Zooxanthellae keluar dari karang → <strong>bioindikator biotik</strong> merespons.</li>
+        <li>Terumbu karang memutih dan mati → habitat ikan hilang.</li>
+        <li>Populasi ikan turun → nelayan tradisional kehilangan mata pencaharian.</li>
+        <li>Di daratan, curah hujan berkurang → kekeringan → kebakaran hutan → emisi CO₂ meningkat.</li>
+      </ol>
+      <p><strong>Analisis:</strong> satu perubahan faktor abiotik (suhu) memicu <em>trofik cascade</em> yang melibatkan komponen biotik, sosial, dan iklim. Ini adalah contoh nyata Hukum Toleransi Shelford bekerja di skala global.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 3 — Allah Menumbuhkan Tanaman dengan Air Hujan</div>
+      <div class="arab">يُنبِتُ لَكُمْ بِهِ الزَّرْعَ وَالزَّيْتُونَ وَالنَّخِيلَ وَالْأَعْنَابَ وَمِنْ كُلِّ الثَّمَرَاتِ ۗ إِنَّ فِي ذَٰلِكَ لَآيَةً لِقَوْمٍ يَتَفَكَّرُونَ</div>
+      <p class="terjemah">"Dia menumbuhkan bagi kamu dengan air hujan itu tanaman-tanaman; zaitun, kurma, anggur, dan segala macam buah-buahan. Sesungguhnya pada yang demikian itu benar-benar ada tanda (kekuasaan Allah) bagi kaum yang memikirkan." (QS. An-Nahl [16]: 11)</p>
+      <p class="sumber">Ayat ini merangkum interaksi biotik-abiotik: air hujan (abiotik) → menumbuhkan tanaman (biotik) → menjadi rezeki bagi manusia dan hewan. Tadabbur ayat ini adalah inti ekologi.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 4 — Bumi yang Disediakan untuk Makhluk</div>
+      <div class="arab">وَالْأَرْضَ وَضَعَهَا لِلْأَنَامِ ۝ فِيهَا فَاكِهَةٌ وَالنَّخْلُ ذَاتُ الْأَكْمَامِ</div>
+      <p class="terjemah">"Dan Allah telah meratakan bumi untuk makhluk(-Nya). Di bumi itu ada buah-buahan dan pohon kurma yang mempunyai kelopak mayang." (QS. Ar-Rahman [55]: 10–11)</p>
+      <p class="sumber">Bumi "diletakkan" (<em>wadha'aha</em>) dengan kondisi abiotik yang tepat — gravitasi, atmosfer, suhu, air — agar makhluk dapat hidup. Ini adalah <em>mizan</em> (keseimbangan) kosmis yang Allah tetapkan.</p>
+    </div>
+  </div>
+
+  <!-- 1.4 -->
+  <div class="section">
+    <h2>1.4 Adaptasi Organisme terhadap Lingkungan</h2>
+    <p><strong>Adaptasi</strong> adalah penyesuaian organisme terhadap lingkungannya agar dapat bertahan hidup dan bereproduksi. Ada tiga jenis adaptasi:</p>
+
+    <h3>1.4.1 Adaptasi Morfologi (Bentuk Tubuh)</h3>
+    <ul>
+      <li><strong>Kaktus:</strong> daun termodifikasi jadi duri (mengurangi penguapan), batang tebal menyimpan air, akar panjang mencari air.</li>
+      <li><strong>Burung Finch Darwin:</strong> bentuk paruh berbeda sesuai makanan (biji besar → paruh tebal; serangga → paruh runcing).</li>
+      <li><strong>Ikan laut dalam:</strong> mata besar atau buta, tubuh lunak, organ penghasil cahaya (bioluminesensi).</li>
+    </ul>
+
+    <h3>1.4.2 Adaptasi Fisiologi (Proses Dalam Tubuh)</h3>
+    <ul>
+      <li><strong>Unta:</strong> mampu menyimpan lemak di punuk, urine pekat, feses kering, sel darah merah oval (tahan dehidrasi).</li>
+      <li><strong>Ikan air tawar:</strong> osmoregulasi — urine encer, insang aktif menyerap garam.</li>
+      <li><strong>Tumbuhan CAM (kaktus, nanas):</strong> stomata buka malam hari, tutup siang hari untuk mengurangi penguapan.</li>
+    </ul>
+
+    <h3>1.4.3 Adaptasi Perilaku</h3>
+    <ul>
+      <li><strong>Hibernasi:</strong> beruang, katak tidur panjang di musim dingin untuk menghemat energi.</li>
+      <li><strong>Estivasi:</strong> keong, kodok tidur di musim kemarau.</li>
+      <li><strong>Migrasi:</strong> burung walet, ikan salmon, kupu-kupu Monarch berpindah tempat mengikuti musim.</li>
+      <li><strong>Autotomi:</strong> cecak memutuskan ekor untuk mengelabui predator.</li>
+    </ul>
+
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Lingkungan Ekstrem</th><th>Contoh Organisme</th><th>Adaptasi Morfologi</th><th>Adaptasi Fisiologi</th><th>Adaptasi Perilaku</th></tr>
+        <tr><td>Gurun (panas, kering)</td><td>Kaktus, unta, kadal gurun</td><td>Duri, punuk, sisik tebal</td><td>Metabolisme CAM, urine pekat</td><td>Aktivitas malam (nokturnal), estivasi</td></tr>
+        <tr><td>Kutub (dingin ekstrem)</td><td>Penguin, beruang kutub, rubah Arktik</td><td>Lemak tebal, bulu/rambut lebat, telinga kecil</td><td>Metabolisme tinggi, anti-beku dalam darah</td><td>Berkumpul (huddling), migrasi musiman</td></tr>
+        <tr><td>Laut dalam (gelap, tekanan tinggi)</td><td>Anglerfish, cumi raksasa</td><td>Mata besar/buta, bioluminesensi</td><td>Enzim tahan tekanan, tubuh lunak</td><td>Menggunakan cahaya untuk memancing mangsa</td></tr>
+        <tr><td>Air asin tinggi</td><td>Bakau, <em>Salicornia</em>, ikan bandeng</td><td>Akar napas, kelenjar garam</td><td>Osmoregulasi aktif</td><td>Menutup stomata saat pasang</td></tr>
+      </table>
+    </div>
+
+    <div class="box box-waspada">
+      <div class="judul">⚠️ Miskonsepsi yang Sering Terjadi</div>
+      <ul>
+        <li>❌ "Adaptasi adalah usaha sadar organisme." → Benar: adaptasi terjadi melalui seleksi alam selama ribuan generasi, bukan keinginan individu.</li>
+        <li>❌ "Dekomposer = detritivor." → Dekomposer mengurai secara kimiawi (jamur, bakteri); detritivor memakan serasah secara fisik (cacing, rayap).</li>
+        <li>❌ "Hukum Liebig hanya untuk pertanian." → Berlaku universal: di ekosistem alami pun, faktor paling langka membatasi produktivitas.</li>
+        <li>❌ "Semua tumbuhan hijau adalah produsen." → Tumbuhan parasit seperti <em>Cuscuta</em> (tali putri) adalah konsumen, bukan produsen.</li>
+      </ul>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 5 — Keanekaragaman sebagai Tanda Kebesaran Allah</div>
+      <div class="arab">يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُمْ مِنْ ذَكَرٍ وَأُنْثَىٰ وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا</div>
+      <p class="terjemah">"Hai manusia, sesungguhnya Kami menciptakan kamu dari seorang laki-laki dan seorang perempuan dan menjadikan kamu berbangsa-bangsa dan bersuku-suku supaya kamu saling mengenal." (QS. Al-Hujurat [49]: 13)</p>
+      <p class="sumber">Prinsip <em>ta'aruf</em> (saling mengenal) dalam ayat ini juga berlaku pada keanekaragaman hayati: Allah menciptakan berbagai spesies dengan relung berbeda agar saling melengkapi, bukan saling meniadakan.</p>
+    </div>
+  </div>
+
+  <!-- 1.5 -->
+  <div class="section">
+    <h2>1.5 Aktivitas: Inventarisasi Komponen Biotik-Abiotik dan Uji Faktor Pembatas</h2>
+    <p><strong>Judul:</strong> "Siapa yang Bertahan di Lingkungan Ekstrem?" &nbsp;|&nbsp; <strong>Waktu:</strong> 2 JP &nbsp;|&nbsp; <strong>Alat:</strong> termometer, lux meter (aplikasi ponsel), pH meter/kertas lakmus, higrometer, alat tulis, kamera.</p>
+    <ol>
+      <li>Bentuk kelompok 4–5 orang. Pilih 3 lokasi berbeda: (a) halaman terbuka, (b) bawah pohon rindang, (c) dekat sumber air/sungai kecil.</li>
+      <li>Ukur faktor abiotik di tiap lokasi: suhu udara, suhu tanah (5 cm), intensitas cahaya, kelembapan udara, pH tanah, keberadaan air.</li>
+      <li>Inventarisasi komponen biotik: daftar semua tumbuhan, hewan, jamur yang terlihat. Klasifikasikan ke peran ekologis (produsen/konsumen/dekomposer/detritivor).</li>
+      <li>Hitung indeks keanekaragaman sederhana (jumlah jenis organisme) tiap lokasi.</li>
+      <li>Analisis: lokasi mana paling beragam? Faktor abiotik apa yang menjadi <strong>faktor pembatas</strong> di tiap lokasi? (Gunakan Hukum Liebig).</li>
+      <li>Identifikasi 3 contoh adaptasi organisme yang kamu temukan (morfologi/fisiologi/perilaku).</li>
+      <li>Susun laporan: tabel data + diagram interaksi + analisis Hukum Shelford & Liebig + 1 rekomendasi pelestarian.</li>
+      <li>Presentasikan; tutup dengan refleksi: <em>"Apa yang terjadi jika satu faktor abiotik di lokasi ini berubah drastis?"</em></li>
+    </ol>
+    <div class="box box-tips">
+      <div class="judul">💡 Indikator Keberhasilan Pertemuan 2</div>
+      <p>Setelah mempelajari pertemuan ini, peserta didik mampu: (1) mengidentifikasi peran ekologis produsen, konsumen, dekomposer, dan detritivor; (2) menganalisis pengaruh minimal 4 faktor abiotik terhadap distribusi organisme; (3) membedakan Hukum Toleransi Shelford dan Hukum Minimum Liebig; (4) memberikan 3 contoh adaptasi organisme; serta (5) menyajikan minimal 2 dalil tentang rezeki dan kelestarian alam.</p>
+    </div>
+  </div>
+
+  <!-- KESIMPULAN -->
+  <div class="section">
+    <h2>Kesimpulan</h2>
+    <p>Komponen biotik (produsen, konsumen, dekomposer, detritivor) dan abiotik (cahaya, air, suhu, tanah, udara, kelembapan, salinitas, pH) adalah dua sisi mata uang ekosistem yang tak terpisahkan. Setiap organisme menempati relung ekologis tertentu — bukan sekadar "alamat", melainkan "pekerjaan" yang saling melengkapi.</p>
+    <p>Dua hukum ekologi klasik — <strong>Hukum Toleransi Shelford</strong> (setiap organisme punya batas min–opt–maks terhadap faktor abiotik) dan <strong>Hukum Minimum Liebig</strong> (pertumbuhan dibatasi faktor paling langka) — menjadi kunci memahami distribusi dan kelimpahan organisme. Organisme yang berhasil bertahan adalah yang beradaptasi, baik secara morfologi, fisiologi, maupun perilaku.</p>
+    <p>Perspektif Islam memperkaya pemahaman ini: QS. Hud [11]: 6 menegaskan Allah menjamin rezeki setiap makhluk; QS. An-Nahl [16]: 11 merangkum interaksi air hujan–tanaman–buah sebagai tanda kekuasaan-Nya; QS. Ar-Rahman [55]: 10–11 menyatakan bumi "diletakkan" untuk makhluk; dan hadits Bukhari-Muslim menyebut menanam sebagai sedekah jariyah. Pertemuan berikutnya (Pertemuan 3) akan membahas tingkatan organisasi kehidupan dari individu hingga biosfer.</p>
+  </div>
+
+  <!-- DAFTAR PUSTAKA -->
+  <div class="section">
+    <h2>📚 Daftar Pustaka</h2>
+    <ol>
+      <li>Campbell, N. A., Urey, L., & Cain, M. L. (2020). <em>Biology: Concepts & Connections</em> (9th ed.). Pearson.</li>
+      <li>Irwan, Z. D. (2008). <em>Ekologi Hewan</em>. Jakarta: Bumi Aksara.</li>
+      <li>Liebig, J. von. (1840). <em>Organic Chemistry in its Applications to Agriculture and Physiology</em>. London: Taylor & Walton.</li>
+      <li>Odum, E. P., & Barrett, G. W. (2006). <em>Fundamentals of Ecology</em> (5th ed.). Thomson Brooks/Cole.</li>
+      <li>Resosardjono, S. (2004). <em>Ekologi: Lingkungan, Keanekaragaman Hayati, dan Pembangunan</em>. Jakarta: Kompas.</li>
+      <li>Shelford, V. E. (1913). Animal communities in temperate America. <em>Geographical Society of Chicago Bulletin</em>, 5, 1–362.</li>
+      <li>Smith, T. M., & Smith, R. L. (2015). <em>Elements of Ecology</em> (9th ed.). Pearson.</li>
+      <li>Sousa, W. P. (2001). Natural disturbance and the dynamics of marine benthic communities. In <em>Marine Community Ecology</em> (pp. 85–130). Sinauer.</li>
+      <li>Kementerian Pendidikan Dasar dan Menengah RI. (2025). <em>Buku Teks Biologi SMA/MA Kelas X</em>. Jakarta: Kemendikdasmen.</li>
+      <li>Putri, M. E. (2026). <em>Biologi: Ekosistem dan Interaksinya — Perubahan dan Pelestarian Lingkungan Hidup</em>. Bukittinggi: SMA IT ABI CENTER.</li>
+      <li>Al-Qur'an al-Karim: QS. Hud [11]: 6; QS. An-Nahl [16]: 10–11; QS. Ar-Rahman [55]: 10–12; QS. Al-Hujurat [49]: 13. HR. Bukhari no. 2320 & Muslim no. 1553 (menanam sebagai sedekah).</li>
+    </ol>
+  </div>
+
+  <!-- UJI FORMATIF -->
+  <div class="uji" id="uji">
+    <h2>📋 Uji Formatif Pertemuan 2</h2>
+    <p class="sub">📝 Bagian A: Pilihan Ganda (10 soal × 10 poin) &nbsp;|&nbsp; ✍️ Bagian B: Essay (5 soal × 20 poin) &nbsp;|&nbsp; 📚 Materi: Peran komponen biotik & abiotik, hukum Shelford & Liebig, adaptasi organisme, perspektif Islam</p>
+
+    <form id="formUji" action="https://formsubmit.co/monikaekaputri23@gmail.com" method="POST" target="_blank">
+      <input type="hidden" name="_subject" id="subjekEmail" value="Hasil Uji Formatif 2 - BIOLOGI">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_honey" style="display:none">
+      <input type="hidden" name="Skor_Bagian_A" id="skorAHidden" value="">
+      <input type="hidden" name="Skor_Bagian_B" id="skorBHidden" value="">
+      <input type="hidden" name="Skor_Total" id="skorTotalHidden" value="">
+      <input type="hidden" name="Predikat" id="predikatHidden" value="">
+
+      <div class="peringatan" id="peringatan"></div>
+
+      <!-- DATA PESERTA -->
+      <div class="fieldset">
+        <legend>📋 Data Peserta Didik</legend>
+        <div class="grid2">
+          <div><label>* Nama Lengkap <span class="wajib">*</span></label><input type="text" name="Nama_Lengkap" id="nama" placeholder="Nama lengkap"></div>
+          <div><label>* NIS / NISN <span class="wajib">*</span></label><input type="text" name="NIS_NISN" id="nis" placeholder="Nomor induk siswa"></div>
+          <div><label>* Kelas <span class="wajib">*</span></label>
+            <select name="Kelas" id="kelas">
+              <option value="">— Pilih Kelas —</option>
+              <option>X IPA</option><option>XI IPA</option><option>XII IPA</option>
+              <option>X IPS</option><option>XI IPS</option><option>XII IPS</option>
+            </select>
+          </div>
+          <div><label>📅 Tanggal Ujian <span class="wajib">*</span></label><input type="date" name="Tanggal_Ujian" id="tanggal"></div>
+          <div><label>Asrama / Non-Asrama</label>
+            <select name="Asrama"><option value="">— Opsional —</option><option>Asrama</option><option>Non-Asrama</option></select>
+          </div>
+          <div><label>Wali Kelas</label><input type="text" name="Wali_Kelas" placeholder="Opsional"></div>
+        </div>
+      </div>
+
+      <!-- BAGIAN A -->
+      <div class="fieldset">
+        <legend>📋 Bagian A – Pilihan Ganda (Skor 10/soal)</legend>
+        <div class="soal"><p class="tanya">1. Organisme autotrof yang menggunakan energi dari reaksi kimia anorganik (bukan cahaya) disebut...</p>
+          <label class="opsi"><input type="radio" name="pg1" value="a"> a. Fotoautotrof</label>
+          <label class="opsi"><input type="radio" name="pg1" value="b"> b. Kemoautotrof</label>
+          <label class="opsi"><input type="radio" name="pg1" value="c"> c. Heterotrof</label>
+          <label class="opsi"><input type="radio" name="pg1" value="d"> d. Saprofit</label></div>
+        <div class="soal"><p class="tanya">2. Peran utama detritivor (seperti cacing tanah dan rayap) dalam ekosistem adalah...</p>
+          <label class="opsi"><input type="radio" name="pg2" value="a"> a. Menghasilkan makanan melalui fotosintesis</label>
+          <label class="opsi"><input type="radio" name="pg2" value="b"> b. Memangsa konsumen tingkat tinggi</label>
+          <label class="opsi"><input type="radio" name="pg2" value="c"> c. Memecah serasah menjadi partikel kecil untuk dekomposer</label>
+          <label class="opsi"><input type="radio" name="pg2" value="d"> d. Mengubah nitrogen atmosfer menjadi amonia</label></div>
+        <div class="soal"><p class="tanya">3. Faktor abiotik yang paling langsung memengaruhi laju fotosintesis produsen adalah...</p>
+          <label class="opsi"><input type="radio" name="pg3" value="a"> a. Tekanan udara</label>
+          <label class="opsi"><input type="radio" name="pg3" value="b"> b. Intensitas cahaya dan ketersediaan CO₂</label>
+          <label class="opsi"><input type="radio" name="pg3" value="c"> c. Salinitas tanah</label>
+          <label class="opsi"><input type="radio" name="pg3" value="d"> d. Kelembapan udara</label></div>
+        <div class="soal"><p class="tanya">4. Hukum Toleransi Shelford menyatakan bahwa...</p>
+          <label class="opsi"><input type="radio" name="pg4" value="a"> a. Pertumbuhan dibatasi faktor paling melimpah</label>
+          <label class="opsi"><input type="radio" name="pg4" value="b"> b. Setiap organisme memiliki batas minimum–optimum–maksimum terhadap faktor abiotik</label>
+          <label class="opsi"><input type="radio" name="pg4" value="c"> c. Semua organisme dapat beradaptasi dengan lingkungan apapun</label>
+          <label class="opsi"><input type="radio" name="pg4" value="d"> d. Faktor abiotik tidak memengaruhi distribusi organisme</label></div>
+        <div class="soal"><p class="tanya">5. Hukum Minimum Liebig berkaitan dengan konsep...</p>
+          <label class="opsi"><input type="radio" name="pg5" value="a"> a. Faktor pembatas (limiting factor) yang paling sedikit</label>
+          <label class="opsi"><input type="radio" name="pg5" value="b"> b. Rantai makanan terpanjang</label>
+          <label class="opsi"><input type="radio" name="pg5" value="c"> c. Keanekaragaman hayati tertinggi</label>
+          <label class="opsi"><input type="radio" name="pg5" value="d"> d. Adaptasi morfologi organisme</label></div>
+        <div class="soal"><p class="tanya">6. Contoh adaptasi morfologi xerofit (tumbuhan gurun) adalah...</p>
+          <label class="opsi"><input type="radio" name="pg6" value="a"> a. Daun lebar dan tipis</label>
+          <label class="opsi"><input type="radio" name="pg6" value="b"> b. Daun termodifikasi menjadi duri dan batang menyimpan air</label>
+          <label class="opsi"><input type="radio" name="pg6" value="c"> c. Akar pendek dan dangkal</label>
+          <label class="opsi"><input type="radio" name="pg6" value="d"> d. Stomata banyak di permukaan daun</label></div>
+        <div class="soal"><p class="tanya">7. Organisme yang hidup di lingkungan bersalinitas tinggi disebut...</p>
+          <label class="opsi"><input type="radio" name="pg7" value="a"> a. Xerofit</label>
+          <label class="opsi"><input type="radio" name="pg7" value="b"> b. Hidrofit</label>
+          <label class="opsi"><input type="radio" name="pg7" value="c"> c. Halofit</label>
+          <label class="opsi"><input type="radio" name="pg7" value="d"> d. Mesofit</label></div>
+        <div class="soal"><p class="tanya">8. Dalam QS. An-Nahl [16]: 11, Allah menyebutkan bahwa Dia menumbuhkan tanaman dengan...</p>
+          <label class="opsi"><input type="radio" name="pg8" value="a"> a. Angin kencang</label>
+          <label class="opsi"><input type="radio" name="pg8" value="b"> b. Air hujan</label>
+          <label class="opsi"><input type="radio" name="pg8" value="c"> c. Sinar bulan</label>
+          <label class="opsi"><input type="radio" name="pg8" value="d"> d. Panas bumi</label></div>
+        <div class="soal"><p class="tanya">9. Berdasarkan hadits riwayat Bukhari-Muslim, menanam pohon yang kemudian dimakan burung, manusia, atau hewan dihitung sebagai...</p>
+          <label class="opsi"><input type="radio" name="pg9" value="a"> a. Dosa karena mengganggu ekosistem</label>
+          <label class="opsi"><input type="radio" name="pg9" value="b"> b. Sia-sia karena bukan untuk manusia</label>
+          <label class="opsi"><input type="radio" name="pg9" value="c"> c. Sedekah yang terus mengalir pahalanya</label>
+          <label class="opsi"><input type="radio" name="pg9" value="d"> d. Pekerjaan yang tidak bernilai ibadah</label></div>
+        <div class="soal"><p class="tanya">10. Ketika suhu laut naik 2°C akibat El Niño, zooxanthellae keluar dari karang sehingga karang memutih. Peristiwa ini membuktikan...</p>
+          <label class="opsi"><input type="radio" name="pg10" value="a"> a. Karang tidak terpengaruh faktor abiotik</label>
+          <label class="opsi"><input type="radio" name="pg10" value="b"> b. Hukum Minimum Liebig tidak berlaku di laut</label>
+          <label class="opsi"><input type="radio" name="pg10" value="c"> c. Perubahan satu faktor abiotik dapat merambat ke seluruh komponen biotik (Hukum Shelford)</label>
+          <label class="opsi"><input type="radio" name="pg10" value="d"> d. Dekomposer laut bekerja lebih cepat saat suhu naik</label></div>
+      </div>
+
+      <!-- BAGIAN B -->
+      <div class="fieldset">
+        <legend>✍️ Bagian B – Essay (Skor 20/soal)</legend>
+        <div class="soal"><p class="tanya">1. Jelaskan peran ekologis produsen, konsumen, dekomposer, dan detritivor dalam ekosistem! Berikan masing-masing 2 contoh konkret dan analisis apa yang terjadi jika salah satu kelompok hilang!</p>
+          <textarea name="essay1" id="e1" placeholder="Tulis jawabanmu di sini (minimal 2 kalimat)..."></textarea></div>
+        <div class="soal"><p class="tanya">2. Analisis pengaruh 4 faktor abiotik (cahaya, air, suhu, tanah) terhadap distribusi organisme! Berikan contoh adaptasi organisme terhadap masing-masing faktor!</p>
+          <textarea name="essay2" id="e2" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">3. Bandingkan Hukum Toleransi Shelford dan Hukum Minimum Liebig dari segi konsep, tahun, contoh, dan aplikasi! Mengapa keduanya saling melengkapi?</p>
+          <textarea name="essay3" id="e3" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">4. Berikan 3 contoh adaptasi organisme (morfologi, fisiologi, perilaku) terhadap lingkungan ekstrem (gurun, kutub, atau laut dalam)! Jelaskan mekanisme masing-masing!</p>
+          <textarea name="essay4" id="e4" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">5. Kaitkan QS. An-Nahl [16]: 10–11 dengan peran komponen biotik dan abiotik dalam ekosistem! Tuliskan 3 aksi nyata yang dapat kamu lakukan sebagai pelajar untuk menjaga keseimbangan rezeki alam!</p>
+          <textarea name="essay5" id="e5" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+      </div>
+
+      <!-- HASIL -->
+      <div class="hasil" id="hasil">
+        <div class="angka" id="skorTotal">0</div>
+        <div class="rincian" id="rincian"></div>
+        <div class="predikat" id="predikat"></div>
+        <div class="feedback" id="feedback"></div>
+      </div>
+      <div class="status-kirim" id="statusKirim"></div>
+
+      <!-- TOMBOL AKSI -->
+      <div class="aksi">
+        <button type="button" class="btn btn-kirim" onclick="kirimDanLihatHasil()">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+        <button type="button" class="btn btn-hijau" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+        <button type="button" class="btn btn-hijau" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+        <button type="button" class="btn btn-kecil" style="background:#fff;border:2px solid var(--hijau-gelap);color:var(--hijau-gelap)" onclick="kirimEmailDosen()">✉️ KIRIM EMAIL DOSEN</button>
+        <button type="reset" class="btn btn-merah" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="footnav">
+    <a href="1.html">← Pertemuan 1: Pengertian Ekosistem</a> |
+    <a href="#top">↑ Ke Atas</a> |
+    <a href="3.html">Pertemuan 3: Tingkatan Organisasi Kehidupan →</a>
+  </div>
+
+</div>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <p>© 2026 Monika Eka Putri, S.Pd. — SMA IT ABI CENTER | 📧 <a href="mailto:monikaekaputri23@gmail.com">monikaekaputri23@gmail.com</a><br>
+    Buku BIOLOGI • Bab 1 – Pertemuan 2 dari 18</p>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   UJI FORMATIF — PENILAIAN OTOMATIS + PENGIRIMAN FORMSUBMIT.CO
+   Email tujuan: monikaekaputri23@gmail.com
+   CATATAN AKTIVASI: Saat pertama kali digunakan, FormSubmit akan
+   mengirim email aktivasi ke monikaekaputri23@gmail.com. Klik
+   tombol "Activate" pada email tersebut satu kali. Setelah aktif,
+   semua hasil uji otomatis masuk sebagai email baru terformat tabel.
+   ============================================================ */
+
+const KUNCI_PG = { pg1:'b', pg2:'c', pg3:'b', pg4:'b', pg5:'a', pg6:'b', pg7:'c', pg8:'b', pg9:'c', pg10:'c' };
+
+const KATA_KUNCI = {
+  e1: ['produsen','konsumen','dekomposer','detritivor','fotosintesis','heterotrof','autotrof','mengurai','serasah','rantai makanan','ekosistem','runtuh','hilang','peran','contoh'],
+  e2: ['cahaya','air','suhu','tanah','fotosintesis','adaptasi','xerofit','hidrofit','distribusi','organisme','lingkungan','faktor abiotik','pengaruh'],
+  e3: ['shelford','liebig','toleransi','minimum','faktor pembatas','limiting factor','minimum','optimum','maksimum','melengkapi','distribusi','produktivitas'],
+  e4: ['morfologi','fisiologi','perilaku','adaptasi','gurun','kutub','laut dalam','kaktus','unta','penguin','hibernasi','estivasi','migrasi','autotomi','extrem'],
+  e5: ['an-nahl','air hujan','tanaman','rezeki','tanda','aksi','menanam','hemat air','pelestarian','khalifah','menjaga','syukur','tadabbur','alam']
+};
+
+function hitungSkor(){
+  let benar = 0, detailPG = [];
+  for (const [q,kunci] of Object.entries(KUNCI_PG)){
+    const sel = document.querySelector(`input[name="${q}"]:checked`);
+    const jawab = sel ? sel.value : '(kosong)';
+    const ok = jawab === kunci;
+    if (ok) benar++;
+    detailPG.push(`${q.replace('pg','Soal ')}: ${ok ? '✔️ benar' : '✘ salah (kunci: '+kunci+')'}`);
+  }
+  const skorA = benar * 10;
+
+  let skorB = 0, detailEssay = [];
+  for (const [id,kw] of Object.entries(KATA_KUNCI)){
+    const teks = (document.getElementById(id).value || '').toLowerCase();
+    const cocok = kw.filter(k => teks.includes(k));
+    const s = Math.min(20, Math.round(20 * cocok.length / Math.max(kw.length,1)));
+    skorB += s;
+    detailEssay.push(`${id.toUpperCase().replace('E','Essay ')}: ${s}/20 — kata kunci terdeteksi: ${cocok.length}/${kw.length}`);
+  }
+
+  const total = Math.round((skorA + skorB) / 2);
+  let predikat;
+  if (total >= 90) predikat = 'A — Sangat Kompeten 🌟';
+  else if (total >= 80) predikat = 'B — Kompeten ✅';
+  else if (total >= 70) predikat = 'C — Cukup (perlu penguatan) 📖';
+  else predikat = 'D — Perlu Remedial 🔁';
+
+  return { skorA, skorB, total, predikat, benar, detailPG, detailEssay };
+}
+
+function validasi(){
+  const peringatan = document.getElementById('peringatan');
+  const pesan = [];
+  const nama = document.getElementById('nama').value.trim();
+  const nis = document.getElementById('nis').value.trim();
+  const kelas = document.getElementById('kelas').value;
+  const tanggal = document.getElementById('tanggal').value;
+  if (!nama) pesan.push('Nama Lengkap belum diisi.');
+  if (!nis) pesan.push('NIS/NISN belum diisi.');
+  if (!kelas) pesan.push('Kelas belum dipilih.');
+  if (!tanggal) pesan.push('Tanggal Ujian belum diisi.');
+  for (let i=1;i<=10;i++){ if(!document.querySelector(`input[name="pg${i}"]:checked`)) pesan.push(`Soal PG ${i} belum dijawab.`); }
+  for (let i=1;i<=5;i++){ if((document.getElementById('e'+i).value||'').trim().length < 15) pesan.push(`Essay ${i} belum dijawab (minimal 15 karakter).`); }
+
+  if (pesan.length){
+    peringatan.style.display = 'block';
+    peringatan.innerHTML = '⚠️ Mohon lengkapi data dan jawaban terlebih dahulu!<br>' + pesan.map(p=>'• '+p).join('<br>');
+    peringatan.scrollIntoView({behavior:'smooth', block:'center'});
+    return false;
+  }
+  peringatan.style.display = 'none';
+  return true;
+}
+
+function tampilkanHasil(h){
+  const box = document.getElementById('hasil');
+  box.style.display = 'block';
+  document.getElementById('skorTotal').textContent = h.total;
+  document.getElementById('rincian').innerHTML =
+    `Bagian A (PG): <strong>${h.benar}/10 benar → ${h.skorA}/100</strong> &nbsp;|&nbsp; Bagian B (Essay): <strong>${h.skorB}/100</strong> &nbsp;|&nbsp; Skor Total: <strong>${h.total}/100</strong>`;
+  document.getElementById('predikat').textContent = h.predikat;
+  document.getElementById('feedback').innerHTML =
+    '<strong>📌 Rincian Penilaian:</strong><br>' +
+    h.detailPG.join('<br>') + '<br><br>' + h.detailEssay.join('<br>') +
+    '<br><em>Catatan: skor essay berbasis kata kunci; guru akan memverifikasi ulang jawaban Anda.</em>';
+  box.scrollIntoView({behavior:'smooth', block:'center'});
+}
+
+function siapkanDataTersembunyi(h){
+  document.getElementById('skorAHidden').value = h.skorA;
+  document.getElementById('skorBHidden').value = h.skorB;
+  document.getElementById('skorTotalHidden').value = h.total;
+  document.getElementById('predikatHidden').value = h.predikat;
+  document.getElementById('subjekEmail').value =
+    `Hasil Uji Formatif 2 — ${document.getElementById('nama').value} (${document.getElementById('kelas').value}) — Skor ${h.total}/100`;
+}
+
+function status(msg, ok){
+  const s = document.getElementById('statusKirim');
+  s.style.display = 'block';
+  s.className = 'status-kirim ' + (ok ? 'sukses' : 'gagal');
+  s.innerHTML = msg;
+}
+
+async function kirimDanLihatHasil(){
+  if (!validasi()) return;
+  const h = hitungSkor();
+  tampilkanHasil(h);
+  siapkanDataTersembunyi(h);
+
+  const form = document.getElementById('formUji');
+  const fd = new FormData(form);
+  status('⏳ Mengirim jawaban ke email guru…', true);
+  try {
+    const res = await fetch('https://formsubmit.co/ajax/monikaekaputri23@gmail.com', {
+      method: 'POST', body: fd
+    });
+    const data = await res.json();
+    if (data.success === 'true' || data.success === true) {
+      status('✅ Jawaban berhasil dikirim ke <strong>monikaekaputri23@gmail.com</strong>. Skor Anda telah tersimpan di atas.', true);
+    } else {
+      throw new Error(data.message || 'Gagal');
+    }
+  } catch (err) {
+    status('⚠️ Pengiriman otomatis gagal ('+err.message+'). Skor tetap tampil di layar. Silakan gunakan tombol <strong>KIRIM EMAIL DOSEN</strong> sebagai alternatif.', false);
+  }
+}
+
+function kirimEmailDosen(){
+  if (!validasi()) return;
+  const h = hitungSkor();
+  tampilkanHasil(h);
+  siapkanDataTersembunyi(h);
+  document.getElementById('formUji').submit();
+}
+
+function unduhPDF(){
+  if (!validasi()) return;
+  const h = hitungSkor(); tampilkanHasil(h);
+  setTimeout(() => window.print(), 300);
+}
+
+function unduhSkor(){
+  if (!validasi()) return;
+  const h = hitungSkor(); tampilkanHasil(h);
+  const w = window.open('', '_blank');
+  w.document.write(`<!DOCTYPE html><html><head><title>Skor Uji Formatif 2</title>
+    <style>body{font-family:Segoe UI,Arial;padding:40px;color:#1f2937}
+    .box{border:2px solid #16a34a;border-radius:12px;padding:28px;max-width:640px;margin:auto}
+    h1{color:#14532d;font-size:1.3rem} .skor{font-size:2.6rem;font-weight:800;color:#14532d}
+    table{width:100%;border-collapse:collapse;margin-top:14px} td,th{border:1px solid #d1d5db;padding:8px;font-size:.9rem;text-align:left}</style>
+    </head><body><div class="box">
+    <h1>📊 Skor Uji Formatif — Pertemuan 2: Komponen Biotik dan Abiotik serta Perannya</h1>
+    <p>Buku BIOLOGI — Monika Eka Putri, S.Pd. | SMA IT ABI CENTER</p>
+    <table>
+      <tr><th>Nama</th><td>${document.getElementById('nama').value}</td></tr>
+      <tr><th>NIS/NISN</th><td>${document.getElementById('nis').value}</td></tr>
+      <tr><th>Kelas</th><td>${document.getElementById('kelas').value}</td></tr>
+      <tr><th>Tanggal</th><td>${document.getElementById('tanggal').value}</td></tr>
+      <tr><th>Bagian A (PG)</th><td>${h.skorA}/100</td></tr>
+      <tr><th>Bagian B (Essay)</th><td>${h.skorB}/100</td></tr>
+      <tr><th>Skor Total</th><td class="skor">${h.total}/100</td></tr>
+      <tr><th>Predikat</th><td>${h.predikat}</td></tr>
+    </table>
+    <p style="margin-top:18px;font-size:.8rem;color:#6b7280">Dokumen ini dihasilkan otomatis oleh sistem uji formatif e-book BIOLOGI. Simpan sebagai PDF melalui menu cetak browser (Ctrl/Cmd + P).</p>
+    </div><script>window.print()</script></body></html>`);
+  w.document.close();
+}
+
+function mulaiUlang(){
+  document.getElementById('hasil').style.display = 'none';
+  document.getElementById('statusKirim').style.display = 'none';
+  document.getElementById('peringatan').style.display = 'none';
+  document.querySelectorAll('.opsi.terpilih').forEach(o=>o.classList.remove('terpilih'));
+}
+
+document.querySelectorAll('.opsi input[type=radio]').forEach(r=>{
+  r.addEventListener('change', ()=>{
+    r.closest('.soal').querySelectorAll('.opsi').forEach(o=>o.classList.remove('terpilih'));
+    r.closest('.opsi').classList.add('terpilih');
+  });
+});
+</script>
+
+</body>
+</html>

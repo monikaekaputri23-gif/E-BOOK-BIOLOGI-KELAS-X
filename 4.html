@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 4: Interaksi Antarorganisme - Simbiosis Mutualisme, Komensalisme, dan Parasitisme — BIOLOGI</title>
+<meta name="description" content="Materi Pertemuan 4 Buku BIOLOGI: Interaksi antarorganisme melalui simbiosis mutualisme, komensalisme, dan parasitisme, contoh konkret, perbandingan, serta uji formatif interaktif.">
+<style>
+  :root{
+    --hijau-gelap:#14532d; --hijau:#16a34a; --hijau-muda:#dcfce7; --krem:#f0fdf4;
+    --teks:#1f2937; --abu:#6b7280; --biru:#e0f2fe; --biru-tks:#075985;
+    --ungu:#f3e8ff; --ungu-tks:#6b21a8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}
+  html{scroll-behavior:smooth}
+  body{color:var(--teks);background:var(--krem);line-height:1.7}
+  a{text-decoration:none}
+  .container{width:min(980px,94%);margin:0 auto}
+
+  nav{position:sticky;top:0;z-index:50;background:rgba(20,83,45,.97);backdrop-filter:blur(6px)}
+  nav .container{display:flex;justify-content:space-between;align-items:center;padding:13px 0;flex-wrap:wrap;gap:8px}
+  .logo{color:#fff;font-weight:800;font-size:1.05rem}
+  .logo span{color:#86efac}
+  nav ul{display:flex;gap:18px;list-style:none;flex-wrap:wrap}
+  nav ul a{color:#d1fae5;font-size:.88rem;font-weight:600;transition:.2s}
+  nav ul a:hover{color:#fff}
+
+  header.bab{background:linear-gradient(135deg,#14532d,#166534 60%,#15803d);color:#fff;padding:64px 0 56px;text-align:center}
+  header.bab .label{display:inline-block;background:rgba(134,239,172,.2);border:1px solid rgba(134,239,172,.6);color:#bbf7d0;padding:5px 18px;border-radius:999px;font-weight:700;font-size:.85rem;margin-bottom:16px}
+  header.bab h1{font-size:clamp(1.6rem,4vw,2.5rem);margin-bottom:12px;line-height:1.25}
+  header.bab p{color:#dcfce7;max-width:680px;margin:0 auto 26px}
+  .btn{display:inline-block;padding:12px 24px;border-radius:10px;font-weight:700;transition:.25s;margin:5px}
+  .btn-primary{background:#86efac;color:#14532d}
+  .btn-primary:hover{background:#bbf7d0;transform:translateY(-2px)}
+  .btn-outline{border:2px solid #86efac;color:#86efac}
+  .btn-outline:hover{background:#86efac;color:#14532d}
+  .btn-kecil{padding:9px 18px;font-size:.85rem}
+
+  main{padding:48px 0}
+  .section{background:#fff;border-radius:14px;padding:34px;margin-bottom:30px;box-shadow:0 6px 20px rgba(20,83,45,.07)}
+  .section h2{color:var(--hijau-gelap);font-size:1.5rem;margin-bottom:16px;padding-bottom:10px;border-bottom:3px solid var(--hijau)}
+  .section h3{color:var(--hijau);font-size:1.15rem;margin:22px 0 10px}
+  .section h4{color:var(--hijau-gelap);font-size:1.02rem;margin:18px 0 8px}
+  .section p{margin-bottom:12px;text-align:justify}
+  .section ul,.section ol{margin:0 0 14px 26px}
+  .section li{margin-bottom:6px}
+  .section strong{color:var(--hijau-gelap)}
+
+  .box{border-radius:12px;padding:20px 22px;margin:18px 0;border-left:6px solid}
+  .box .judul{font-weight:800;margin-bottom:8px}
+  .box-konsep{background:var(--hijau-muda);border-color:var(--hijau)}
+  .box-kasus{background:var(--biru);border-color:var(--biru-tks)}
+  .box-kasus .judul{color:var(--biru-tks)}
+  .box-refleksi{background:var(--ungu);border-color:var(--ungu-tks)}
+  .box-refleksi .judul{color:var(--ungu-tks)}
+  .box-dalil{background:#ecfdf5;border:1px solid #059669;border-left:6px solid #059669}
+  .box-dalil .judul{color:#047857}
+  .box-dalil .arab{font-size:1.35rem;text-align:right;direction:rtl;font-family:'Traditional Arabic','Scheherazade New',serif;line-height:2;margin:8px 0;color:#065f46}
+  .box-dalil .terjemah{font-style:italic;color:#374151}
+  .box-dalil .sumber{font-size:.85rem;color:var(--abu);margin-top:6px}
+  .box-tips{background:#fefce8;border-color:#eab308}
+  .box-tips .judul{color:#a16207}
+  .box-waspada{background:#fef2f2;border-color:#dc2626}
+  .box-waspada .judul{color:#b91c1c}
+  .box-video{background:#111827;color:#e5e7eb;text-align:center;padding:26px}
+  .box-video .judul{color:#fbbf24}
+  .box-video small{color:#9ca3af}
+
+  .tabel-wrap{overflow-x:auto;margin:16px 0}
+  table{width:100%;border-collapse:collapse;font-size:.92rem;background:#fff}
+  th{background:var(--hijau-gelap);color:#fff;padding:11px 12px;text-align:left}
+  td{padding:10px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top}
+  tr:nth-child(even) td{background:#f8fafc}
+  table.kunci td:first-child{font-weight:700;color:var(--hijau-gelap)}
+
+  .uji{background:#fff;border-radius:14px;padding:34px;box-shadow:0 6px 20px rgba(20,83,45,.1);border-top:6px solid var(--hijau-gelap)}
+  .uji h2{color:var(--hijau-gelap);text-align:center;font-size:1.5rem;margin-bottom:6px}
+  .uji .sub{text-align:center;color:var(--abu);font-size:.9rem;margin-bottom:22px}
+  .fieldset{border:2px solid var(--hijau-muda);border-radius:12px;padding:20px;margin-bottom:22px}
+  .fieldset legend{font-weight:800;color:var(--hijau-gelap);padding:0 10px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font-weight:600;font-size:.9rem;margin-bottom:5px;color:#374151}
+  input[type=text],input[type=date],select,textarea{width:100%;padding:11px 13px;border:1.5px solid #d1d5db;border-radius:8px;font-size:.95rem;font-family:inherit;background:#fff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--hijau);box-shadow:0 0 0 3px rgba(22,163,74,.15)}
+  textarea{min-height:90px;resize:vertical}
+  .soal{margin-bottom:20px;padding-bottom:14px;border-bottom:1px dashed #e5e7eb}
+  .soal p.tanya{font-weight:600;margin-bottom:10px}
+  .opsi{display:block;margin-bottom:7px;padding:9px 13px;border:1.5px solid #e5e7eb;border-radius:8px;cursor:pointer;transition:.15s;font-size:.93rem}
+  .opsi:hover{border-color:var(--hijau);background:var(--krem)}
+  .opsi input{margin-right:10px;accent-color:var(--hijau)}
+  .opsi.terpilih{border-color:var(--hijau);background:var(--hijau-muda)}
+  .wajib{color:#dc2626}
+  .peringatan{display:none;background:#fef2f2;border:1.5px solid #fca5a5;color:#b91c1c;padding:14px 18px;border-radius:10px;margin-bottom:18px;font-weight:600}
+  .hasil{display:none;background:var(--hijau-muda);border:2px solid var(--hijau);border-radius:12px;padding:24px;margin:20px 0;text-align:center}
+  .hasil .angka{font-size:3rem;font-weight:800;color:var(--hijau-gelap)}
+  .hasil .rincian{color:#374151;margin:8px 0}
+  .hasil .predikat{display:inline-block;background:var(--hijau-gelap);color:#fff;padding:6px 20px;border-radius:999px;font-weight:700;margin-top:8px}
+  .hasil .feedback{text-align:left;margin-top:16px;font-size:.9rem;background:#fff;border-radius:10px;padding:16px}
+  .aksi{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
+  .aksi .btn{margin:0;font-size:.9rem}
+  .btn-kirim{background:var(--hijau-gelap);color:#fff}
+  .btn-kirim:hover{background:#166534}
+  .btn-hijau{background:var(--hijau);color:#fff}
+  .btn-hijau:hover{background:#15803d}
+  .btn-merah{background:#fff;border:2px solid #dc2626;color:#dc2626}
+  .btn-merah:hover{background:#dc2626;color:#fff}
+  .status-kirim{display:none;margin-top:14px;padding:12px 16px;border-radius:10px;font-weight:600;text-align:center}
+  .sukses{background:#dcfce7;color:#166534;border:1.5px solid #86efac}
+  .gagal{background:#fef2f2;color:#b91c1c;border:1.5px solid #fca5a5}
+
+  .footnav{text-align:center;margin:34px 0;font-size:.95rem}
+  .footnav a{color:var(--hijau-gelap);font-weight:700}
+  .footnav a:hover{text-decoration:underline}
+
+  footer.site{background:#0f2e1c;color:#9ca3af;text-align:center;padding:28px 0;font-size:.85rem}
+  footer.site a{color:#86efac}
+
+  @media(max-width:700px){.grid2{grid-template-columns:1fr}}
+  @media print{
+    nav,.btn,header.bab .aksi-top,.footnav,.aksi,.status-kirim,.peringatan{display:none!important}
+    .section,.uji{box-shadow:none;border:1px solid #ddd}
+    body{background:#fff}
+  }
+</style>
+</head>
+<body id="top">
+
+<nav>
+  <div class="container">
+    <div class="logo">🌿 BIOLOGI <span>— SMA IT ABI CENTER</span></div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+      <li><a href="respon-pembaca.html" target="_blank">Respon Pembaca</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="bab">
+  <div class="container">
+    <span class="label">📘 BAB 1 • Pertemuan 4 dari 18</span>
+    <h1>Interaksi Antarorganisme: Simbiosis Mutualisme, Komensalisme, dan Parasitisme</h1>
+    <p>Menyelami tiga bentuk utama simbiosis yang mengikat kehidupan — mutualisme (saling menguntungkan), komensalisme (satu untung, satu netral), dan parasitisme (satu untung, satu rugi) — dilengkapi contoh konkret dari alam, analisis ekologis, serta perspektif Al-Qur'an dan Hadits tentang kerjasama dan keadilan.</p>
+    <div class="aksi-top">
+      <a class="btn btn-outline btn-kecil" href="3.html">← Pertemuan 3</a>
+      <a class="btn btn-primary btn-kecil" href="#sub1">📖 Mulai Membaca</a>
+      <a class="btn btn-outline btn-kecil" href="5.html">Pertemuan 5 →</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="container">
+
+  <!-- PENDAHULUAN -->
+  <div class="section">
+    <h2>Pendahuluan</h2>
+    <p>Pada Pertemuan 1–3, kita telah memahami ekosistem sebagai satu kesatuan, komponen biotik dan abiotiknya, serta hierarki organisasi kehidupan. Namun, ekosistem tidak akan berfungsi jika komponen-komponennya hidup sendiri-sendiri. Yang membuat ekosistem "hidup" adalah <strong>interaksi</strong> — hubungan timbal balik antarorganisme yang berlangsung setiap detik di sekitar kita.</p>
+    <p>Bayangkan seekor lebah yang hinggap di bunga. Lebah mendapatkan nektar sebagai makanan; bunga mendapatkan jasa penyerbukan agar dapat bereproduksi. Keduanya saling untung — inilah yang disebut <strong>simbiosis mutualisme</strong>. Sekarang bayangkan ikan remora yang menempel pada hiu. Remora mendapat sisa makanan dan perlindungan; hiu tidak terganggu sama sekali — inilah <strong>simbiosis komensalisme</strong>. Terakhir, bayangkan cacing pita yang hidup di usus manusia. Cacing mendapat makanan; manusia kehilangan nutrisi dan bisa sakit — inilah <strong>simbiosis parasitisme</strong>.</p>
+    <p>Ketiga bentuk simbiosis ini adalah "bahasa" yang digunakan organisme untuk berinteraksi. Memahaminya bukan hanya penting untuk ekologi, tetapi juga untuk memahami bagaimana kehidupan di Bumi bertahan miliaran tahun melalui kerjasama, toleransi, dan kadang-kadang konflik. Pertemuan ini akan membedah ketiga jenis simbiosis secara mendalam, dilengkapi contoh konkret dari alam Indonesia, analisis ekologis, serta refleksi spiritual dari Al-Qur'an dan Hadits.</p>
+
+    <div class="box box-video">
+      <div class="judul">🎬 Video: Simbiosis di Alam — Kerjasama dan Persaingan Antarorganisme</div>
+      <p>Saksikan bagaimana organisme di alam saling berinteraksi melalui mutualisme, komensalisme, dan parasitisme.</p>
+      <small>Sumber: Youtube / Kanal Pendidikan Biologi</small>
+    </div>
+
+    <div class="box box-konsep">
+      <div class="judul">🔑 Konsep Kunci</div>
+      <p><strong>Simbiosis:</strong> hubungan erat dan jangka panjang antara dua organisme berbeda spesies (dari bahasa Yunani: <em>sym</em> = bersama, <em>biosis</em> = hidup).</p>
+      <p><strong>Mutualisme (+/+):</strong> kedua organisme saling menguntungkan.</p>
+      <p><strong>Komensalisme (+/0):</strong> satu organisme untung, yang lain tidak terpengaruh (netral).</p>
+      <p><strong>Parasitisme (+/-):</strong> satu organisme untung (parasit), yang lain rugi (inang).</p>
+      <p><strong>Koevolusi:</strong> proses evolusi bersama dua spesies yang saling berinteraksi erat.</p>
+    </div>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 1: Ikan Badut dan Anemon Laut — Sahabat Selamanya</div>
+      <p>Di terumbu karang Raja Ampat, ikan badut (<em>Amphiprion</em>) hidup di antara tentakel anemon laut yang beracun. Tentakel anemon membunuh ikan lain yang menyentuhnya, tetapi ikan badut kebal karena lapisan lendir khusus di tubuhnya. Ikan badut mendapat perlindungan dari predator; anemon mendapat keuntungan dari kotoran ikan badut sebagai pupuk, serta dari ikan badut yang mengusir ikan kupu-kupu pemakan anemon. Keduanya saling membutuhkan — tanpa ikan badut, anemon lebih rentan; tanpa anemon, ikan badut mudah dimangsa.</p>
+      <p><strong>Pembelajaran:</strong> mutualisme bukan sekadar "tolong-menolong", melainkan <strong>ketergantungan fungsional</strong> yang terbentuk melalui ribuan tahun koevolusi.</p>
+    </div>
+
+    <div class="box box-refleksi">
+      <div class="judul">💭 Refleksi & Tadabbur: Umat Islam Seperti Satu Tubuh</div>
+      <p>Rasulullah ﷺ bersabda: <em>"Perumpamaan orang-orang mukmin dalam saling mencintai, saling mengasihi, dan saling menyayangi adalah seperti satu tubuh. Apabila satu anggota tubuh sakit, maka seluruh tubuh akan ikut merasakan demam dan tidak bisa tidur."</em> (HR. Muslim no. 2586). Hadits ini adalah analogi sempurna untuk mutualisme: setiap organisme (anggota tubuh) memiliki peran, dan kesejahteraan satu sama lain saling terkait. Ekosistem yang sehat adalah ekosistem di mana setiap komponen "merasakan" kesejahteraan komponen lain.</p>
+    </div>
+  </div>
+
+  <!-- 1.1 -->
+  <div class="section" id="sub1">
+    <h2>1.1 Landasan Teoretis: Sejarah Konsep Simbiosis</h2>
+
+    <h3>1.1.1 Sejarah Istilah "Simbiosis"</h3>
+    <p>Istilah <strong>simbiosis</strong> pertama kali diperkenalkan oleh ahli biologi Jerman <strong>Heinrich Anton de Bary</strong> pada tahun 1879. Ia mendefinisikan simbiosis sebagai <em>"the living together of unlike organisms"</em> (hidup bersama organisme yang tidak sejenis) — tanpa memandang apakah hubungan itu menguntungkan, netral, atau merugikan. Definisi ini masih digunakan hingga kini sebagai payung untuk mutualisme, komensalisme, dan parasitisme.</p>
+    <ul>
+      <li><strong>1879:</strong> De Bary memperkenalkan istilah "simbiosis".</li>
+      <li><strong>1880-an:</strong> Pierre-Joseph van Beneden membedakan mutualisme, komensalisme, dan parasitisme.</li>
+      <li><strong>1900-an:</strong> Lynn Margulis mengembangkan teori endosimbiosis (mitokondria dan kloroplas berasal dari bakteri yang bersimbiosis dengan sel eukariotik).</li>
+      <li><strong>1990-an–kini:</strong> Simbiosis dipelajari sebagai penggerak utama evolusi dan keanekaragaman hayati.</li>
+    </ul>
+
+    <h3>1.1.2 Mengapa Simbiosis Penting dalam Ekologi?</h3>
+    <p>Simbiosis adalah <strong>"lem" yang merekatkan ekosistem</strong>. Tanpa simbiosis:</p>
+    <ul>
+      <li>Tumbuhan berbunga tidak dapat bereproduksi (tidak ada penyerbuk).</li>
+      <li>Tanaman kacang-kacangan tidak dapat mengikat nitrogen dari udara (tidak ada <em>Rhizobium</em>).</li>
+      <li>Ternak ruminansia (sapi, kambing) tidak dapat mencerna selulosa (tidak ada mikroba rumen).</li>
+      <li>Manusia tidak dapat mencerna makanan dengan baik (tidak ada mikrobioma usus).</li>
+    </ul>
+    <p>Bahkan, Lynn Margulis (1981) berargumen bahwa <strong>sel eukariotik itu sendiri adalah hasil simbiosis</strong>: mitokondria berasal dari bakteri aerob yang bersimbiosis dengan sel inang, dan kloroplas berasal dari cyanobacteria. Jadi, simbiosis bukan hanya fenomena ekologis — ia adalah <strong>penggerak evolusi kehidupan kompleks</strong>.</p>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 1 — Saling Mengenal (Ta'aruf) sebagai Prinsip Kehidupan</div>
+      <div class="arab">يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُمْ مِنْ ذَكَرٍ وَأُنْثَىٰ وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا</div>
+      <p class="terjemah">"Hai manusia, sesungguhnya Kami menciptakan kamu dari seorang laki-laki dan seorang perempuan dan menjadikan kamu berbangsa-bangsa dan bersuku-suku supaya kamu saling mengenal." (QS. Al-Hujurat [49]: 13)</p>
+      <p class="sumber">Prinsip <em>ta'aruf</em> (saling mengenal) adalah fondasi mutualisme: organisme berbeda spesies "saling mengenal" peran masing-masing dan bekerja sama untuk kelangsungan hidup bersama. Keanekaragaman bukan untuk saling meniadakan, tetapi untuk saling melengkapi.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 2 — Larangan Merugikan Orang Lain (Analogi Parasitisme)</div>
+      <div class="arab">يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَأْكُلُوا أَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ</div>
+      <p class="terjemah">"Hai orang-orang yang beriman, janganlah kamu saling memakan harta sesamamu dengan jalan yang batil." (QS. An-Nisa [4]: 29)</p>
+      <p class="sumber">Parasitisme adalah bentuk "memakan hak orang lain" di alam. Dalam Islam, mengambil keuntungan dengan merugikan pihak lain adalah <em>batil</em> (tidak adil). Ayat ini menjadi refleksi etis: manusia harus menghindari perilaku "parasitik" dalam kehidupan sosial.</p>
+    </div>
+  </div>
+
+  <!-- 1.2 -->
+  <div class="section">
+    <h2>1.2 Simbiosis Mutualisme (+/+): Saling Menguntungkan</h2>
+    <p><strong>Simbiosis mutualisme</strong> adalah hubungan antara dua organisme berbeda spesies yang <strong>saling menguntungkan</strong>. Kedua pihak mendapatkan manfaat, dan seringkali hubungan ini bersifat <strong>obligat</strong> (wajib — tidak dapat hidup tanpa pasangan) atau <strong>fakultatif</strong> (tidak wajib — dapat hidup sendiri).</p>
+
+    <h3>1.2.1 Contoh Mutualisme di Alam</h3>
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Pasangan Simbiosis</th><th>Manfaat Pihak 1</th><th>Manfaat Pihak 2</th><th>Jenis (Obligat/Fakultatif)</th><th>Lokasi di Indonesia</th></tr>
+        <tr><td>Lebah ↔ Bunga</td><td>Lebah mendapat nektar & polen sebagai makanan</td><td>Bunga terserbuki → bereproduksi</td><td>Fakultatif</td><td>Seluruh Indonesia</td></tr>
+        <tr><td>Ikan badut ↔ Anemon laut</td><td>Ikan badut mendapat perlindungan dari predator</td><td>Anemon mendapat pupuk dari kotoran ikan badut; ikan badut mengusir pemakan anemon</td><td>Obligat</td><td>Raja Ampat, Bunaken</td></tr>
+        <tr><td>Bakteri <em>Rhizobium</em> ↔ Tanaman kacang-kacangan</td><td>Bakteri mendapat tempat hidup & karbohidrat</td><td>Tanaman mendapat nitrogen yang difiksasi bakteri</td><td>Obligat</td><td>Lahan pertanian Indonesia</td></tr>
+        <tr><td>Manusia ↔ Bakteri <em>E. coli</em> di usus</td><td>Bakteri mendapat tempat hidup & makanan</td><td>Manusia mendapat vitamin K & B12; pencernaan lancar</td><td>Obligat</td><td>Di dalam tubuh setiap manusia</td></tr>
+        <tr><td>Burung jalak ↔ Kerbau</td><td>Burung mendapat kutu & parasit sebagai makanan</td><td>Kerbau bersih dari parasit</td><td>Fakultatif</td><td>Pedesaan Jawa, Sumatra</td></tr>
+        <tr><td>Jamur mikoriza ↔ Akar tumbuhan</td><td>Jamur mendapat karbohidrat dari tumbuhan</td><td>Tumbuhan mendapat air & mineral (terutama fosfor) lebih efisien</td><td>Obligat</td><td>Hutan tropis Indonesia</td></tr>
+        <tr><td>Rayap ↔ Flagellata di usus rayap</td><td>Flagellata mendapat tempat hidup & selulosa</td><td>Rayap dapat mencerna kayu berkat enzim flagellata</td><td>Obligat</td><td>Hutan & rumah di Indonesia</td></tr>
+      </table>
+    </div>
+
+    <h3>1.2.2 Mutualisme Obligat vs Fakultatif</h3>
+    <ul>
+      <li><strong>Mutualisme obligat:</strong> kedua organisme <strong>tidak dapat hidup</strong> tanpa pasangannya. Contoh: ikan badut-anemon, bakteri <em>Rhizobium</em>-kacang, rayap-flagellata. Jika satu hilang, yang lain punah atau sangat terganggu.</li>
+      <li><strong>Mutualisme fakultatif:</strong> kedua organisme <strong>dapat hidup sendiri</strong>, tetapi lebih untung jika bersama. Contoh: lebah-bunga, burung jalak-kerbau. Hubungan ini lebih fleksibel.</li>
+    </ul>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 2: Krisis Penyerbukan Global</div>
+      <p>Populasi lebah madu (<em>Apis mellifera</em>) di seluruh dunia menurun drastis sejak 2006 akibat <em>Colony Collapse Disorder</em> (CCD) — diduga karena pestisida neonicotinoid, parasit <em>Varroa</em>, dan perubahan iklim. Dampaknya: 75% tanaman pangan global (termasuk kopi, apel, almond) bergantung pada penyerbuk. Tanpa lebah, produksi pangan dunia bisa turun 30–40%.</p>
+      <p><strong>Pembelajaran:</strong> mutualisme lebah-bunga adalah <strong>infrastruktur tak terlihat</strong> yang menopang ketahanan pangan manusia. Merusak satu sisi mutualisme berarti merusak seluruh sistem.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 3 — Tolong-Menolong dalam Kebaikan</div>
+      <div class="arab">وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَىٰ ۖ وَلَا تَعَاوَنُوا عَلَى الْإِثْمِ وَالْعُدْوَانِ</div>
+      <p class="terjemah">"Dan tolong-menolonglah kamu dalam (mengerjakan) kebajikan dan takwa, dan jangan tolong-menolong dalam berbuat dosa dan pelanggaran." (QS. Al-Maidah [5]: 2)</p>
+      <p class="sumber">Mutualisme adalah bentuk <em>ta'awun</em> (tolong-menolong) di alam: setiap organisme "menolong" organisme lain sesuai perannya, dan keduanya mendapat "kebajikan" (manfaat). Ini adalah sunnatullah yang patut diteladani dalam kehidupan sosial.</p>
+    </div>
+  </div>
+
+  <!-- 1.3 -->
+  <div class="section">
+    <h2>1.3 Simbiosis Komensalisme (+/0): Satu Untung, Satu Netral</h2>
+    <p><strong>Simbiosis komensalisme</strong> adalah hubungan antara dua organisme di mana <strong>satu pihak diuntungkan, sedangkan pihak lain tidak terpengaruh</strong> (tidak untung, tidak rugi). Hubungan ini seringkali melibatkan organisme kecil yang "menumpang" pada organisme besar.</p>
+
+    <h3>1.3.1 Contoh Komensalisme di Alam</h3>
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Pasangan Simbiosis</th><th>Pihak yang Untung (+)</th><th>Pihak yang Netral (0)</th><th>Mekanisme</th></tr>
+        <tr><td>Ikan remora ↔ Hiu</td><td>Ikan remora mendapat sisa makanan hiu & perlindungan</td><td>Hiu tidak terganggu</td><td>Remora menempel dengan cakram hisap di perut hiu</td></tr>
+        <tr><td>Anggrek epifit ↔ Pohon inang</td><td>Anggrek mendapat tempat tumbuh tinggi (akses cahaya)</td><td>Pohon tidak terganggu (anggrek tidak mengambil hara pohon)</td><td>Anggrek menempel di batang/cabang pohon</td></tr>
+        <tr><td>Tumbuhan paku ↔ Pohon inang</td><td>Paku mendapat tempat tumbuh & akses cahaya</td><td>Pohon tidak terganggu</td><td>Paku menempel di batang pohon</td></tr>
+        <tr><td>Burung membuat sarang ↔ Pohon</td><td>Burung mendapat tempat berlindung</td><td>Pohon tidak terganggu</td><td>Burung membangun sarang di cabang pohon</td></tr>
+        <tr><td>Bakteri kulit ↔ Manusia</td><td>Bakteri mendapat tempat hidup & nutrisi dari keringat</td><td>Manusia tidak terganggu (bahkan kadang terlindungi dari patogen)</td><td>Bakteri hidup di permukaan kulit</td></tr>
+        <tr><td>Ikan kecil ↔ Terumbu karang</td><td>Ikan kecil mendapat tempat berlindung dari predator</td><td>Terumbu karang tidak terganggu</td><td>Ikan bersembunyi di celah karang</td></tr>
+      </table>
+    </div>
+
+    <h3>1.3.2 Komensalisme vs Mutualisme: Kapan Batasnya Kabur?</h3>
+    <p>Dalam ekologi modern, para ilmuwan menyadari bahwa <strong>komensalisme "murni" jarang ada</strong>. Seringkali, hubungan yang tampak komensalisme sebenarnya mutualisme lemah, atau bahkan parasitisme lemah. Contoh:</p>
+    <ul>
+      <li><strong>Anggrek-pohon:</strong> tampak komensalisme, tetapi jika anggrek terlalu banyak, ia dapat menutupi daun pohon → mengurangi fotosintesis → menjadi parasitisme lemah.</li>
+      <li><strong>Ikan remora-hiu:</strong> tampak komensalisme, tetapi beberapa penelitian menunjukkan remora kadang memakan parasit di kulit hiu → mutualisme lemah.</li>
+    </ul>
+    <p>Inilah mengapa ekologi modern lebih suka memandang simbiosis sebagai <strong>spektrum</strong> — dari mutualisme kuat di satu ujung, melalui komensalisme di tengah, hingga parasitisme kuat di ujung lain.</p>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 3: Anggrek Hitam Kalimantan yang Terancam</div>
+      <p>Anggrek hitam (<em>Coelogyne pandurata</em>) adalah anggrek epifit endemik Kalimantan yang hidup menumpang di pohon-pohon hutan hujan. Hubungan ini adalah komensalisme klasik: anggrek mendapat tempat tumbuh, pohon tidak terganggu. Namun, karena perburuan liar dan deforestasi, anggrek hitam kini <strong>terancam punah</strong> (status: Endangered di IUCN). Ketika pohon inangnya ditebang, anggrek kehilangan "rumah" — membuktikan bahwa komensalisme pun rentan terhadap gangguan ekosistem.</p>
+      <p><strong>Pembelajaran:</strong> bahkan hubungan yang tampak "satu arah" tetap bergantung pada kelestarian ekosistem secara keseluruhan.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 4 — Tidak Merugikan dan Tidak Dirugikan</div>
+      <p class="terjemah" style="font-style:normal">Rasulullah ﷺ bersabda: <em>"Tidak boleh membahayakan diri sendiri dan tidak boleh (pula) membahayakan orang lain."</em> (HR. Ibnu Majah no. 2341; hadits hasan)</p>
+      <p class="sumber">Kaedah <em>la darara wa la dirara</em> (tidak boleh merugikan dan tidak boleh dirugikan) ini selaras dengan komensalisme: satu pihak mendapat manfaat tanpa merugikan pihak lain. Ini adalah prinsip etis yang ideal dalam interaksi sosial — mendapat keuntungan tanpa merugikan orang lain.</p>
+    </div>
+  </div>
+
+  <!-- 1.4 -->
+  <div class="section">
+    <h2>1.4 Simbiosis Parasitisme (+/-): Satu Untung, Satu Rugi</h2>
+    <p><strong>Simbiosis parasitisme</strong> adalah hubungan di mana <strong>satu organisme (parasit) diuntungkan, sedangkan organisme lain (inang) dirugikan</strong>. Parasit mengambil nutrisi, energi, atau sumber daya dari inang, seringkali menyebabkan penyakit, kelemahan, atau bahkan kematian inang.</p>
+
+    <h3>1.4.1 Jenis-Jenis Parasit</h3>
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Jenis Parasit</th><th>Ciri</th><th>Contoh</th><th>Dampak pada Inang</th></tr>
+        <tr><td>Ektoparasit</td><td>Hidup di <strong>permukaan</strong> inang</td><td>Kutu kepala, caplak, lintah, <em>Varroa</em> (parasit lebah)</td><td>Gatal, iritasi, kehilangan darah, penularan penyakit</td></tr>
+        <tr><td>Endoparasit</td><td>Hidup di <strong>dalam</strong> inang</td><td>Cacing pita (<em>Taenia</em>), cacing tambang, <em>Plasmodium</em> (penyebab malaria)</td><td>Kekurangan nutrisi, anemia, kerusakan organ, kematian</td></tr>
+        <tr><td>Parasit obligat</td><td><strong>Tidak dapat hidup</strong> tanpa inang</td><td>Virus, bakteri patogen, <em>Plasmodium</em></td><td>Selalu merugikan inang</td></tr>
+        <tr><td>Parasit fakultatif</td><td>Dapat hidup <strong>bebas atau sebagai parasit</strong></td><td>Jamur <em>Candida</em>, bakteri <em>Pseudomonas</em></td><td>Merugikan hanya saat inang lemah</td></tr>
+        <tr><td>Parasitoid</td><td>Parasit yang <strong>akhirnya membunuh</strong> inang</td><td>Tawon parasitoid yang bertelur di ulat</td><td>Inang mati saat larva parasitoid dewasa</td></tr>
+      </table>
+    </div>
+
+    <h3>1.4.2 Contoh Parasitisme di Alam dan Dampaknya</h3>
+    <ul>
+      <li><strong>Benalu (<em>Loranthus</em>) ↔ Pohon inang:</strong> benalu menumpang di cabang pohon, menyerap air dan hara dari inang melalui haustorium. Pohon inang melemah, produksi buah menurun, dan bisa mati jika benalu terlalu banyak. Umum di pohon mangga, rambutan, dan kopi di Indonesia.</li>
+      <li><strong><em>Plasmodium</em> ↔ Nyamuk <em>Anopheles</em> ↔ Manusia:</strong> <em>Plasmodium</em> (parasit) menggunakan nyamuk sebagai vektor untuk menginfeksi manusia. Manusia menderita malaria (demam, anemia, bisa mati). Nyamuk tidak terganggu. Ini adalah contoh <strong>parasitisme dengan vektor</strong>.</li>
+      <li><strong>Cacing pita (<em>Taenia solium</em>) ↔ Manusia:</strong> cacing pita hidup di usus manusia, menyerap nutrisi dari makanan yang dikonsumsi manusia. Manusia mengalami kekurangan gizi, penurunan berat badan, dan gangguan pencernaan.</li>
+      <li><strong>Jamur <em>Ophiocordyceps</em> ↔ Semut:</strong> jamur menginfeksi semut, mengendalikan perilaku semut agar memanjat ke tempat tinggi, lalu jamur tumbuh dari kepala semut dan melepaskan spora. Semut mati. Ini adalah contoh <strong>parasitoid</strong> yang dramatis.</li>
+    </ul>
+
+    <h3>1.4.3 Peran Ekologis Parasit</h3>
+    <p>Meskipun tampak "jahat", parasit memiliki <strong>peran ekologis penting</strong>:</p>
+    <ul>
+      <li><strong>Mengendalikan populasi:</strong> parasit mencegah satu spesies menjadi terlalu dominan (mirip predator).</li>
+      <li><strong>Seleksi alam:</strong> parasit membunuh individu lemah, menyisakan individu kuat → populasi lebih sehat secara genetik.</li>
+      <li><strong>Mendorong keanekaragaman:</strong> parasit mencegah satu spesies mendominasi → spesies lain punya kesempatan → keanekaragaman meningkat.</li>
+      <li><strong>Menggerakkan koevolusi:</strong> inang berevolusi mengembangkan pertahanan; parasit berevolusi mengatasi pertahanan → "perlombaan senjata evolusioner" → keanekaragaman genetik meningkat.</li>
+    </ul>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 4: Malaria dan Dampaknya pada Ekosistem Manusia</div>
+      <p>Malaria disebabkan oleh parasit <em>Plasmodium</em> yang ditularkan melalui nyamuk <em>Anopheles</em>. Di Indonesia, malaria masih endemis di Papua, NTT, dan sebagian Kalimantan. Dampaknya: jutaan orang sakit setiap tahun, produktivitas menurun, kemiskinan meningkat, dan beban kesehatan membesar.</p>
+      <p><strong>Analisis ekologis:</strong> malaria adalah contoh parasitisme yang menunjukkan betapa rapuhnya keseimbangan ekosistem. Deforestasi mengubah habitat nyamuk → populasi nyamuk meningkat → penularan malaria meningkat. Solusinya bukan hanya obat, tetapi juga <strong>restorasi ekosistem</strong> (menanam pohon, mengelola genangan air, menjaga predator alami nyamuk seperti ikan cupang dan capung).</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 5 — Ujian Sakit sebagai Penghapus Dosa</div>
+      <p class="terjemah" style="font-style:normal">Rasulullah ﷺ bersabda: <em>"Tidaklah seorang muslim tertimpa suatu penyakit dan sejenisnya, melainkan Allah akan mengugurkan bersamanya dosa-dosanya seperti pohon yang mengugurkan daun-daunnya."</em> (HR. Bukhari no. 5660 & Muslim no. 2571)</p>
+      <p class="sumber">Dari perspektif spiritual, penyakit (termasuk yang disebabkan parasit) adalah ujian yang dapat menjadi penghapus dosa. Namun, Islam juga memerintahkan <strong>ikhtiar</strong> (berobat) dan <strong>preventif</strong> (menjaga kebersihan, lingkungan). Hadits ini mengajarkan keseimbangan: bersabar atas ujian, tetapi tetap berikhtiar mencegah dan mengobati.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 6 — Larangan Merusak Diri Sendiri dan Orang Lain</div>
+      <div class="arab">وَلَا تُلْقُوا بِأَيْدِيكُمْ إِلَى التَّهْلُكَةِ</div>
+      <p class="terjemah">"Dan janganlah kamu menjatuhkan dirimu sendiri ke dalam kebinasaan." (QS. Al-Baqarah [2]: 195)</p>
+      <p class="sumber">Ayat ini memerintahkan manusia untuk menjaga kesehatan dan lingkungan. Mencegah parasitisme (melalui sanitasi, kebersihan, pengelolaan lingkungan) adalah bentuk <em>hifz an-nafs</em> (menjaga diri) yang diperintahkan Islam.</p>
+    </div>
+  </div>
+
+  <!-- 1.5 -->
+  <div class="section">
+    <h2>1.5 Perbandingan Ketiga Jenis Simbiosis</h2>
+
+    <div class="tabel-wrap">
+      <table class="kunci">
+        <tr><th>Aspek</th><th>Mutualisme (+/+)</th><th>Komensalisme (+/0)</th><th>Parasitisme (+/-)</th></tr>
+        <tr><td>Definisi</td><td>Kedua pihak saling menguntungkan</td><td>Satu untung, satu netral</td><td>Satu untung, satu rugi</td></tr>
+        <tr><td>Simbol</td><td>+ / +</td><td>+ / 0</td><td>+ / −</td></tr>
+        <tr><td>Sifat hubungan</td><td>Kerjasama, saling ketergantungan</td><td>Menumpang, toleransi</td><td>Eksploitasi, merugikan</td></tr>
+        <tr><td>Contoh klasik</td><td>Lebah-bunga, ikan badut-anemon</td><td>Ikan remora-hiu, anggrek-pohon</td><td>Benalu-pohon, cacing pita-manusia</td></tr>
+        <tr><td>Dampak evolusi</td><td>Koevolusi mutualistik (saling adaptasi)</td><td>Adaptasi satu arah</td><td>"Perlombaan senjata" evolusioner</td></tr>
+        <tr><td>Peran ekologis</td><td>Menstabilkan ekosistem, meningkatkan produktivitas</td><td>Menambah kompleksitas tanpa gangguan besar</td><td>Mengendalikan populasi, seleksi alam</td></tr>
+        <tr><td>Analogi sosial</td><td>Gotong royong, kerjasama win-win</td><td>Menumpang tanpa merugikan</td><td>Eksploitasi, ketidakadilan</td></tr>
+        <tr><td>Refleksi spiritual</td><td>QS. Al-Maidah: 2 (tolong-menolong)</td><td>HR. Ibnu Majah (tidak merugikan)</td><td>QS. An-Nisa: 29 (larangan batil)</td></tr>
+      </table>
+    </div>
+
+    <h3>1.5.1 Spektrum Simbiosis: Dari Mutualisme hingga Parasitisme</h3>
+    <p>Dalam ekologi modern, simbiosis dipandang sebagai <strong>spektrum kontinu</strong>, bukan kategori kaku. Suatu hubungan dapat bergeser dari mutualisme ke parasitisme tergantung kondisi lingkungan. Contoh:</p>
+    <ul>
+      <li><strong>Jamur mikoriza-tumbuhan:</strong> mutualisme saat hara tanah rendah (jamur membantu tumbuhan); tetapi saat hara tanah melimpah, jamur menjadi "beban" karena tumbuhan harus memberi karbohidrat tanpa mendapat manfaat signifikan → bergeser ke komensalisme atau parasitisme lemah.</li>
+      <li><strong>Bakteri usus-manusia:</strong> mutualisme saat bakteri seimbang; tetapi jika bakteri patogen dominan → parasitisme (infeksi).</li>
+    </ul>
+
+    <div class="box box-waspada">
+      <div class="judul">⚠️ Miskonsepsi yang Sering Terjadi</div>
+      <ul>
+        <li>❌ "Simbiosis selalu menguntungkan." → Salah: simbiosis mencakup mutualisme, komensalisme, <em>dan</em> parasitisme.</li>
+        <li>❌ "Parasit selalu jahat dan harus dibasmi." → Salah: parasit memiliki peran ekologis penting (mengendalikan populasi, seleksi alam).</li>
+        <li>❌ "Komensalisme berarti tidak ada interaksi." → Salah: ada interaksi, tetapi dampaknya netral untuk satu pihak.</li>
+        <li>❌ "Mutualisme selalu obligat." → Salah: mutualisme bisa fakultatif (lebah-bunga) atau obligat (ikan badut-anemon).</li>
+        <li>❌ "Benalu adalah tumbuhan, jadi produsen." → Benalu adalah <strong>parasit</strong>: ia memiliki klorofil (bisa fotosintesis), tetapi juga mengambil air & hara dari inang → semi-parasit.</li>
+      </ul>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 7 — Keseimbangan dalam Segala Sesuatu</div>
+      <div class="arab">إِنَّا كُلَّ شَيْءٍ خَلَقْنَاهُ بِقَدَرٍ</div>
+      <p class="terjemah">"Sesungguhnya Kami menciptakan segala sesuatu menurut ukuran." (QS. Al-Qamar [54]: 49)</p>
+      <p class="sumber">Setiap jenis simbiosis — mutualisme, komensalisme, parasitisme — diciptakan Allah dengan "ukuran" (kadar) tertentu. Parasitisme bukan "kejahatan", melainkan bagian dari keseimbangan ekosistem yang Allah tetapkan. Memahami ini membantu kita melihat alam dengan hikmah, bukan dengan antropomorfisme (menilai alam dengan standar moral manusia).</p>
+    </div>
+  </div>
+
+  <!-- 1.6 -->
+  <div class="section">
+    <h2>1.6 Aktivitas: Mengamati Simbiosis di Lingkungan Sekitar</h2>
+    <p><strong>Judul:</strong> "Detektif Simbiosis: Mencari Jejak Interaksi di Halaman Sekolah" &nbsp;|&nbsp; <strong>Waktu:</strong> 2 JP &nbsp;|&nbsp; <strong>Alat:</strong> lup, kamera ponsel, alat tulis, buku identifikasi, aplikasi iNaturalist/PlantNet.</p>
+    <ol>
+      <li>Bentuk kelompok 4–5 orang. Jelajahi area sekolah (taman, kebun, tepi sungai, dinding bangunan).</li>
+      <li><strong>Tugas:</strong> Temukan minimal 6 contoh simbiosis (2 mutualisme, 2 komensalisme, 2 parasitisme). Dokumentasikan dengan foto/gambar.</li>
+      <li>Untuk setiap contoh, catat: (a) nama organisme, (b) jenis simbiosis, (c) manfaat/rugi masing-masing pihak, (d) bukti pengamatan.</li>
+      <li><strong>Analisis:</strong> Pilih satu contoh simbiosis. Diskusikan: apa yang terjadi jika satu organisme hilang? Bagaimana dampaknya pada ekosistem?</li>
+      <li><strong>Presentasi:</strong> Buat poster "Peta Simbiosis Sekolah" dengan foto, diagram, dan analisis. Presentasikan di kelas.</li>
+      <li><strong>Refleksi:</strong> Tuliskan 1 paragraf: "Simbiosis mana yang paling mengagumkan menurutmu? Mengapa? Kaitkan dengan nilai kehidupan sosial (gotong royong, keadilan, toleransi)."</li>
+    </ol>
+    <div class="box box-tips">
+      <div class="judul">💡 Indikator Keberhasilan Pertemuan 4</div>
+      <p>Setelah mempelajari pertemuan ini, peserta didik mampu: (1) menjelaskan pengertian simbiosis dan tiga jenisnya; (2) memberikan minimal 3 contoh konkret untuk masing-masing jenis simbiosis; (3) menganalisis dampak ekologis simbiosis; (4) membedakan mutualisme obligat dan fakultatif; serta (5) menyajikan minimal 3 dalil tentang kerjasama, keadilan, dan keseimbangan.</p>
+    </div>
+  </div>
+
+  <!-- KESIMPULAN -->
+  <div class="section">
+    <h2>Kesimpulan</h2>
+    <p>Simbiosis adalah bahasa interaksi antarorganisme yang mengikat ekosistem menjadi satu kesatuan fungsional. Tiga bentuk utama simbiosis — <strong>mutualisme (+/+)</strong>, <strong>komensalisme (+/0)</strong>, dan <strong>parasitisme (+/-)</strong> — mewakili spektrum hubungan dari kerjasama penuh hingga eksploitasi.</p>
+    <p><strong>Mutualisme</strong> adalah fondasi kestabilan ekosistem: lebah-bunga, ikan badut-anemon, bakteri <em>Rhizobium</em>-kacang, dan mikrobioma usus manusia adalah contoh bagaimana kehidupan saling menopang. <strong>Komensalisme</strong> menunjukkan bahwa tidak semua interaksi harus "win-win" — menumpang tanpa merugikan pun adalah bentuk koeksistensi yang sah. <strong>Parasitisme</strong>, meskipun tampak merugikan, memiliki peran ekologis penting dalam mengendalikan populasi dan mendorong seleksi alam.</p>
+    <p>Perspektif Islam memperkaya pemahaman ini: QS. Al-Hujurat [49]: 13 (ta'aruf) adalah fondasi mutualisme; QS. Al-Maidah [5]: 2 (tolong-menolong) adalah prinsip mutualisme sosial; HR. Ibnu Majah (tidak merugikan) adalah prinsip komensalisme; QS. An-Nisa [4]: 29 (larangan batil) adalah larangan parasitisme sosial; dan QS. Al-Qamar [54]: 49 (segala sesuatu diciptakan berukur) mengingatkan bahwa bahkan parasitisme adalah bagian dari keseimbangan yang Allah tetapkan. Pertemuan berikutnya (Pertemuan 5) akan membahas interaksi antarorganisme lainnya: predasi, kompetisi, dan netralisme.</p>
+  </div>
+
+  <!-- DAFTAR PUSTAKA -->
+  <div class="section">
+    <h2>📚 Daftar Pustaka</h2>
+    <ol>
+      <li>Begon, M., Townsend, C. R., & Harper, J. L. (2006). <em>Ecology: From Individuals to Ecosystems</em> (4th ed.). Blackwell Publishing.</li>
+      <li>Bronstein, J. L. (2015). <em>Mutualism</em>. Oxford University Press.</li>
+      <li>Campbell, N. A., Urey, L., & Cain, M. L. (2020). <em>Biology: Concepts & Connections</em> (9th ed.). Pearson.</li>
+      <li>De Bary, A. (1879). <em>Die Erscheinung der Symbiose</em>. Strasbourg: Trübner.</li>
+      <li>Margulis, L. (1981). <em>Symbiosis in Cell Evolution</em>. W. H. Freeman.</li>
+      <li>Poulin, R. (2011). <em>Evolutionary Ecology of Parasites</em> (2nd ed.). Princeton University Press.</li>
+      <li>Resosardjono, S. (2004). <em>Ekologi: Lingkungan, Keanekaragaman Hayati, dan Pembangunan</em>. Jakarta: Kompas.</li>
+      <li>Smith, T. M., & Smith, R. L. (2015). <em>Elements of Ecology</em> (9th ed.). Pearson.</li>
+      <li>Kementerian Pendidikan Dasar dan Menengah RI. (2025). <em>Buku Teks Biologi SMA/MA Kelas X</em>. Jakarta: Kemendikdasmen.</li>
+      <li>Putri, M. E. (2026). <em>Biologi: Ekosistem dan Interaksinya — Perubahan dan Pelestarian Lingkungan Hidup</em>. Bukittinggi: SMA IT ABI CENTER.</li>
+      <li>Al-Qur'an al-Karim: QS. Al-Baqarah [2]: 195; QS. An-Nisa [4]: 29; QS. Al-Maidah [5]: 2; QS. Al-Hujurat [49]: 13; QS. Al-Qamar [54]: 49. HR. Bukhari no. 5660 & Muslim no. 2571 (sakit sebagai penghapus dosa); HR. Ibnu Majah no. 2341 (tidak merugikan); HR. Muslim no. 2586 (umat Islam seperti satu tubuh).</li>
+    </ol>
+  </div>
+
+  <!-- UJI FORMATIF -->
+  <div class="uji" id="uji">
+    <h2>📋 Uji Formatif Pertemuan 4</h2>
+    <p class="sub">📝 Bagian A: Pilihan Ganda (10 soal × 10 poin) &nbsp;|&nbsp; ✍️ Bagian B: Essay (5 soal × 20 poin) &nbsp;|&nbsp; 📚 Materi: Simbiosis mutualisme, komensalisme, parasitisme, contoh konkret, perspektif Islam</p>
+
+    <form id="formUji" action="https://formsubmit.co/monikaekaputri23@gmail.com" method="POST" target="_blank">
+      <input type="hidden" name="_subject" id="subjekEmail" value="Hasil Uji Formatif 4 - BIOLOGI">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_honey" style="display:none">
+      <input type="hidden" name="Skor_Bagian_A" id="skorAHidden" value="">
+      <input type="hidden" name="Skor_Bagian_B" id="skorBHidden" value="">
+      <input type="hidden" name="Skor_Total" id="skorTotalHidden" value="">
+      <input type="hidden" name="Predikat" id="predikatHidden" value="">
+
+      <div class="peringatan" id="peringatan"></div>
+
+      <!-- DATA PESERTA -->
+      <div class="fieldset">
+        <legend>📋 Data Peserta Didik</legend>
+        <div class="grid2">
+          <div><label>* Nama Lengkap <span class="wajib">*</span></label><input type="text" name="Nama_Lengkap" id="nama" placeholder="Nama lengkap"></div>
+          <div><label>* NIS / NISN <span class="wajib">*</span></label><input type="text" name="NIS_NISN" id="nis" placeholder="Nomor induk siswa"></div>
+          <div><label>* Kelas <span class="wajib">*</span></label>
+            <select name="Kelas" id="kelas">
+              <option value="">— Pilih Kelas —</option>
+              <option>X IPA</option><option>XI IPA</option><option>XII IPA</option>
+              <option>X IPS</option><option>XI IPS</option><option>XII IPS</option>
+            </select>
+          </div>
+          <div><label>📅 Tanggal Ujian <span class="wajib">*</span></label><input type="date" name="Tanggal_Ujian" id="tanggal"></div>
+          <div><label>Asrama / Non-Asrama</label>
+            <select name="Asrama"><option value="">— Opsional —</option><option>Asrama</option><option>Non-Asrama</option></select>
+          </div>
+          <div><label>Wali Kelas</label><input type="text" name="Wali_Kelas" placeholder="Opsional"></div>
+        </div>
+      </div>
+
+      <!-- BAGIAN A -->
+      <div class="fieldset">
+        <legend>📋 Bagian A – Pilihan Ganda (Skor 10/soal)</legend>
+        <div class="soal"><p class="tanya">1. Simbiosis di mana kedua organisme saling menguntungkan disebut...</p>
+          <label class="opsi"><input type="radio" name="pg1" value="a"> a. Parasitisme</label>
+          <label class="opsi"><input type="radio" name="pg1" value="b"> b. Mutualisme</label>
+          <label class="opsi"><input type="radio" name="pg1" value="c"> c. Komensalisme</label>
+          <label class="opsi"><input type="radio" name="pg1" value="d"> d. Predasi</label></div>
+        <div class="soal"><p class="tanya">2. Hubungan antara ikan remora dan hiu, di mana remora mendapat sisa makanan dan hiu tidak terganggu, adalah contoh...</p>
+          <label class="opsi"><input type="radio" name="pg2" value="a"> a. Komensalisme</label>
+          <label class="opsi"><input type="radio" name="pg2" value="b"> b. Mutualisme</label>
+          <label class="opsi"><input type="radio" name="pg2" value="c"> c. Parasitisme</label>
+          <label class="opsi"><input type="radio" name="pg2" value="d"> d. Kompetisi</label></div>
+        <div class="soal"><p class="tanya">3. Benalu yang hidup di pohon mangga dan menyerap air serta hara dari inangnya merupakan contoh...</p>
+          <label class="opsi"><input type="radio" name="pg3" value="a"> a. Mutualisme</label>
+          <label class="opsi"><input type="radio" name="pg3" value="b"> b. Komensalisme</label>
+          <label class="opsi"><input type="radio" name="pg3" value="c"> c. Parasitisme</label>
+          <label class="opsi"><input type="radio" name="pg3" value="d"> d. Netralisme</label></div>
+        <div class="soal"><p class="tanya">4. Contoh mutualisme obligat (wajib) adalah...</p>
+          <label class="opsi"><input type="radio" name="pg4" value="a"> a. Burung jalak dan kerbau</label>
+          <label class="opsi"><input type="radio" name="pg4" value="b"> b. Ikan badut dan anemon laut</label>
+          <label class="opsi"><input type="radio" name="pg4" value="c"> c. Lebah dan bunga</label>
+          <label class="opsi"><input type="radio" name="pg4" value="d"> d. Anggrek dan pohon inang</label></div>
+        <div class="soal"><p class="tanya">5. Simbol (+/0) dalam ekologi menunjukkan jenis simbiosis...</p>
+          <label class="opsi"><input type="radio" name="pg5" value="a"> a. Komensalisme</label>
+          <label class="opsi"><input type="radio" name="pg5" value="b"> b. Mutualisme</label>
+          <label class="opsi"><input type="radio" name="pg5" value="c"> c. Parasitisme</label>
+          <label class="opsi"><input type="radio" name="pg5" value="d"> d. Predasi</label></div>
+        <div class="soal"><p class="tanya">6. Parasit yang hidup di permukaan tubuh inang (seperti kutu kepala) disebut...</p>
+          <label class="opsi"><input type="radio" name="pg6" value="a"> a. Endoparasit</label>
+          <label class="opsi"><input type="radio" name="pg6" value="b"> b. Parasitoid</label>
+          <label class="opsi"><input type="radio" name="pg6" value="c"> c. Ektoparasit</label>
+          <label class="opsi"><input type="radio" name="pg6" value="d"> d. Parasit fakultatif</label></div>
+        <div class="soal"><p class="tanya">7. Lebah yang menghisap nektar bunga sekaligus membantu penyerbukan adalah contoh...</p>
+          <label class="opsi"><input type="radio" name="pg7" value="a"> a. Komensalisme</label>
+          <label class="opsi"><input type="radio" name="pg7" value="b"> b. Mutualisme</label>
+          <label class="opsi"><input type="radio" name="pg7" value="c"> c. Parasitisme</label>
+          <label class="opsi"><input type="radio" name="pg7" value="d"> d. Netralisme</label></div>
+        <div class="soal"><p class="tanya">8. Dalam simbiosis parasitisme, pihak yang dirugikan disebut...</p>
+          <label class="opsi"><input type="radio" name="pg8" value="a"> a. Parasit</label>
+          <label class="opsi"><input type="radio" name="pg8" value="b"> b. Pred

@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 3: Tingkatan Organisasi Kehidupan — BIOLOGI</title>
+<meta name="description" content="Materi Pertemuan 3 Buku BIOLOGI: Tingkatan organisasi kehidupan dari individu, populasi, komunitas, ekosistem, bioma, hingga biosfer, dinamika populasi, bioma Indonesia, serta uji formatif interaktif.">
+<style>
+  :root{
+    --hijau-gelap:#14532d; --hijau:#16a34a; --hijau-muda:#dcfce7; --krem:#f0fdf4;
+    --teks:#1f2937; --abu:#6b7280; --biru:#e0f2fe; --biru-tks:#075985;
+    --ungu:#f3e8ff; --ungu-tks:#6b21a8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}
+  html{scroll-behavior:smooth}
+  body{color:var(--teks);background:var(--krem);line-height:1.7}
+  a{text-decoration:none}
+  .container{width:min(980px,94%);margin:0 auto}
+
+  nav{position:sticky;top:0;z-index:50;background:rgba(20,83,45,.97);backdrop-filter:blur(6px)}
+  nav .container{display:flex;justify-content:space-between;align-items:center;padding:13px 0;flex-wrap:wrap;gap:8px}
+  .logo{color:#fff;font-weight:800;font-size:1.05rem}
+  .logo span{color:#86efac}
+  nav ul{display:flex;gap:18px;list-style:none;flex-wrap:wrap}
+  nav ul a{color:#d1fae5;font-size:.88rem;font-weight:600;transition:.2s}
+  nav ul a:hover{color:#fff}
+
+  header.bab{background:linear-gradient(135deg,#14532d,#166534 60%,#15803d);color:#fff;padding:64px 0 56px;text-align:center}
+  header.bab .label{display:inline-block;background:rgba(134,239,172,.2);border:1px solid rgba(134,239,172,.6);color:#bbf7d0;padding:5px 18px;border-radius:999px;font-weight:700;font-size:.85rem;margin-bottom:16px}
+  header.bab h1{font-size:clamp(1.6rem,4vw,2.5rem);margin-bottom:12px;line-height:1.25}
+  header.bab p{color:#dcfce7;max-width:680px;margin:0 auto 26px}
+  .btn{display:inline-block;padding:12px 24px;border-radius:10px;font-weight:700;transition:.25s;margin:5px}
+  .btn-primary{background:#86efac;color:#14532d}
+  .btn-primary:hover{background:#bbf7d0;transform:translateY(-2px)}
+  .btn-outline{border:2px solid #86efac;color:#86efac}
+  .btn-outline:hover{background:#86efac;color:#14532d}
+  .btn-kecil{padding:9px 18px;font-size:.85rem}
+
+  main{padding:48px 0}
+  .section{background:#fff;border-radius:14px;padding:34px;margin-bottom:30px;box-shadow:0 6px 20px rgba(20,83,45,.07)}
+  .section h2{color:var(--hijau-gelap);font-size:1.5rem;margin-bottom:16px;padding-bottom:10px;border-bottom:3px solid var(--hijau)}
+  .section h3{color:var(--hijau);font-size:1.15rem;margin:22px 0 10px}
+  .section h4{color:var(--hijau-gelap);font-size:1.02rem;margin:18px 0 8px}
+  .section p{margin-bottom:12px;text-align:justify}
+  .section ul,.section ol{margin:0 0 14px 26px}
+  .section li{margin-bottom:6px}
+  .section strong{color:var(--hijau-gelap)}
+
+  .box{border-radius:12px;padding:20px 22px;margin:18px 0;border-left:6px solid}
+  .box .judul{font-weight:800;margin-bottom:8px}
+  .box-konsep{background:var(--hijau-muda);border-color:var(--hijau)}
+  .box-kasus{background:var(--biru);border-color:var(--biru-tks)}
+  .box-kasus .judul{color:var(--biru-tks)}
+  .box-refleksi{background:var(--ungu);border-color:var(--ungu-tks)}
+  .box-refleksi .judul{color:var(--ungu-tks)}
+  .box-dalil{background:#ecfdf5;border:1px solid #059669;border-left:6px solid #059669}
+  .box-dalil .judul{color:#047857}
+  .box-dalil .arab{font-size:1.35rem;text-align:right;direction:rtl;font-family:'Traditional Arabic','Scheherazade New',serif;line-height:2;margin:8px 0;color:#065f46}
+  .box-dalil .terjemah{font-style:italic;color:#374151}
+  .box-dalil .sumber{font-size:.85rem;color:var(--abu);margin-top:6px}
+  .box-tips{background:#fefce8;border-color:#eab308}
+  .box-tips .judul{color:#a16207}
+  .box-waspada{background:#fef2f2;border-color:#dc2626}
+  .box-waspada .judul{color:#b91c1c}
+  .box-video{background:#111827;color:#e5e7eb;text-align:center;padding:26px}
+  .box-video .judul{color:#fbbf24}
+  .box-video small{color:#9ca3af}
+
+  .tabel-wrap{overflow-x:auto;margin:16px 0}
+  table{width:100%;border-collapse:collapse;font-size:.92rem;background:#fff}
+  th{background:var(--hijau-gelap);color:#fff;padding:11px 12px;text-align:left}
+  td{padding:10px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top}
+  tr:nth-child(even) td{background:#f8fafc}
+  table.kunci td:first-child{font-weight:700;color:var(--hijau-gelap)}
+
+  .uji{background:#fff;border-radius:14px;padding:34px;box-shadow:0 6px 20px rgba(20,83,45,.1);border-top:6px solid var(--hijau-gelap)}
+  .uji h2{color:var(--hijau-gelap);text-align:center;font-size:1.5rem;margin-bottom:6px}
+  .uji .sub{text-align:center;color:var(--abu);font-size:.9rem;margin-bottom:22px}
+  .fieldset{border:2px solid var(--hijau-muda);border-radius:12px;padding:20px;margin-bottom:22px}
+  .fieldset legend{font-weight:800;color:var(--hijau-gelap);padding:0 10px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font-weight:600;font-size:.9rem;margin-bottom:5px;color:#374151}
+  input[type=text],input[type=date],select,textarea{width:100%;padding:11px 13px;border:1.5px solid #d1d5db;border-radius:8px;font-size:.95rem;font-family:inherit;background:#fff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--hijau);box-shadow:0 0 0 3px rgba(22,163,74,.15)}
+  textarea{min-height:90px;resize:vertical}
+  .soal{margin-bottom:20px;padding-bottom:14px;border-bottom:1px dashed #e5e7eb}
+  .soal p.tanya{font-weight:600;margin-bottom:10px}
+  .opsi{display:block;margin-bottom:7px;padding:9px 13px;border:1.5px solid #e5e7eb;border-radius:8px;cursor:pointer;transition:.15s;font-size:.93rem}
+  .opsi:hover{border-color:var(--hijau);background:var(--krem)}
+  .opsi input{margin-right:10px;accent-color:var(--hijau)}
+  .opsi.terpilih{border-color:var(--hijau);background:var(--hijau-muda)}
+  .wajib{color:#dc2626}
+  .peringatan{display:none;background:#fef2f2;border:1.5px solid #fca5a5;color:#b91c1c;padding:14px 18px;border-radius:10px;margin-bottom:18px;font-weight:600}
+  .hasil{display:none;background:var(--hijau-muda);border:2px solid var(--hijau);border-radius:12px;padding:24px;margin:20px 0;text-align:center}
+  .hasil .angka{font-size:3rem;font-weight:800;color:var(--hijau-gelap)}
+  .hasil .rincian{color:#374151;margin:8px 0}
+  .hasil .predikat{display:inline-block;background:var(--hijau-gelap);color:#fff;padding:6px 20px;border-radius:999px;font-weight:700;margin-top:8px}
+  .hasil .feedback{text-align:left;margin-top:16px;font-size:.9rem;background:#fff;border-radius:10px;padding:16px}
+  .aksi{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
+  .aksi .btn{margin:0;font-size:.9rem}
+  .btn-kirim{background:var(--hijau-gelap);color:#fff}
+  .btn-kirim:hover{background:#166534}
+  .btn-hijau{background:var(--hijau);color:#fff}
+  .btn-hijau:hover{background:#15803d}
+  .btn-merah{background:#fff;border:2px solid #dc2626;color:#dc2626}
+  .btn-merah:hover{background:#dc2626;color:#fff}
+  .status-kirim{display:none;margin-top:14px;padding:12px 16px;border-radius:10px;font-weight:600;text-align:center}
+  .sukses{background:#dcfce7;color:#166534;border:1.5px solid #86efac}
+  .gagal{background:#fef2f2;color:#b91c1c;border:1.5px solid #fca5a5}
+
+  .footnav{text-align:center;margin:34px 0;font-size:.95rem}
+  .footnav a{color:var(--hijau-gelap);font-weight:700}
+  .footnav a:hover{text-decoration:underline}
+
+  footer.site{background:#0f2e1c;color:#9ca3af;text-align:center;padding:28px 0;font-size:.85rem}
+  footer.site a{color:#86efac}
+
+  @media(max-width:700px){.grid2{grid-template-columns:1fr}}
+  @media print{
+    nav,.btn,header.bab .aksi-top,.footnav,.aksi,.status-kirim,.peringatan{display:none!important}
+    .section,.uji{box-shadow:none;border:1px solid #ddd}
+    body{background:#fff}
+  }
+</style>
+</head>
+<body id="top">
+
+<nav>
+  <div class="container">
+    <div class="logo">🌿 BIOLOGI <span>— SMA IT ABI CENTER</span></div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+      <li><a href="respon-pembaca.html" target="_blank">Respon Pembaca</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="bab">
+  <div class="container">
+    <span class="label">📘 BAB 1 • Pertemuan 3 dari 18</span>
+    <h1>Tingkatan Organisasi Kehidupan: Individu, Populasi, Komunitas, Ekosistem, Bioma, dan Biosfer</h1>
+    <p>Menelusuri hierarki kehidupan dari satuan terkecil (individu) hingga satuan terbesar (biosfer), memahami dinamika populasi, karakteristik komunitas, keanekaragaman bioma di Indonesia dan dunia, serta peran biosfer sebagai satu-satunya "rumah" kehidupan — dilengkapi perspektif Al-Qur'an dan Hadits.</p>
+    <div class="aksi-top">
+      <a class="btn btn-outline btn-kecil" href="2.html">← Pertemuan 2</a>
+      <a class="btn btn-primary btn-kecil" href="#sub1">📖 Mulai Membaca</a>
+      <a class="btn btn-outline btn-kecil" href="4.html">Pertemuan 4 →</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="container">
+
+  <!-- PENDAHULUAN -->
+  <div class="section">
+    <h2>Pendahuluan</h2>
+    <p>Pada Pertemuan 1 dan 2, kita telah mengenal ekosistem beserta komponen biotik dan abiotiknya. Namun, untuk memahami ekosistem secara utuh, kita perlu melihatnya sebagai bagian dari <strong>hierarki organisasi kehidupan</strong> — dari satuan terkecil hingga terbesar. Hierarki ini adalah cara para ekolog memandang alam: bukan sebagai kumpulan acak, melainkan sebagai sistem bertingkat yang saling membangun.</p>
+    <p>Bayangkan Anda sedang melihat sebuah hutan dari ketinggian berbeda. Dari dekat, Anda melihat seekor harimau (<em>individu</em>). Mundur sedikit, Anda melihat sekumpulan harimau yang hidup di hutan itu (<em>populasi</em>). Mundur lagi, Anda melihat harimau, rusa, pohon, burung, jamur, dan sungai hidup bersama (<em>komunitas</em>). Lebih luas lagi, seluruh komponen hidup dan tak hidup di hutan itu berinteraksi (<em>ekosistem</em>). Lebih luas lagi, Anda melihat hutan hujan tropis yang membentang ribuan kilometer dengan ciri khas yang sama (<em>bioma</em>). Dan dari luar angkasa, Anda melihat seluruh kehidupan di Bumi (<em>biosfer</em>).</p>
+    <p>Pertemuan ini akan membedah keenam tingkatan tersebut satu per satu, dilengkapi konsep dinamika populasi (natalitas, mortalitas, migrasi), karakteristik komunitas, tujuh bioma utama dunia plus bioma khas Indonesia, serta posisi biosfer sebagai "rumah" kehidupan yang tak tergantikan. Pertemuan ini menjadi fondasi untuk materi berikutnya: interaksi antarorganisme (Pertemuan 4–5), aliran energi (Pertemuan 6), dan daur biogeokimia (Pertemuan 7).</p>
+
+    <div class="box box-video">
+      <div class="judul">🎬 Video: Hierarki Organisasi Kehidupan — Dari Individu hingga Biosfer</div>
+      <p>Saksikan visualisasi perjalanan dari seekor organisme tunggal hingga keseluruhan kehidupan di Bumi.</p>
+      <small>Sumber: Youtube / Kanal Pendidikan Biologi</small>
+    </div>
+
+    <div class="box box-konsep">
+      <div class="judul">🔑 Konsep Kunci</div>
+      <p><strong>Individu:</strong> satu organisme tunggal dari suatu spesies.</p>
+      <p><strong>Populasi:</strong> sekumpulan individu dari spesies yang sama yang hidup di area dan waktu tertentu.</p>
+      <p><strong>Komunitas:</strong> seluruh populasi dari berbagai spesies yang hidup dan berinteraksi di area tertentu.</p>
+      <p><strong>Ekosistem:</strong> komunitas + lingkungan abiotiknya yang saling berinteraksi.</p>
+      <p><strong>Bioma:</strong> kumpulan ekosistem dengan ciri iklim, vegetasi, dan fauna khas yang membentang luas.</p>
+      <p><strong>Biosfer:</strong> lapisan kehidupan di Bumi yang mencakup seluruh ekosistem dan bioma.</p>
+    </div>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 1: Populasi Harimau Sumatra yang Terancam</div>
+      <p>Pada tahun 1970-an, populasi harimau Sumatra (<em>Panthera tigris sumatrae</em>) diperkirakan mencapai 1.000 ekor. Pada 2023, jumlahnya tersisa sekitar 400 ekor di alam liar. Penyebabnya: perburuan, hilangnya habitat akibat deforestasi, dan konflik dengan manusia. Ketika populasi harimau menurun, populasi rusa dan babi hutan meledak → vegetasi hutan rusak → ekosistem hutan Sumatra terganggu.</p>
+      <p><strong>Pembelajaran:</strong> perubahan pada satu tingkat organisasi (populasi harimau) berdampak pada tingkat di atasnya (komunitas, ekosistem, bahkan bioma hutan hujan tropis). Ini membuktikan hierarki kehidupan saling terhubung.</p>
+    </div>
+
+    <div class="box box-refleksi">
+      <div class="judul">💭 Refleksi & Tadabbur: Keberagaman sebagai Sunnatullah</div>
+      <p>Allah menciptakan kehidupan dalam tingkatan dan keberagaman yang teratur. Dalam QS. Al-Hujurat [49]: 13, Allah berfirman: <em>"Kami jadikan kamu berbangsa-bangsa dan bersuku-suku supaya kamu saling mengenal."</em> Prinsip <em>ta'aruf</em> (saling mengenal) ini juga berlaku pada keanekaragaman hayati: setiap spesies, setiap populasi, setiap komunitas memiliki peran unik dalam biosfer. Memahami hierarki kehidupan adalah bentuk <em>tadabbur</em> atas keteraturan ciptaan Allah.</p>
+    </div>
+  </div>
+
+  <!-- 1.1 -->
+  <div class="section" id="sub1">
+    <h2>1.1 Landasan Teoretis: Hierarki Organisasi Kehidupan</h2>
+    <p>Konsep hierarki organisasi kehidupan pertama kali dirumuskan secara sistematis oleh ekolog modern pada abad ke-20, meskipun pengamatan tentang tingkatan kehidupan telah ada sejak zaman Aristoteles. Hierarki ini membantu ekolog memahami fenomena alam pada skala yang berbeda.</p>
+
+    <h3>1.1.1 Sejarah Konsep Hierarki Ekologis</h3>
+    <ul>
+      <li><strong>Aristoteles (384–322 SM):</strong> mengklasifikasikan organisme berdasarkan kompleksitas, cikal bakal pemikiran hierarki.</li>
+      <li><strong>Ernst Haeckel (1866):</strong> memperkenalkan istilah "ekologi" dan menekankan hubungan organisme dengan lingkungannya.</li>
+      <li><strong>Arthur Tansley (1935):</strong> memperkenalkan konsep ekosistem sebagai satuan fungsional.</li>
+      <li><strong>Eugene Odum (1971):</strong> menyempurnakan hierarki ekologis modern dalam <em>Fundamentals of Ecology</em>.</li>
+      <li><strong>Vladimir Vernadsky (1926):</strong> memperkenalkan konsep <em>biosfer</em> sebagai lapisan kehidupan global.</li>
+    </ul>
+
+    <h3>1.1.2 Diagram Hierarki Organisasi Kehidupan</h3>
+    <div class="tabel-wrap">
+      <table class="kunci">
+        <tr><th>Tingkatan</th><th>Definisi</th><th>Contoh Konkret</th><th>Skala</th></tr>
+        <tr><td>Individu</td><td>Satu organisme tunggal</td><td>Seekor harimau Sumatra</td><td>Terkecil</td></tr>
+        <tr><td>Populasi</td><td>Kumpulan individu satu spesies di area tertentu</td><td>Seluruh harimau Sumatra di Taman Nasional Kerinci Seblat</td><td>Lokal</td></tr>
+        <tr><td>Komunitas</td><td>Seluruh populasi berbagai spesies di area tertentu</td><td>Harimau, rusa, pohon meranti, burung, jamur di hutan Sumatra</td><td>Lokal</td></tr>
+        <tr><td>Ekosistem</td><td>Komunitas + lingkungan abiotiknya</td><td>Hutan hujan tropis Sumatra beserta sungai, tanah, iklimnya</td><td>Regional</td></tr>
+        <tr><td>Bioma</td><td>Kumpulan ekosistem dengan ciri iklim & vegetasi khas</td><td>Bioma hutan hujan tropis (Sumatra, Kalimantan, Amazon, Kongo)</td><td>Global</td></tr>
+        <tr><td>Biosfer</td><td>Seluruh kehidupan di Bumi</td><td>Seluruh ekosistem dan bioma di planet Bumi</td><td>Terbesar</td></tr>
+      </table>
+    </div>
+
+    <h3>1.1.3 Prinsip Emergensi dalam Hierarki</h3>
+    <p>Setiap tingkatan dalam hierarki memiliki <strong>sifat emergen</strong> — sifat yang tidak dimiliki oleh tingkatan di bawahnya. Contoh: seekor harimau (individu) dapat berburu, tetapi sifat "regulasi populasi mangsa" hanya muncul pada tingkat populasi. Sifat "rantai makanan" hanya muncul pada tingkat komunitas. Sifat "daur biogeokimia" hanya muncul pada tingkat ekosistem. Prinsip ini penting: <strong>keseluruhan lebih dari sekadar jumlah bagian-bagiannya</strong>.</p>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 1 — Allah Menciptakan Berpasang-pasangan dan Beragam</div>
+      <div class="arab">وَمِنْ آيَاتِهِ خَلْقُ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافُ أَلْسِنَتِكُمْ وَأَلْوَانِكُمْ ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِلْعَالِمِينَ</div>
+      <p class="terjemah">"Dan di antara tanda-tanda kekuasaan-Nya ialah menciptakan langit dan bumi dan berlain-lainan bahasamu dan warna kulitmu. Sesungguhnya pada yang demikian itu benar-benar terdapat tanda-tanda bagi orang-orang yang mengetahui." (QS. Ar-Rum [30]: 22)</p>
+      <p class="sumber">Ayat ini menegaskan bahwa keberagaman (spesies, populasi, komunitas) adalah <em>ayat</em> (tanda) kekuasaan Allah. Keanekaragaman hayati adalah cerminan keanekaragaman manusia.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 2 — Air sebagai Sumber Kehidupan (Biosfer)</div>
+      <div class="arab">وَجَعَلْنَا مِنَ الْمَاءِ كُلَّ شَيْءٍ حَيٍّ ۖ أَفَلَا يُؤْمِنُونَ</div>
+      <p class="terjemah">"Dan dari air Kami jadikan segala sesuatu yang hidup. Maka mengapakah mereka tiada juga beriman?" (QS. Al-Anbiya [21]: 30)</p>
+      <p class="sumber">Ayat ini merangkum konsep biosfer: seluruh kehidupan di Bumi bergantung pada air. Biosfer adalah "selimut kehidupan" yang menyelimuti Bumi, dan air adalah benang merahnya.</p>
+    </div>
+  </div>
+
+  <!-- 1.2 -->
+  <div class="section">
+    <h2>1.2 Individu dan Populasi</h2>
+
+    <h3>1.2.1 Individu</h3>
+    <p><strong>Individu</strong> adalah satuan terkecil dalam hierarki ekologis — satu organisme tunggal dari suatu spesies. Contoh: seekor kucing, sebatang pohon mangga, seekor semut rangrang. Individu memiliki ciri-ciri kehidupan: bernapas, tumbuh, berkembang biak, merespons rangsang, dan beradaptasi.</p>
+    <p>Setiap individu memiliki <strong>genotipe</strong> (susunan genetik) dan <strong>fenotipe</strong> (ciri yang tampak) yang unik. Variasi antarindividu dalam satu populasi adalah bahan baku evolusi melalui seleksi alam.</p>
+
+    <h3>1.2.2 Populasi</h3>
+    <p><strong>Populasi</strong> adalah sekumpulan individu dari <strong>spesies yang sama</strong> yang hidup di <strong>area geografis tertentu</strong> pada <strong>waktu tertentu</strong>, serta mampu saling kawin dan menghasilkan keturunan fertil. Contoh: seluruh pohon meranti di hutan Kalimantan; seluruh harimau Sumatra di Taman Nasional Kerinci Seblat; seluruh siswa kelas X IPA di SMA IT ABI CENTER.</p>
+
+    <h3>1.2.3 Karakteristik Populasi</h3>
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Karakteristik</th><th>Definisi</th><th>Rumus/Indikator</th><th>Contoh</th></tr>
+        <tr><td>Kepadatan (densitas)</td><td>Jumlah individu per satuan luas/volume</td><td>D = N/A (N = jumlah, A = luas)</td><td>50 pohon meranti/hektar</td></tr>
+        <tr><td>Natalitas</td><td>Laju kelahiran dalam populasi</td><td>Jumlah kelahiran / waktu</td><td>10 anak harimau/tahun</td></tr>
+        <tr><td>Mortalitas</td><td>Laju kematian dalam populasi</td><td>Jumlah kematian / waktu</td><td>5 harimau mati/tahun</td></tr>
+        <tr><td>Migrasi</td><td>Perpindahan individu masuk (imigrasi) atau keluar (emigrasi)</td><td>Imigrasi − Emigrasi</td><td>Harimau muda pindah dari satu hutan ke hutan lain</td></tr>
+        <tr><td>Struktur umur</td><td>Distribusi individu berdasarkan kelompok umur</td><td>Piramida umur (muda, dewasa, tua)</td><td>Populasi manusia Indonesia didominasi usia produktif</td></tr>
+        <tr><td>Rasio jenis kelamin</td><td>Perbandingan jantan dan betina</td><td>Jantan : Betina</td><td>1 : 1,2 pada populasi gajah</td></tr>
+      </table>
+    </div>
+
+    <h3>1.2.4 Dinamika Populasi</h3>
+    <p>Ukuran populasi berubah dari waktu ke waktu akibat empat faktor: <strong>natalitas, mortalitas, imigrasi, dan emigrasi</strong>. Rumus perubahan populasi:</p>
+    <p style="text-align:center;font-weight:700;font-size:1.05rem;padding:14px;background:var(--hijau-muda);border-radius:8px">ΔN = (Natalitas + Imigrasi) − (Mortalitas + Emigrasi)</p>
+    <ul>
+      <li><strong>Pertumbuhan eksponensial (kurva J):</strong> terjadi ketika sumber daya melimpah. Contoh: bakteri dalam medium kultur, populasi manusia abad 20.</li>
+      <li><strong>Pertumbuhan logistik (kurva S):</strong> terjadi ketika sumber daya terbatas. Populasi mendekati <em>daya dukung (carrying capacity, K)</em> — jumlah maksimum individu yang dapat didukung lingkungan.</li>
+    </ul>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 2: Ledakan Populasi Kelinci di Australia</div>
+      <p>Pada 1859, Thomas Austin melepaskan 24 ekor kelinci Eropa di Australia untuk berburu. Tanpa predator alami, populasi kelinci meledak menjadi <strong>600 juta ekor</strong> pada 1950. Mereka merusak vegetasi, menyebabkan erosi tanah, dan bersaing dengan hewan asli. Pemerintah Australia kemudian引入 virus <em>Myxoma</em> (1950) dan <em>Calicivirus</em> (1996) untuk mengendalikan populasi.</p>
+      <p><strong>Pembelajaran:</strong> tanpa pengendali alami (predator, penyakit, kompetisi), populasi dapat meledak melampaui daya dukung lingkungan — merusak ekosistem secara keseluruhan.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 3 — Bumi yang Dihamparkan untuk Makhluk</div>
+      <div class="arab">وَالْأَرْضَ مَدَدْنَاهَا وَأَلْقَيْنَا فِيهَا رَوَاسِيَ وَأَنْبَتْنَا فِيهَا مِنْ كُلِّ شَيْءٍ مَوْزُونٍ</div>
+      <p class="terjemah">"Dan Kami telah menghamparkan bumi dan menjadikan padanya gunung-gunung yang kokoh dan Kami tumbuhkan padanya segala sesuatu menurut ukuran." (QS. Al-Hijr [15]: 19)</p>
+      <p class="sumber">Kata <em>mawzun</em> (terukur/berkeseimbangan) merujuk pada daya dukung lingkungan: setiap ekosistem memiliki batas maksimum populasi yang dapat didukung. Melampaui batas ini adalah bentuk kerusakan.</p>
+    </div>
+  </div>
+
+  <!-- 1.3 -->
+  <div class="section">
+    <h2>1.3 Komunitas dan Ekosistem</h2>
+
+    <h3>1.3.1 Komunitas</h3>
+    <p><strong>Komunitas</strong> adalah seluruh populasi dari berbagai spesies yang hidup dan berinteraksi di area tertentu pada waktu tertentu. Komunitas dicirikan oleh:</p>
+    <ul>
+      <li><strong>Keanekaragaman spesies (biodiversitas):</strong> jumlah spesies dan kelimpahan relatif masing-masing spesies.</li>
+      <li><strong>Dominansi:</strong> spesies yang paling melimpah atau paling berpengaruh. Contoh: pohon meranti dominan di hutan Kalimantan.</li>
+      <li><strong>Struktur trofik:</strong> susunan produsen, konsumen, dan dekomposer.</li>
+      <li><strong>Interaksi antarspesies:</strong> simbiosis, predasi, kompetisi (akan dibahas detail di Pertemuan 4–5).</li>
+    </ul>
+
+    <h3>1.3.2 Ekosistem</h3>
+    <p><strong>Ekosistem</strong> adalah komunitas + lingkungan abiotiknya yang saling berinteraksi melalui aliran energi dan daur materi. Ekosistem dapat sebesar danau kecil, atau seluas hutan Amazon. Ciri utama ekosistem:</p>
+    <ul>
+      <li>Memiliki <strong>batas fungsional</strong> (bukan selalu batas geografis yang tegas).</li>
+      <li>Memiliki <strong>aliran energi</strong> satu arah (matahari → produsen → konsumen → dekomposer → panas).</li>
+      <li>Memiliki <strong>daur materi</strong> siklik (C, N, P, S, H₂O).</li>
+      <li>Memiliki <strong>homeostasis</strong> — kemampuan menjaga keseimbangan dinamis.</li>
+    </ul>
+
+    <h3>1.3.3 Perbandingan Komunitas dan Ekosistem</h3>
+    <div class="tabel-wrap">
+      <table class="kunci">
+        <tr><th>Aspek</th><th>Komunitas</th><th>Ekosistem</th></tr>
+        <tr><td>Komponen</td><td>Hanya biotik (makhluk hidup)</td><td>Biotik + abiotik</td></tr>
+        <tr><td>Fokus studi</td><td>Interaksi antarspesies</td><td>Aliran energi & daur materi</td></tr>
+        <tr><td>Contoh</td><td>Semua ikan, terumbu karang, alga di suatu terumbu</td><td>Terumbu karang + air laut + cahaya + suhu + mineral</td></tr>
+        <tr><td>Konsep kunci</td><td>Keanekaragaman, dominansi, suksesi</td><td>Produktivitas, daur biogeokimia, homeostasis</td></tr>
+        <tr><td>Hubungan</td><td colspan="2">Komunitas adalah bagian dari ekosistem; ekosistem = komunitas + abiotik.</td></tr>
+      </table>
+    </div>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 3: Komunitas Terumbu Karang Raja Ampat</div>
+      <p>Raja Ampat (Papua Barat) memiliki keanekaragaman karang tertinggi di dunia: lebih dari 600 spesies karang keras, 1.500 spesies ikan, dan ribuan spesies invertebrata. Komunitas ini sangat kompleks: ikan badut hidup bersimbiosis dengan anemon; ikan cleaner wrasse membersihkan parasit dari ikan besar; hiu karang sebagai predator puncak mengendalikan populasi ikan menengah.</p>
+      <p>Ketika suhu laut naik 1°C (faktor abiotik), karang mengalami <em>bleaching</em> → komunitas ikan kehilangan habitat → ekosistem terumbu karang runtuh. Ini membuktikan ketergantungan komunitas pada kondisi abiotik ekosistem.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 4 — Setiap Makhluk adalah "Umat" yang Berperan</div>
+      <div class="arab">وَمَا مِنْ دَابَّةٍ فِي الْأَرْضِ وَلَا طَائِرٍ يَطِيرُ بِجَنَاحَيْهِ إِلَّا أُمَمٌ أَمْثَالُكُمْ</div>
+      <p class="terjemah">"Dan tidak ada suatu binatang melata pun di bumi melainkan Allah-lah yang memberi rezekinya, dan burung-burung yang terbang dengan sayapnya, melainkan mereka adalah umat-umat (komunitas) seperti kamu." (QS. Al-An'am [6]: 38)</p>
+      <p class="sumber">Kata <em>umam</em> (umat-umat/komunitas) dalam ayat ini selaras dengan konsep ekologi modern: setiap spesies hidup dalam komunitas dengan peran dan rezeki yang dijamin Allah.</p>
+    </div>
+  </div>
+
+  <!-- 1.4 -->
+  <div class="section">
+    <h2>1.4 Bioma dan Biosfer</h2>
+
+    <h3>1.4.1 Bioma</h3>
+    <p><strong>Bioma</strong> adalah kumpulan ekosistem dengan ciri <strong>iklim, vegetasi dominan, dan fauna khas</strong> yang membentang di wilayah geografis luas. Bioma ditentukan terutama oleh <strong>curah hujan</strong> dan <strong>suhu rata-rata</strong>.</p>
+
+    <h3>1.4.2 Tujuh Bioma Utama Dunia</h3>
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Bioma</th><th>Ciri Iklim</th><th>Vegetasi Dominan</th><th>Fauna Khas</th><th>Contoh Lokasi</th></tr>
+        <tr><td>Hutan Hujan Tropis</td><td>Panas, lembap, hujan >2000 mm/th</td><td>Pohon tinggi, kanopi rapat, epifit</td><td>Orangutan, harimau, toucan, katak panah</td><td>Amazon, Kongo, Sumatra, Kalimantan</td></tr>
+        <tr><td>Savana</td><td>Panas, hujan musiman 1000–2000 mm</td><td>Rumput tinggi, pohon tersebar</td><td>Gajah, singa, zebra, jerapah</td><td>Afrika Timur, NTT (Indonesia)</td></tr>
+        <tr><td>Padang Rumput (Stepa)</td><td>Sedang, hujan 250–750 mm</td><td>Rumput pendek, hampir tanpa pohon</td><td>Bison, antelop, serigala, prairie dog</td><td>Great Plains AS, Pampa Argentina</td></tr>
+        <tr><td>Gurun</td><td>Panas/kering, hujan <250 mm</td><td>Kaktus, semak xerofit</td><td>Unta, kadal gurun, kalajengking</td><td>Sahara, Gobi, Atacama</td></tr>
+        <tr><td>Hutan Gugur (Temperate)</td><td>4 musim, hujan 750–1500 mm</td><td>Pohon berdaun lebar, gugur di musim dingin</td><td>Rusa, beruang, rubah, burung pelatuk</td><td>Eropa Barat, AS Timur, Jepang</td></tr>
+        <tr><td>Taiga (Hutan Boreal)</td><td>Dingin, hujan 300–900 mm</td><td>Konifer (pinus, cemara) berdaun jarum</td><td>Moose, serigala, beruang kutub, lynx</td><td>Kanada, Rusia, Skandinavia</td></tr>
+        <tr><td>Tundra</td><td>Sangat dingin, hujan <250 mm</td><td>Lumut, lumut kerak, semak kerdil</td><td>Karibu, rubah Arktik, beruang kutub</td><td>Alaska, Siberia, Greenland</td></tr>
+      </table>
+    </div>
+
+    <h3>1.4.3 Bioma Khas Indonesia</h3>
+    <p>Indonesia memiliki tiga bioma utama karena posisi geografisnya di khatulistiwa dengan ribuan pulau:</p>
+    <ul>
+      <li><strong>Bioma Hutan Hujan Tropis:</strong> Sumatra, Kalimantan, Papua — keanekaragaman hayati tertinggi dunia (megabiodiversitas).</li>
+      <li><strong>Bioma Savana:</strong> Nusa Tenggara (Sumba, Flores, Timor) — padang rumput dengan pohon lontar dan gebang.</li>
+      <li><strong>Bioma Mangrove (Hutan Bakau):</strong> Pesisir Sumatra, Kalimantan, Papua — Indonesia memiliki mangrove terluas di dunia (~3,3 juta hektar).</li>
+      <li><strong>Bioma Terumbu Karang:</strong> Segitiga Terumbu Karang (<em>Coral Triangle</em>) — Indonesia, Malaysia, Filipina, PNG, Solomon, Timor Leste — pusat keanekaragaman karang dunia.</li>
+    </ul>
+
+    <h3>1.4.4 Biosfer</h3>
+    <p><strong>Biosfer</strong> adalah lapisan kehidupan di Bumi yang mencakup seluruh ekosistem dan bioma. Biosfer membentang dari <strong>~10 km di atmosfer</strong> (tempat burung dan mikroba terbang) hingga <strong>~10 km di kedalaman laut</strong> (palung Mariana), dan beberapa kilometer di kerak bumi (mikroba endolitik).</p>
+    <p>Biosfer adalah <strong>satu-satunya tempat di alam semesta yang diketahui memiliki kehidupan</strong>. Ia adalah "ruang angkasa" kita — rumah bersama seluruh makhluk hidup. Konsep biosfer dipopulerkan oleh <strong>Vladimir Vernadsky (1926)</strong> dan <strong>James Lovelock (1970-an)</strong> melalui hipotesis <em>Gaia</em>: Bumi sebagai organisme hidup yang mengatur dirinya sendiri.</p>
+
+    <div class="tabel-wrap">
+      <table class="kunci">
+        <tr><th>Tingkatan</th><th>Skala</th><th>Fokus Kajian</th><th>Contoh Pertanyaan Riset</th></tr>
+        <tr><td>Individu</td><td>Organisme tunggal</td><td>Fisiologi, perilaku, adaptasi</td><td>Bagaimana harimau berburu di malam hari?</td></tr>
+        <tr><td>Populasi</td><td>Satu spesies di area tertentu</td><td>Dinamika, genetika populasi</td><td>Mengapa populasi harimau Sumatra menurun?</td></tr>
+        <tr><td>Komunitas</td><td>Banyak spesies di area tertentu</td><td>Interaksi, keanekaragaman</td><td>Bagaimana simbiosis ikan badut-anemon bekerja?</td></tr>
+        <tr><td>Ekosistem</td><td>Komunitas + abiotik</td><td>Aliran energi, daur materi</td><td>Berapa produktivitas primer hutan Amazon?</td></tr>
+        <tr><td>Bioma</td><td>Ekosistem serupa di wilayah luas</td><td>Iklim, vegetasi global</td><td>Mengapa hutan hujan tropis hanya di khatulistiwa?</td></tr>
+        <tr><td>Biosfer</td><td>Seluruh kehidupan di Bumi</td><td>Siklus global, perubahan iklim</td><td>Bagaimana CO₂ atmosfer memengaruhi seluruh kehidupan?</td></tr>
+      </table>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 5 — Bumi sebagai Tempat Tinggal Sementara</div>
+      <div class="arab">قَالَ اهْبِطُوا بَعْضُكُمْ لِبَعْضٍ عَدُوٌّ ۖ وَلَكُمْ فِي الْأَرْضِ مُسْتَقَرٌّ وَمَتَاعٌ إِلَىٰ حِينٍ</div>
+      <p class="terjemah">"Allah berfirman: 'Turunlah kamu! Sebagian kamu menjadi musuh bagi yang lain. Dan bagi kamu ada tempat kediaman di bumi, dan kesenangan hidup sampai waktu yang ditentukan.'" (QS. Al-Baqarah [2]: 36)</p>
+      <p class="sumber">Kata <em>mustaqarr</em> (tempat kediaman) dan <em>mata'</em> (kesenangan hidup) merujuk pada biosfer sebagai "rumah sementara" yang Allah titipkan kepada manusia. Manusia adalah <em>khalifah</em> (pemelihara), bukan pemilik mutlak.</p>
+    </div>
+
+    <div class="box box-waspada">
+      <div class="judul">⚠️ Miskonsepsi yang Sering Terjadi</div>
+      <ul>
+        <li>❌ "Populasi = komunitas." → Populasi = satu spesies; komunitas = banyak spesies.</li>
+        <li>❌ "Ekosistem = bioma." → Ekosistem skala lokal; bioma skala regional/global dengan ciri iklim khas.</li>
+        <li>❌ "Biosfer hanya di permukaan bumi." → Biosfer mencakup atmosfer bawah, permukaan, hingga kedalaman laut dan kerak bumi.</li>
+        <li>❌ "Bioma hanya ditentukan oleh vegetasi." → Bioma ditentukan oleh iklim (suhu + curah hujan) yang membentuk vegetasi khas.</li>
+        <li>❌ "Populasi yang besar selalu sehat." → Populasi besar bisa tidak sehat jika melebihi daya dukung (overpopulasi).</li>
+      </ul>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 6 — Larangan Berbuat Kerusakan di Bumi</div>
+      <div class="arab">وَلَا تُفْسِدُوا فِي الْأَرْضِ بَعْدَ إِصْلَاحِهَا</div>
+      <p class="terjemah">"Dan janganlah kamu membuat kerusakan di muka bumi, sesudah (Allah) memperbaikinya." (QS. Al-A'raf [7]: 56)</p>
+      <p class="sumber">Biosfer telah "diperbaiki" Allah dengan keseimbangan sempurna. Merusak biosfer (deforestasi, polusi, perubahan iklim) adalah bentuk <em>fasad</em> (kerusakan) yang dilarang.</p>
+    </div>
+  </div>
+
+  <!-- 1.5 -->
+  <div class="section">
+    <h2>1.5 Aktivitas: Memetakan Hierarki Kehidupan di Sekitar Kita</h2>
+    <p><strong>Judul:</strong> "Dari Individu hingga Biosfer: Perjalanan Ekologis di Halaman Sekolah" &nbsp;|&nbsp; <strong>Waktu:</strong> 2 JP &nbsp;|&nbsp; <strong>Alat:</strong> alat tulis, kamera, lup, meteran, aplikasi identifikasi spesies (iNaturalist/PlantNet).</p>
+    <ol>
+      <li>Bentuk kelompok 4–5 orang. Pilih satu area di sekolah (taman, lapangan, tepi sungai).</li>
+      <li><strong>Tingkat Individu:</strong> Amati 5 individu organisme berbeda. Gambar/foto dan catat ciri morfologinya.</li>
+      <li><strong>Tingkat Populasi:</strong> Pilih satu spesies (misal: semut rangrang). Hitung kepadatannya dalam kuadrat 1 m². Estimasi total populasi di area.</li>
+      <li><strong>Tingkat Komunitas:</strong> Daftar semua spesies yang terlihat. Hitung keanekaragaman sederhana (jumlah spesies). Identifikasi spesies dominan.</li>
+      <li><strong>Tingkat Ekosistem:</strong> Catat faktor abiotik (suhu, cahaya, kelembapan, tanah). Buat diagram interaksi biotik-abiotik.</li>
+      <li><strong>Tingkat Bioma:</strong> Identifikasi bioma area sekolahmu (hutan hujan tropis? savana? mangrove?). Bandingkan dengan bioma lain di Indonesia.</li>
+      <li><strong>Tingkat Biosfer:</strong> Diskusikan: bagaimana area kecil ini terhubung dengan biosfer global? (Contoh: pohon di sekolah menyerap CO₂ global; burung migran menghubungkan ekosistem lintas benua).</li>
+      <li>Susun laporan poster: satu poster besar dengan 6 panel (satu per tingkatan). Presentasikan.</li>
+      <li>Refleksi: <em>"Jika satu tingkat dalam hierarki ini rusak, apa dampaknya pada tingkat lain?"</em></li>
+    </ol>
+    <div class="box box-tips">
+      <div class="judul">💡 Indikator Keberhasilan Pertemuan 3</div>
+      <p>Setelah mempelajari pertemuan ini, peserta didik mampu: (1) menjelaskan keenam tingkatan organisasi kehidupan beserta contohnya; (2) menghitung kepadatan populasi sederhana; (3) membedakan komunitas dan ekosistem; (4) mengidentifikasi bioma Indonesia; serta (5) menyajikan minimal 3 dalil tentang keberagaman dan kelestarian biosfer.</p>
+    </div>
+  </div>
+
+  <!-- KESIMPULAN -->
+  <div class="section">
+    <h2>Kesimpulan</h2>
+    <p>Kehidupan di Bumi tersusun dalam hierarki organisasi yang sistematis: <strong>individu → populasi → komunitas → ekosistem → bioma → biosfer</strong>. Setiap tingkatan memiliki sifat emergen yang tidak dimiliki tingkatan di bawahnya, dan setiap tingkatan saling memengaruhi.</p>
+    <p><strong>Individu</strong> adalah satuan terkecil; <strong>populasi</strong> adalah kumpulan individu satu spesies dengan karakteristik khas (kepadatan, natalitas, mortalitas, migrasi); <strong>komunitas</strong> adalah seluruh populasi yang berinteraksi; <strong>ekosistem</strong> adalah komunitas plus lingkungan abiotiknya; <strong>bioma</strong> adalah kumpulan ekosistem dengan ciri iklim dan vegetasi khas; dan <strong>biosfer</strong> adalah seluruh kehidupan di Bumi — satu-satunya "rumah" kehidupan yang kita miliki.</p>
+    <p>Perspektif Islam memperkaya pemahaman ini: QS. Ar-Rum [30]: 22 menegaskan keberagaman sebagai tanda kekuasaan Allah; QS. Al-Anbiya [21]: 30 menyatakan air sebagai sumber kehidupan biosfer; QS. Al-Hijr [15]: 19 menyebut segala sesuatu diciptakan "berukuran" (daya dukung); QS. Al-An'am [6]: 38 menyebut setiap makhluk sebagai "umat" yang berperan; dan QS. Al-A'raf [7]: 56 melarang kerusakan di bumi. Pertemuan berikutnya (Pertemuan 4) akan membahas interaksi antarorganisme: simbiosis mutualisme, komensalisme, dan parasitisme.</p>
+  </div>
+
+  <!-- DAFTAR PUSTAKA -->
+  <div class="section">
+    <h2>📚 Daftar Pustaka</h2>
+    <ol>
+      <li>Campbell, N. A., Urey, L., & Cain, M. L. (2020). <em>Biology: Concepts & Connections</em> (9th ed.). Pearson.</li>
+      <li>Irwan, Z. D. (2008). <em>Ekologi Hewan</em>. Jakarta: Bumi Aksara.</li>
+      <li>Odum, E. P., & Barrett, G. W. (2006). <em>Fundamentals of Ecology</em> (5th ed.). Thomson Brooks/Cole.</li>
+      <li>Resosardjono, S. (2004). <em>Ekologi: Lingkungan, Keanekaragaman Hayati, dan Pembangunan</em>. Jakarta: Kompas.</li>
+      <li>Smith, T. M., & Smith, R. L. (2015). <em>Elements of Ecology</em> (9th ed.). Pearson.</li>
+      <li>Vernadsky, V. I. (1926). <em>The Biosphere</em>. New York: Springer (terjemahan 1998).</li>
+      <li>Whittaker, R. H. (1975). <em>Communities and Ecosystems</em> (2nd ed.). Macmillan.</li>
+      <li>Kementerian Pendidikan Dasar dan Menengah RI. (2025). <em>Buku Teks Biologi SMA/MA Kelas X</em>. Jakarta: Kemendikdasmen.</li>
+      <li>Putri, M. E. (2026). <em>Biologi: Ekosistem dan Interaksinya — Perubahan dan Pelestarian Lingkungan Hidup</em>. Bukittinggi: SMA IT ABI CENTER.</li>
+      <li>Al-Qur'an al-Karim: QS. Al-Baqarah [2]: 36; QS. Al-An'am [6]: 38; QS. Al-A'raf [7]: 56; QS. Al-Hijr [15]: 19; QS. Al-Anbiya [21]: 30; QS. Ar-Rum [30]: 22.</li>
+    </ol>
+  </div>
+
+  <!-- UJI FORMATIF -->
+  <div class="uji" id="uji">
+    <h2>📋 Uji Formatif Pertemuan 3</h2>
+    <p class="sub">📝 Bagian A: Pilihan Ganda (10 soal × 10 poin) &nbsp;|&nbsp; ✍️ Bagian B: Essay (5 soal × 20 poin) &nbsp;|&nbsp; 📚 Materi: Individu, populasi, komunitas, ekosistem, bioma, biosfer, dinamika populasi, bioma Indonesia</p>
+
+    <form id="formUji" action="https://formsubmit.co/monikaekaputri23@gmail.com" method="POST" target="_blank">
+      <input type="hidden" name="_subject" id="subjekEmail" value="Hasil Uji Formatif 3 - BIOLOGI">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_honey" style="display:none">
+      <input type="hidden" name="Skor_Bagian_A" id="skorAHidden" value="">
+      <input type="hidden" name="Skor_Bagian_B" id="skorBHidden" value="">
+      <input type="hidden" name="Skor_Total" id="skorTotalHidden" value="">
+      <input type="hidden" name="Predikat" id="predikatHidden" value="">
+
+      <div class="peringatan" id="peringatan"></div>
+
+      <!-- DATA PESERTA -->
+      <div class="fieldset">
+        <legend>📋 Data Peserta Didik</legend>
+        <div class="grid2">
+          <div><label>* Nama Lengkap <span class="wajib">*</span></label><input type="text" name="Nama_Lengkap" id="nama" placeholder="Nama lengkap"></div>
+          <div><label>* NIS / NISN <span class="wajib">*</span></label><input type="text" name="NIS_NISN" id="nis" placeholder="Nomor induk siswa"></div>
+          <div><label>* Kelas <span class="wajib">*</span></label>
+            <select name="Kelas" id="kelas">
+              <option value="">— Pilih Kelas —</option>
+              <option>X IPA</option><option>XI IPA</option><option>XII IPA</option>
+              <option>X IPS</option><option>XI IPS</option><option>XII IPS</option>
+            </select>
+          </div>
+          <div><label>📅 Tanggal Ujian <span class="wajib">*</span></label><input type="date" name="Tanggal_Ujian" id="tanggal"></div>
+          <div><label>Asrama / Non-Asrama</label>
+            <select name="Asrama"><option value="">— Opsional —</option><option>Asrama</option><option>Non-Asrama</option></select>
+          </div>
+          <div><label>Wali Kelas</label><input type="text" name="Wali_Kelas" placeholder="Opsional"></div>
+        </div>
+      </div>
+
+      <!-- BAGIAN A -->
+      <div class="fieldset">
+        <legend>📋 Bagian A – Pilihan Ganda (Skor 10/soal)</legend>
+        <div class="soal"><p class="tanya">1. Seekor harimau Sumatra yang hidup sendirian di hutan termasuk tingkatan organisasi kehidupan...</p>
+          <label class="opsi"><input type="radio" name="pg1" value="a"> a. Populasi</label>
+          <label class="opsi"><input type="radio" name="pg1" value="b"> b. Komunitas</label>
+          <label class="opsi"><input type="radio" name="pg1" value="c"> c. Individu</label>
+          <label class="opsi"><input type="radio" name="pg1" value="d"> d. Ekosistem</label></div>
+        <div class="soal"><p class="tanya">2. Sekumpulan pohon meranti yang hidup di hutan Kalimantan pada waktu tertentu disebut...</p>
+          <label class="opsi"><input type="radio" name="pg2" value="a"> a. Komunitas</label>
+          <label class="opsi"><input type="radio" name="pg2" value="b"> b. Populasi</label>
+          <label class="opsi"><input type="radio" name="pg2" value="c"> c. Bioma</label>
+          <label class="opsi"><input type="radio" name="pg2" value="d"> d. Biosfer</label></div>
+        <div class="soal"><p class="tanya">3. Seluruh populasi harimau, rusa, pohon meranti, jamur, dan burung yang hidup bersama di hutan Sumatra membentuk...</p>
+          <label class="opsi"><input type="radio" name="pg3" value="a"> a. Komunitas</label>
+          <label class="opsi"><input type="radio" name="pg3" value="b"> b. Populasi</label>
+          <label class="opsi"><input type="radio" name="pg3" value="c"> c. Bioma</label>
+          <label class="opsi"><input type="radio" name="pg3" value="d"> d. Biosfer</label></div>
+        <div class="soal"><p class="tanya">4. Hutan hujan tropis Sumatra beserta sungai, tanah, iklim, dan seluruh makhluk hidup di dalamnya merupakan...</p>
+          <label class="opsi"><input type="radio" name="pg4" value="a"> a. Komunitas</label>
+          <label class="opsi"><input type="radio" name="pg4" value="b"> b. Populasi</label>
+          <label class="opsi"><input type="radio" name="pg4" value="c"> c. Bioma</label>
+          <label class="opsi"><input type="radio" name="pg4" value="d"> d. Ekosistem</label></div>
+        <div class="soal"><p class="tanya">5. Kumpulan ekosistem dengan ciri iklim, vegetasi, dan fauna khas yang membentang luas (seperti hutan hujan tropis, savana, gurun) disebut...</p>
+          <label class="opsi"><input type="radio" name="pg5" value="a"> a. Ekosistem</label>
+          <label class="opsi"><input type="radio" name="pg5" value="b"> b. Bioma</label>
+          <label class="opsi"><input type="radio" name="pg5" value="c"> c. Biosfer</label>
+          <label class="opsi"><input type="radio" name="pg5" value="d"> d. Komunitas</label></div>
+        <div class="soal"><p class="tanya">6. Lapisan kehidupan di Bumi yang mencakup seluruh ekosistem dan bioma disebut...</p>
+          <label class="opsi"><input type="radio" name="pg6" value="a"> a. Atmosfer</label>
+          <label class="opsi"><input type="radio" name="pg6" value="b"> b. Litosfer</label>
+          <label class="opsi"><input type="radio" name="pg6" value="c"> c. Biosfer</label>
+          <label class="opsi"><input type="radio" name="pg6" value="d"> d. Hidrosfer</label></div>
+        <div class="soal"><p class="tanya">7. Karakteristik populasi yang mengukur jumlah kelahiran per satuan waktu disebut...</p>
+          <label class="opsi"><input type="radio" name="pg7" value="a"> a. Natalitas</label>
+          <label class="opsi"><input type="radio" name="pg7" value="b"> b. Mortalitas</label>
+          <label class="opsi"><input type="radio" name="pg7" value="c"> c. Migrasi</label>
+          <label class="opsi"><input type="radio" name="pg7" value="d"> d. Kepadatan</label></div>
+        <div class="soal"><p class="tanya">8. Bioma khas Indonesia yang memiliki pohon meranti, orangutan, dan harimau Sumatra adalah...</p>
+          <label class="opsi"><input type="radio" name="pg8" value="a"> a. Savana</label>
+          <label class="opsi"><input type="radio" name="pg8" value="b"> b. Hutan hujan tropis</label>
+          <label class="opsi"><input type="radio" name="pg8" value="c"> c. Taiga</label>
+          <label class="opsi"><input type="radio" name="pg8" value="d"> d. Tundra</label></div>
+        <div class="soal"><p class="tanya">9. Urutan hierarki organisasi kehidupan dari terkecil ke terbesar yang benar adalah...</p>
+          <label class="opsi"><input type="radio" name="pg9" value="a"> a. Individu → Komunitas → Populasi → Ekosistem → Bioma → Biosfer</label>
+          <label class="opsi"><input type="radio" name="pg9" value="b"> b. Individu → Populasi → Ekosistem → Komunitas → Bioma → Biosfer</label>
+          <label class="opsi"><input type="radio" name="pg9" value="c"> c. Individu → Populasi → Komunitas → Ekosistem → Bioma → Biosfer</label>
+          <label class="opsi"><input type="radio" name="pg9" value="d"> d. Biosfer → Bioma → Ekosistem → Komunitas → Populasi → Individu</label></div>
+        <div class="soal"><p class="tanya">10. QS. Al-Hujurat [49]: 13 yang menyebutkan "Kami jadikan kamu berbangsa-bangsa dan bersuku-suku supaya kamu saling mengenal" selaras dengan konsep ekologi...</p>
+          <label class="opsi"><input type="radio" name="pg10" value="a"> a. Keanekaragaman hayati dan komunitas</label>
+          <label class="opsi"><input type="radio" name="pg10" value="b"> b. Daya dukung lingkungan</label>
+          <label class="opsi"><input type="radio" name="pg10" value="c"> c. Rantai makanan</label>
+          <label class="opsi"><input type="radio" name="pg10" value="d"> d. Daur biogeokimia</label></div>
+      </div>
+
+      <!-- BAGIAN B -->
+      <div class="fieldset">
+        <legend>✍️ Bagian B – Essay (Skor 20/soal)</legend>
+        <div class="soal"><p class="tanya">1. Jelaskan keenam tingkatan organisasi kehidupan (individu, populasi, komunitas, ekosistem, bioma, biosfer) beserta contohnya! Mengapa setiap tingkatan memiliki sifat emergen?</p>
+          <textarea name="essay1" id="e1" placeholder="Tulis jawabanmu di sini (minimal 2 kalimat)..."></textarea></div>
+        <div class="soal"><p class="tanya">2. Analisis dinamika populasi: jelaskan empat faktor yang memengaruhi ukuran populasi (natalitas, mortalitas, imigrasi, emigrasi)! Berikan contoh kasus ledakan populasi dan jelaskan konsep daya dukung lingkungan!</p>
+          <textarea name="essay2" id="e2" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">3. Bandingkan komunitas dan ekosistem! Berikan contoh konkret dari lingkungan sekitarmu dan jelaskan mengapa perbedaan ini penting dalam kajian ekologi!</p>
+          <textarea name="essay3" id="e3" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">4. Jelaskan tujuh bioma utama dunia dan tiga bioma khas Indonesia! Mengapa Indonesia disebut negara megabiodiversitas?</p>
+          <textarea name="essay4" id="e4" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">5. Kaitkan QS. Al-Anbiya [21]: 30 ("dari air Kami jadikan segala sesuatu yang hidup") dengan konsep biosfer! Tuliskan 3 aksi nyata yang dapat kamu lakukan sebagai pelajar untuk menjaga kelestarian biosfer!</p>
+          <textarea name="essay5" id="e5" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+      </div>
+
+      <!-- HASIL -->
+      <div class="hasil" id="hasil">
+        <div class="angka" id="skorTotal">0</div>
+        <div class="rincian" id="rincian"></div>
+        <div class="predikat" id="predikat"></div>
+        <div class="feedback" id="feedback"></div>
+      </div>
+      <div class="status-kirim" id="statusKirim"></div>
+
+      <!-- TOMBOL AKSI -->
+      <div class="aksi">
+        <button type="button" class="btn btn-kirim" onclick="kirimDanLihatHasil()">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+        <button type="button" class="btn btn-hijau" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+        <button type="button" class="btn btn-hijau" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+        <button type="button" class="btn btn-kecil" style="background:#fff;border:2px solid var(--hijau-gelap);color:var(--hijau-gelap)" onclick="kirimEmailDosen()">✉️ KIRIM EMAIL DOSEN</button>
+        <button type="reset" class="btn btn-merah" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="footnav">
+    <a href="2.html">← Pertemuan 2: Komponen Biotik dan Abiotik</a> |
+    <a href="#top">↑ Ke Atas</a> |
+    <a href="4.html">Pertemuan 4: Simbiosis Mutualisme, Komensalisme, Parasitisme →</a>
+  </div>
+
+</div>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <p>© 2026 Monika Eka Putri, S.Pd. — SMA IT ABI CENTER | 📧 <a href="mailto:monikaekaputri23@gmail.com">monikaekaputri23@gmail.com</a><br>
+    Buku BIOLOGI • Bab 1 – Pertemuan 3 dari 18</p>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   UJI FORMATIF — PENILAIAN OTOMATIS + PENGIRIMAN FORMSUBMIT.CO
+   Email tujuan: monikaekaputri23@gmail.com
+   CATATAN AKTIVASI: Saat pertama kali digunakan, FormSubmit akan
+   mengirim email aktivasi ke monikaekaputri23@gmail.com. Klik
+   tombol "Activate" pada email tersebut satu kali. Setelah aktif,
+   semua hasil uji otomatis masuk sebagai email baru terformat tabel.
+   ============================================================ */
+
+const KUNCI_PG = { pg1:'c', pg2:'b', pg3:'a', pg4:'d', pg5:'b', pg6:'c', pg7:'a', pg8:'b', pg9:'c', pg10:'a' };
+
+const KATA_KUNCI = {
+  e1: ['individu','populasi','komunitas','ekosistem','bioma','biosfer','hierarki','organisasi','emergen','tingkatan','spesies','contoh'],
+  e2: ['natalitas','mortalitas','imigrasi','emigrasi','populasi','dinamika','daya dukung','carrying capacity','ledakan','kelinci','australia','pertumbuhan','eksponensial','logistik'],
+  e3: ['komunitas','ekosistem','biotik','abiotik','interaksi','spesies','aliran energi','daur materi','perbedaan','contoh','lingkungan'],
+  e4: ['bioma','hutan hujan tropis','savana','gurun','taiga','tundra','padang rumput','hutan gugur','indonesia','megabiodiversitas','sumatra','kalimantan','papua','curah hujan','suhu'],
+  e5: ['al-anbiya','air','kehidupan','biosfer','aksi','menjaga','hemat air','polusi','khalifah','lestari','tadabbur','bumi','rumah','kehidupan']
+};
+
+function hitungSkor(){
+  let benar = 0, detailPG = [];
+  for (const [q,kunci] of Object.entries(KUNCI_PG)){
+    const sel = document.querySelector(`input[name="${q}"]:checked`);
+    const jawab = sel ? sel.value : '(kosong)';
+    const ok = jawab === kunci;
+    if (ok) benar++;
+    detailPG.push(`${q.replace('pg','Soal ')}: ${ok ? '✔️ benar' : '✘ salah (kunci: '+kunci+')'}`);
+  }
+  const skorA = benar * 10;
+
+  let skorB = 0, detailEssay = [];
+  for (const [id,kw] of Object.entries(KATA_KUNCI)){
+    const teks = (document.getElementById(id).value || '').toLowerCase();
+    const cocok = kw.filter(k => teks.includes(k));
+    const s = Math.min(20, Math.round(20 * cocok.length / Math.max(kw.length,1)));
+    skorB += s;
+    detailEssay.push(`${id.toUpperCase().replace('E','Essay ')}: ${s}/20 — kata kunci terdeteksi: ${cocok.length}/${kw.length}`);
+  }
+
+  const total = Math.round((skorA + skorB) / 2);
+  let predikat;
+  if (total >= 90) predikat = 'A — Sangat Kompeten 🌟';
+  else if (total >= 80) predikat = 'B — Kompeten ✅';
+  else if (total >= 70) predikat = 'C — Cukup (perlu penguatan) 📖';
+  else predikat = 'D — Perlu Remedial 🔁';
+
+  return { skorA, skorB, total, predikat, benar, detailPG, detailEssay };
+}
+
+function validasi(){
+  const peringatan = document.getElementById('peringatan');
+  const pesan = [];
+  const nama = document.getElementById('nama').value.trim();
+  const nis = document.getElementById('nis').value.trim();
+  const kelas = document.getElementById('kelas').value;
+  const tanggal = document.getElementById('tanggal').value;
+  if (!nama) pesan.push('Nama Lengkap belum diisi.');
+  if (!nis) pesan.push('NIS/NISN belum diisi.');
+  if (!kelas) pesan.push('Kelas belum dipilih.');
+  if (!tanggal) pesan.push('Tanggal Ujian belum diisi.');
+  for (let i=1;i<=10;i++){ if(!document.querySelector(`input[name="pg${i}"]:checked`)) pesan.push(`Soal PG ${i} belum dijawab.`); }
+  for (let i=1;i<=5;i++){ if((document.getElementById('e'+i).value||'').trim().length < 15) pesan.push(`Essay ${i} belum dijawab (minimal 15 karakter).`); }
+
+  if (pesan.length){
+    peringatan.style.display = 'block';
+    peringatan.innerHTML = '⚠️ Mohon lengkapi data dan jawaban terlebih dahulu!<br>' + pesan.map(p=>'• '+p).join('<br>');
+    peringatan.scrollIntoView({behavior:'smooth', block:'center'});
+    return false;
+  }
+  peringatan.style.display = 'none';
+  return true;
+}
+
+function tampilkanHasil(h){
+  const box = document.getElementById('hasil');
+  box.style.display = 'block';
+  document.getElementById('skorTotal').textContent = h.total;
+  document.getElementById('rincian').innerHTML =
+    `Bagian A (PG): <strong>${h.benar}/10 benar → ${h.skorA}/100</strong> &nbsp;|&nbsp; Bagian B (Essay): <strong>${h.skorB}/100</strong> &nbsp;|&nbsp; Skor Total: <strong>${h.total}/100</strong>`;
+  document.getElementById('predikat').textContent = h.predikat;
+  document.getElementById('feedback').innerHTML =
+    '<strong>📌 Rincian Penilaian:</strong><br>' +
+    h.detailPG.join('<br>') + '<br><br>' + h.detailEssay.join('<br>') +
+    '<br><em>Catatan: skor essay berbasis kata kunci; guru akan memverifikasi ulang jawaban Anda.</em>';
+  box.scrollIntoView({behavior:'smooth', block:'center'});
+}
+
+function siapkanDataTersembunyi(h){
+  document.getElementById('skorAHidden').value = h.skorA;
+  document.getElementById('skorBHidden').value = h.skorB;
+  document.getElementById('skorTotalHidden').value = h.total;
+  document.getElementById('predikatHidden').value = h.predikat;
+  document.getElementById('subjekEmail').value =
+    `Hasil Uji Formatif 3 — ${document.getElementById('nama').value} (${document.getElementById('kelas').value}) — Skor ${h.total}/100`;
+}
+
+function status(msg, ok){
+  const s = document.getElementById('statusKirim');
+  s.style.display = 'block';
+  s.className = 'status-kirim ' + (ok ? 'sukses' : 'gagal');
+  s.innerHTML = msg;
+}
+
+async function kirimDanLihatHasil(){
+  if (!validasi()) return;
+  const h = hitungSkor();
+  tampilkanHasil(h);
+  siapkanDataTersembunyi(h);
+
+  const form = document.getElementById('formUji');
+  const fd = new FormData(form);
+  status('⏳ Mengirim jawaban ke email guru…', true);
+  try {
+    const res = await fetch('https://formsubmit.co/ajax/monikaekaputri23@gmail.com', {
+      method: 'POST', body: fd
+    });
+    const data = await res.json();
+    if (data.success === 'true' || data.success === true) {
+      status('✅ Jawaban berhasil dikirim ke <strong>monikaekaputri23@gmail.com</strong>. Skor Anda telah tersimpan di atas.', true);
+    } else {
+      throw new Error(data.message || 'Gagal');
+    }
+  } catch (err) {
+    status('⚠️ Pengiriman otomatis gagal ('+err.message+'). Skor tetap tampil di layar. Silakan gunakan tombol <strong>KIRIM EMAIL DOSEN</strong> sebagai alternatif.', false);
+  }
+}
+
+function kirimEmailDosen(){
+  if (!validasi()) return;
+  const h = hitungSkor();
+  tampilkanHasil(h);
+  siapkanDataTersembunyi(h);
+  document.getElementById('formUji').submit();
+}
+
+function unduhPDF(){
+  if (!validasi()) return;
+  const h = hitungSkor(); tampilkanHasil(h);
+  setTimeout(() => window.print(), 300);
+}
+
+function unduhSkor(){
+  if (!validasi()) return;
+  const h = hitungSkor(); tampilkanHasil(h);
+  const w = window.open('', '_blank');
+  w.document.write(`<!DOCTYPE html><html><head><title>Skor Uji Formatif 3</title>
+    <style>body{font-family:Segoe UI,Arial;padding:40px;color:#1f2937}
+    .box{border:2px solid #16a34a;border-radius:12px;padding:28px;max-width:640px;margin:auto}
+    h1{color:#14532d;font-size:1.3rem} .skor{font-size:2.6rem;font-weight:800;color:#14532d}
+    table{width:100%;border-collapse:collapse;margin-top:14px} td,th{border:1px solid #d1d5db;padding:8px;font-size:.9rem;text-align:left}</style>
+    </head><body><div class="box">
+    <h1>📊 Skor Uji Formatif — Pertemuan 3: Tingkatan Organisasi Kehidupan</h1>
+    <p>Buku BIOLOGI — Monika Eka Putri, S.Pd. | SMA IT ABI CENTER</p>
+    <table>
+      <tr><th>Nama</th><td>${document.getElementById('nama').value}</td></tr>
+      <tr><th>NIS/NISN</th><td>${document.getElementById('nis').value}</td></tr>
+      <tr><th>Kelas</th><td>${document.getElementById('kelas').value}</td></tr>
+      <tr><th>Tanggal</th><td>${document.getElementById('tanggal').value}</td></tr>
+      <tr><th>Bagian A (PG)</th><td>${h.skorA}/100</td></tr>
+      <tr><th>Bagian B (Essay)</th><td>${h.skorB}/100</td></tr>
+      <tr><th>Skor Total</th><td class="skor">${h.total}/100</td></tr>
+      <tr><th>Predikat</th><td>${h.predikat}</td></tr>
+    </table>
+    <p style="margin-top:18px;font-size:.8rem;color:#6b7280">Dokumen ini dihasilkan otomatis oleh sistem uji formatif e-book BIOLOGI. Simpan sebagai PDF melalui menu cetak browser (Ctrl/Cmd + P).</p>
+    </div><script>window.print()</script></body></html>`);
+  w.document.close();
+}
+
+function mulaiUlang(){
+  document.getElementById('hasil').style.display = 'none';
+  document.getElementById('statusKirim').style.display = 'none';
+  document.getElementById('peringatan').style.display = 'none';
+  document.querySelectorAll('.opsi.terpilih').forEach(o=>o.classList.remove('terpilih'));
+}
+
+document.querySelectorAll('.opsi input[type=radio]').forEach(r=>{
+  r.addEventListener('change', ()=>{
+    r.closest('.soal').querySelectorAll('.opsi').forEach(o=>o.classList.remove('terpilih'));
+    r.closest('.opsi').classList.add('terpilih');
+  });
+});
+</script>
+
+</body>
+</html>

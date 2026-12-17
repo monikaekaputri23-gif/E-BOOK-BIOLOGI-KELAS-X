@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UJIAN TENGAH SEMESTER (UTS) - Bab 1: Ekosistem dan Interaksinya — BIOLOGI</title>
+<meta name="description" content="Ujian Tengah Semester (UTS) Buku BIOLOGI: Ujian komprehensif Bab 1 mencakup ekosistem, komponen biotik-abiotik, hierarki kehidupan, simbiosis, predasi, kompetisi, rantai makanan, aliran energi, daur biogeokimia, dan keseimbangan ekosistem.">
+<style>
+  :root{
+    --hijau-gelap:#14532d; --hijau:#16a34a; --hijau-muda:#dcfce7; --krem:#f0fdf4;
+    --teks:#1f2937; --abu:#6b7280; --biru:#e0f2fe; --biru-tks:#075985;
+    --ungu:#f3e8ff; --ungu-tks:#6b21a8; --kuning:#fef3c7; --coklat:#92400e;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}
+  html{scroll-behavior:smooth}
+  body{color:var(--teks);background:var(--krem);line-height:1.7}
+  a{text-decoration:none}
+  .container{width:min(980px,94%);margin:0 auto}
+
+  nav{position:sticky;top:0;z-index:50;background:rgba(20,83,45,.97);backdrop-filter:blur(6px)}
+  nav .container{display:flex;justify-content:space-between;align-items:center;padding:13px 0;flex-wrap:wrap;gap:8px}
+  .logo{color:#fff;font-weight:800;font-size:1.05rem}
+  .logo span{color:#86efac}
+  nav ul{display:flex;gap:18px;list-style:none;flex-wrap:wrap}
+  nav ul a{color:#d1fae5;font-size:.88rem;font-weight:600;transition:.2s}
+  nav ul a:hover{color:#fff}
+
+  header.bab{background:linear-gradient(135deg,#92400e,#b45309 60%,#d97706);color:#fff;padding:64px 0 56px;text-align:center}
+  header.bab .label{display:inline-block;background:rgba(252,211,77,.2);border:1px solid rgba(252,211,77,.6);color:#fde68a;padding:5px 18px;border-radius:999px;font-weight:700;font-size:.85rem;margin-bottom:16px}
+  header.bab h1{font-size:clamp(1.6rem,4vw,2.5rem);margin-bottom:12px;line-height:1.25}
+  header.bab p{color:#fef3c7;max-width:680px;margin:0 auto 26px}
+  .btn{display:inline-block;padding:12px 24px;border-radius:10px;font-weight:700;transition:.25s;margin:5px}
+  .btn-primary{background:#fbbf24;color:#92400e}
+  .btn-primary:hover{background:#fcd34d;transform:translateY(-2px)}
+  .btn-outline{border:2px solid #fbbf24;color:#fbbf24}
+  .btn-outline:hover{background:#fbbf24;color:#92400e}
+  .btn-kecil{padding:9px 18px;font-size:.85rem}
+
+  main{padding:48px 0}
+  .section{background:#fff;border-radius:14px;padding:34px;margin-bottom:30px;box-shadow:0 6px 20px rgba(20,83,45,.07)}
+  .section h2{color:var(--hijau-gelap);font-size:1.5rem;margin-bottom:16px;padding-bottom:10px;border-bottom:3px solid var(--hijau)}
+  .section h3{color:var(--hijau);font-size:1.15rem;margin:22px 0 10px}
+  .section p{margin-bottom:12px;text-align:justify}
+  .section ul,.section ol{margin:0 0 14px 26px}
+  .section li{margin-bottom:6px}
+  .section strong{color:var(--hijau-gelap)}
+
+  .box{border-radius:12px;padding:20px 22px;margin:18px 0;border-left:6px solid}
+  .box .judul{font-weight:800;margin-bottom:8px}
+  .box-info{background:var(--kuning);border-color:var(--coklat)}
+  .box-info .judul{color:var(--coklat)}
+  .box-tips{background:#fefce8;border-color:#eab308}
+  .box-tips .judul{color:#a16207}
+  .box-waspada{background:#fef2f2;border-color:#dc2626}
+  .box-waspada .judul{color:#b91c1c}
+
+  .uji{background:#fff;border-radius:14px;padding:34px;box-shadow:0 6px 20px rgba(146,64,14,.1);border-top:6px solid var(--coklat)}
+  .uji h2{color:var(--coklat);text-align:center;font-size:1.5rem;margin-bottom:6px}
+  .uji .sub{text-align:center;color:var(--abu);font-size:.9rem;margin-bottom:22px}
+  .fieldset{border:2px solid var(--kuning);border-radius:12px;padding:20px;margin-bottom:22px}
+  .fieldset legend{font-weight:800;color:var(--coklat);padding:0 10px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font-weight:600;font-size:.9rem;margin-bottom:5px;color:#374151}
+  input[type=text],input[type=date],select,textarea{width:100%;padding:11px 13px;border:1.5px solid #d1d5db;border-radius:8px;font-size:.95rem;font-family:inherit;background:#fff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--hijau);box-shadow:0 0 0 3px rgba(22,163,74,.15)}
+  .soal{margin-bottom:20px;padding-bottom:14px;border-bottom:1px dashed #e5e7eb}
+  .soal p.tanya{font-weight:600;margin-bottom:10px}
+  .opsi{display:block;margin-bottom:7px;padding:9px 13px;border:1.5px solid #e5e7eb;border-radius:8px;cursor:pointer;transition:.15s;font-size:.93rem}
+  .opsi:hover{border-color:var(--hijau);background:var(--krem)}
+  .opsi input{margin-right:10px;accent-color:var(--hijau)}
+  .opsi.terpilih{border-color:var(--hijau);background:var(--hijau-muda)}
+  .wajib{color:#dc2626}
+  .peringatan{display:none;background:#fef2f2;border:1.5px solid #fca5a5;color:#b91c1c;padding:14px 18px;border-radius:10px;margin-bottom:18px;font-weight:600}
+  .hasil{display:none;background:var(--kuning);border:2px solid var(--coklat);border-radius:12px;padding:24px;margin:20px 0;text-align:center}
+  .hasil .angka{font-size:3rem;font-weight:800;color:var(--coklat)}
+  .hasil .rincian{color:#374151;margin:8px 0}
+  .hasil .predikat{display:inline-block;background:var(--coklat);color:#fff;padding:6px 20px;border-radius:999px;font-weight:700;margin-top:8px}
+  .hasil .feedback{text-align:left;margin-top:16px;font-size:.9rem;background:#fff;border-radius:10px;padding:16px}
+  .aksi{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
+  .aksi .btn{margin:0;font-size:.9rem}
+  .btn-kirim{background:var(--coklat);color:#fff}
+  .btn-kirim:hover{background:#78350f}
+  .btn-hijau{background:var(--hijau);color:#fff}
+  .btn-hijau:hover{background:#15803d}
+  .btn-merah{background:#fff;border:2px solid #dc2626;color:#dc2626}
+  .btn-merah:hover{background:#dc2626;color:#fff}
+  .status-kirim{display:none;margin-top:14px;padding:12px 16px;border-radius:10px;font-weight:600;text-align:center}
+  .sukses{background:#dcfce7;color:#166534;border:1.5px solid #86efac}
+  .gagal{background:#fef2f2;color:#b91c1c;border:1.5px solid #fca5a5}
+
+  .jodohkan-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:10px}
+  .jodohkan-item{display:flex;align-items:center;gap:10px;padding:10px;border:1.5px solid #e5e7eb;border-radius:8px}
+  .jodohkan-item label{margin:0;font-size:.88rem}
+
+  .footnav{text-align:center;margin:34px 0;font-size:.95rem}
+  .footnav a{color:var(--coklat);font-weight:700}
+  .footnav a:hover{text-decoration:underline}
+
+  footer.site{background:#0f2e1c;color:#9ca3af;text-align:center;padding:28px 0;font-size:.85rem}
+  footer.site a{color:#86efac}
+
+  @media(max-width:700px){.grid2,.jodohkan-grid{grid-template-columns:1fr}}
+  @media print{
+    nav,.btn,header.bab .aksi-top,.footnav,.aksi,.status-kirim,.peringatan{display:none!important}
+    .section,.uji{box-shadow:none;border:1px solid #ddd}
+    body{background:#fff}
+  }
+</style>
+</head>
+<body id="top">
+
+<nav>
+  <div class="container">
+    <div class="logo">🌿 BIOLOGI <span>— SMA IT ABI CENTER</span></div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+      <li><a href="respon-pembaca.html" target="_blank">Respon Pembaca</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="bab">
+  <div class="container">
+    <span class="label">📝 UJIAN TENGAH SEMESTER (UTS) • Bab 1: Ekosistem dan Interaksinya</span>
+    <h1>UJIAN TENGAH SEMESTER (UTS)</h1>
+    <p>Ujian komprehensif mencakup Pertemuan 1-7: Ekosistem, Komponen Biotik-Abiotik, Hierarki Kehidupan, Simbiosis, Predasi, Kompetisi, Rantai Makanan, Aliran Energi, Daur Biogeokimia, dan Keseimbangan Ekosistem</p>
+    <div class="aksi-top">
+      <a class="btn btn-outline btn-kecil" href="8.html">← Pertemuan 7</a>
+      <a class="btn btn-primary btn-kecil" href="#uji">📝 Mulai Ujian</a>
+      <a class="btn btn-outline btn-kecil" href="10.html">Pertemuan 10 →</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="container">
+
+  <!-- INSTRUKSI UJIAN -->
+  <div class="section">
+    <h2>📋 Instruksi Ujian Tengah Semester</h2>
+    <div class="box box-info">
+      <div class="judul">⏱️ Waktu Pengerjaan: 90 Menit</div>
+      <p>Ujian ini terdiri dari 4 bagian dengan total 40 soal:</p>
+      <ul>
+        <li><strong>Bagian A:</strong> Pilihan Ganda (20 soal × 2 poin = 40 poin)</li>
+        <li><strong>Bagian B:</strong> Pilihan Ganda Kompleks (10 soal × 2 poin = 20 poin) — <em>pilih SEMUA jawaban yang benar</em></li>
+        <li><strong>Bagian C:</strong> Benar/Salah (5 soal × 2 poin = 10 poin)</li>
+        <li><strong>Bagian D:</strong> Menjodohkan (5 soal × 2 poin = 10 poin)</li>
+      </ul>
+      <p><strong>Total: 80 poin</strong> (dikonversi ke skala 100)</p>
+    </div>
+
+    <div class="box box-tips">
+      <div class="judul">💡 Petunjuk Pengerjaan</div>
+      <ul>
+        <li>Baca setiap soal dengan teliti sebelum menjawab.</li>
+        <li>Untuk <strong>Pilihan Ganda Kompleks</strong>, Anda harus memilih <strong>SEMUA</strong> jawaban yang benar. Jika ada satu jawaban yang terlewat atau salah, soal dianggap salah.</li>
+        <li>Untuk <strong>Benar/Salah</strong>, pilih satu opsi: Benar atau Salah.</li>
+        <li>Untuk <strong>Menjodohkan</strong>, cocokkan pernyataan di kiri dengan jawaban yang tepat di kanan.</li>
+        <li>Anda dapat mengubah jawaban kapan saja sebelum menekan tombol "KIRIM JAWABAN".</li>
+        <li>Setelah mengirim, skor akan ditampilkan secara otomatis dan jawaban akan dikirim ke email guru.</li>
+      </ul>
+    </div>
+
+    <div class="box box-waspada">
+      <div class="judul">⚠️ Peringatan</div>
+      <p>Jangan menyegarkan halaman atau menutup browser saat mengerjakan ujian. Semua jawaban akan hilang jika halaman di-refresh sebelum dikirim.</p>
+    </div>
+  </div>
+
+  <!-- UJIAN -->
+  <div class="uji" id="uji">
+    <h2>📝 UJIAN TENGAH SEMESTER (UTS)</h2>
+    <p class="sub">📚 Materi: Bab 1 - Ekosistem dan Interaksinya (Pertemuan 1-7) | ⏱️ Waktu: 90 Menit | 📊 Total: 40 Soal</p>
+
+    <form id="formUji" action="https://formsubmit.co/monikaekaputri23@gmail.com" method="POST" target="_blank">
+      <input type="hidden" name="_subject" id="subjekEmail" value="Hasil UTS - BIOLOGI">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_honey" style="display:none">
+      <input type="hidden" name="Skor_Bagian_A" id="skorAHidden" value="">
+      <input type="hidden" name="Skor_Bagian_B" id="skorBHidden" value="">
+      <input type="hidden" name="Skor_Bagian_C" id="skorCHidden" value="">
+      <input type="hidden" name="Skor_Bagian_D" id="skorDHidden" value="">
+      <input type="hidden" name="Skor_Total" id="skorTotalHidden" value="">
+      <input type="hidden" name="Predikat" id="predikatHidden" value="">
+
+      <div class="peringatan" id="peringatan"></div>
+
+      <!-- DATA PESERTA -->
+      <div class="fieldset">
+        <legend>📋 Data Peserta Didik</legend>
+        <div class="grid2">
+          <div><label>* Nama Lengkap <span class="wajib">*</span></label><input type="text" name="Nama_Lengkap" id="nama" placeholder="Nama lengkap"></div>
+          <div><label>* NIS / NISN <span class="wajib">*</span></label><input type="text" name="NIS_NISN" id="nis" placeholder="Nomor induk siswa"></div>
+          <div><label>* Kelas <span class="wajib">*</span></label>
+            <select name="Kelas" id="kelas">
+              <option value="">— Pilih Kelas —</option>
+              <option>X IPA</option><option>XI IPA</option><option>XII IPA</option>
+              <option>X IPS</option><option>XI IPS</option><option>XII IPS</option>
+            </select>
+          </div>
+          <div><label>📅 Tanggal Ujian <span class="wajib">*</span></label><input type="date" name="Tanggal_Ujian" id="tanggal"></div>
+          <div><label>Asrama / Non-Asrama</label>
+            <select name="Asrama"><option value="">— Opsional —</option><option>Asrama</option><option>Non-Asrama</option></select>
+          </div>
+          <div><label>Wali Kelas</label><input type="text" name="Wali_Kelas" placeholder="Opsional"></div>
+        </div>
+      </div>
+
+      <!-- BAGIAN A: PILIHAN GANDA -->
+      <div class="fieldset">
+        <legend>📋 Bagian A – Pilihan Ganda (20 soal × 2 poin = 40 poin)</legend>
+        
+        <div class="soal"><p class="tanya">1. Istilah "ekosistem" pertama kali diperkenalkan oleh...</p>
+          <label class="opsi"><input type="radio" name="pg1" value="a"> a. Ernst Haeckel</label>
+          <label class="opsi"><input type="radio" name="pg1" value="b"> b. A.G. Tansley</label>
+          <label class="opsi"><input type="radio" name="pg1" value="c"> c. Eugene Odum</label>
+          <label class="opsi"><input type="radio" name="pg1" value="d"> d. Charles Darwin</label></div>
+
+        <div class="soal"><p class="tanya">2. Organisme yang mampu menghasilkan makanan sendiri melalui fotosintesis disebut...</p>
+          <label class="opsi"><input type="radio" name="pg2" value="a"> a. Konsumen</label>
+          <label class="opsi"><input type="radio" name="pg2" value="b"> b. Dekomposer</label>
+          <label class="opsi"><input type="radio" name="pg2" value="c"> c. Produsen</label>
+          <label class="opsi"><input type="radio" name="pg2" value="d"> d. Detritivor</label></div>
+
+        <div class="soal"><p class="tanya">3. Sekumpulan individu dari spesies yang sama yang hidup di area tertentu pada waktu tertentu disebut...</p>
+          <label class="opsi"><input type="radio" name="pg3" value="a"> a. Komunitas</label>
+          <label class="opsi"><input type="radio" name="pg3" value="b"> b. Populasi</label>
+          <label class="opsi"><input type="radio" name="pg3" value="c"> c. Ekosistem</label>
+          <label class="opsi"><input type="radio" name="pg3" value="d"> d. Bioma</label></div>
+
+        <div class="soal"><p class="tanya">4. Hubungan antara ikan badut dan anemon laut di mana keduanya saling menguntungkan disebut...</p>
+          <label class="opsi"><input type="radio" name="pg4" value="a"> a. Komensalisme</label>
+          <label class="opsi"><input type="radio" name="pg4" value="b"> b. Parasitisme</label>
+          <label class="opsi"><input type="radio" name="pg4" value="c"> c. Mutualisme</label>
+          <label class="opsi"><input type="radio" name="pg4" value="d"> d. Predasi</label></div>
+
+        <div class="soal"><p class="tanya">5. Interaksi di mana satu organisme memakan organisme lain disebut...</p>
+          <label class="opsi"><input type="radio" name="pg5" value="a"> a. Kompetisi</label>
+          <label class="opsi"><input type="radio" name="pg5" value="b"> b. Predasi</label>
+          <label class="opsi"><input type="radio" name="pg5" value="c"> c. Netralisme</label>
+          <label class="opsi"><input type="radio" name="pg5" value="d"> d. Simbiosis</label></div>
+
+        <div class="soal"><p class="tanya">6. Dalam rantai makanan "Padi → Tikus → Ular → Elang", ular menempati tingkat trofik...</p>
+          <label class="opsi"><input type="radio" name="pg6" value="a"> a. Trofik I</label>
+          <label class="opsi"><input type="radio" name="pg6" value="b"> b. Trofik II</label>
+          <label class="opsi"><input type="radio" name="pg6" value="c"> c. Trofik III</label>
+          <label class="opsi"><input type="radio" name="pg6" value="d"> d. Trofik IV</label></div>
+
+        <div class="soal"><p class="tanya">7. Hukum 10% Lindeman menyatakan bahwa...</p>
+          <label class="opsi"><input type="radio" name="pg7" value="a"> a. 90% energi diteruskan ke tingkat trofik berikutnya</label>
+          <label class="opsi"><input type="radio" name="pg7" value="b"> b. Hanya 10% energi yang diteruskan ke tingkat trofik berikutnya</label>
+          <label class="opsi"><input type="radio" name="pg7" value="c"> c. Energi bersiklus 100% dalam ekosistem</label>
+          <label class="opsi"><input type="radio" name="pg7" value="d"> d. Produsen menangkap 10% energi matahari</label></div>
+
+        <div class="soal"><p class="tanya">8. Daur biogeokimia yang TIDAK melibatkan atmosfer adalah...</p>
+          <label class="opsi"><input type="radio" name="pg8" value="a"> a. Daur karbon</label>
+          <label class="opsi"><input type="radio" name="pg8" value="b"> b. Daur nitrogen</label>
+          <label class="opsi"><input type="radio" name="pg8" value="c"> c. Daur fosfor</label>
+          <label class="opsi"><input type="radio" name="pg8" value="d"> d. Daur sulfur</label></div>
+
+        <div class="soal"><p class="tanya">9. Bakteri yang berperan dalam fiksasi nitrogen di akar tanaman kacang-kacangan adalah...</p>
+          <label class="opsi"><input type="radio" name="pg9" value="a"> a. Nitrosomonas</label>
+          <label class="opsi"><input type="radio" name="pg9" value="b"> b. Nitrobacter</label>
+          <label class="opsi"><input type="radio" name="pg9" value="c"> c. Rhizobium</label>
+          <label class="opsi"><input type="radio" name="pg9" value="d"> d. Pseudomonas</label></div>
+
+        <div class="soal"><p class="tanya">10. Kemampuan ekosistem untuk pulih kembali setelah mengalami gangguan disebut...</p>
+          <label class="opsi"><input type="radio" name="pg10" value="a"> a. Homeostasis</label>
+          <label class="opsi"><input type="radio" name="pg10" value="b"> b. Resiliensi</label>
+          <label class="opsi"><input type="radio" name="pg10" value="c"> c. Adaptasi</label>
+          <label class="opsi"><input type="radio" name="pg10" value="d"> d. Evolusi</label></div>
+
+        <div class="soal"><p class="tanya">11. Perbedaan mendasar antara aliran energi dan daur materi adalah...</p>
+          <label class="opsi"><input type="radio" name="pg11" value="a"> a. Energi bersiklus, materi mengalir satu arah</label>
+          <label class="opsi"><input type="radio" name="pg11" value="b"> b. Energi mengalir satu arah, materi bersiklus</label>
+          <label class="opsi"><input type="radio" name="pg11" value="c"> c. Keduanya bersiklus</label>
+          <label class="opsi"><input type="radio" name="pg11" value="d"> d. Keduanya mengalir satu arah</label></div>
+
+        <div class="soal"><p class="tanya">12. Piramida ekologi yang SELALU berbentuk tegak (tidak pernah terbalik) adalah...</p>
+          <label class="opsi"><input type="radio" name="pg12" value="a"> a. Piramida jumlah</label>
+          <label class="opsi"><input type="radio" name="pg12" value="b"> b. Piramida biomassa</label>
+          <label class="opsi"><input type="radio" name="pg12" value="c"> c. Piramida energi</label>
+          <label class="opsi"><input type="radio" name="pg12" value="d"> d. Piramida jumlah dan biomassa</label></div>
+
+        <div class="soal"><p class="tanya">13. Fenomena peningkatan konsentrasi zat berbahaya pada predator puncak disebut...</p>
+          <label class="opsi"><input type="radio" name="pg13" value="a"> a. Bioakumulasi</label>
+          <label class="opsi"><input type="radio" name="pg13" value="b"> b. Biomagnifikasi</label>
+          <label class="opsi"><input type="radio" name="pg13" value="c"> c. Biodegradasi</label>
+          <label class="opsi"><input type="radio" name="pg13" value="d"> d. Eutrofikasi</label></div>
+
+        <div class="soal"><p class="tanya">14. Prinsip Eksklusi Kompetitif Gause menyatakan bahwa...</p>
+          <label class="opsi"><input type="radio" name="pg14" value="a"> a. Dua spesies dengan relung identik dapat koeksisten</label>
+          <label class="opsi"><input type="radio" name="pg14" value="b"> b. Dua spesies dengan relung identik tidak dapat koeksisten selamanya</label>
+          <label class="opsi"><input type="radio" name="pg14" value="c"> c. Semua spesies akan berkompetisi sampai punah</label>
+          <label class="opsi"><input type="radio" name="pg14" value="d"> d. Kompetisi hanya terjadi pada hewan</label></div>
+
+        <div class="soal"><p class="tanya">15. Tahapan daur air di mana tumbuhan melepaskan uap air melalui stomata disebut...</p>
+          <label class="opsi"><input type="radio" name="pg15" value="a"> a. Evaporasi</label>
+          <label class="opsi"><input type="radio" name="pg15" value="b"> b. Transpirasi</label>
+          <label class="opsi"><input type="radio" name="pg15" value="c"> c. Kondensasi</label>
+          <label class="opsi"><input type="radio" name="pg15" value="d"> d. Presipitasi</label></div>
+
+        <div class="soal"><p class="tanya">16. Hujan asam disebabkan oleh gangguan pada daur...</p>
+          <label class="opsi"><input type="radio" name="pg16" value="a"> a. Karbon</label>
+          <label class="opsi"><input type="radio" name="pg16" value="b"> b. Nitrogen</label>
+          <label class="opsi"><input type="radio" name="pg16" value="c"> c. Fosfor</label>
+          <label class="opsi"><input type="radio" name="pg16" value="d"> d. Sulfur</label></div>
+
+        <div class="soal"><p class="tanya">17. Simbol (+/0) dalam ekologi menunjukkan jenis simbiosis...</p>
+          <label class="opsi"><input type="radio" name="pg17" value="a"> a. Komensalisme</label>
+          <label class="opsi"><input type="radio" name="pg17" value="b"> b. Mutualisme</label>
+          <label class="opsi"><input type="radio" name="pg17" value="c"> c. Parasitisme</label>
+          <label class="opsi"><input type="radio" name="pg17" value="d"> d. Predasi</label></div>
+
+        <div class="soal"><p class="tanya">18. Kompetisi antarindividu dari spesies yang sama disebut...</p>
+          <label class="opsi"><input type="radio" name="pg18" value="a"> a. Kompetisi interspesifik</label>
+          <label class="opsi"><input type="radio" name="pg18" value="b"> b. Kompetisi intraspesifik</label>
+          <label class="opsi"><input type="radio" name="pg18" value="c"> c. Predasi</label>
+          <label class="opsi"><input type="radio" name="pg18" value="d"> d. Netralisme</label></div>
+
+        <div class="soal"><p class="tanya">19. Kumpulan rantai makanan yang saling berkaitan dalam suatu ekosistem disebut...</p>
+          <label class="opsi"><input type="radio" name="pg19" value="a"> a. Rantai makanan detritus</label>
+          <label class="opsi"><input type="radio" name="pg19" value="b"> b. Rantai makanan perumput</label>
+          <label class="opsi"><input type="radio" name="pg19" value="c"> c. Jaring-jaring makanan</label>
+          <label class="opsi"><input type="radio" name="pg19" value="d"> d. Tingkat trofik</label></div>
+
+        <div class="soal"><p class="tanya">20. Fenomena di mana kelebihan nutrisi menyebabkan ledakan alga dan kematian ikan di danau disebut...</p>
+          <label class="opsi"><input type="radio" name="pg20" value="a"> a. Biomagnifikasi</label>
+          <label class="opsi"><input type="radio" name="pg20" value="b"> b. Eutrofikasi</label>
+          <label class="opsi"><input type="radio" name="pg20" value="c"> c. Denitrifikasi</label>
+          <label class="opsi"><input type="radio" name="pg20" value="d"> d. Asidifikasi</label></div>
+      </div>
+
+      <!-- BAGIAN B: PILIHAN GANDA KOMPLEKS -->
+      <div class="fieldset">
+        <legend>📋 Bagian B – Pilihan Ganda Kompleks (10 soal × 2 poin = 20 poin) — Pilih SEMUA jawaban yang benar</legend>
+        
+        <div class="soal"><p class="tanya">1. Manakah yang termasuk komponen abiotik dalam ekosistem? (Pilih semua yang benar)</p>
+          <label class="opsi"><input type="checkbox" name="pgk1" value="a"> a. Cahaya matahari</label>
+          <label class="opsi"><input type="checkbox" name="pgk1" value="b"> b. Tumbuhan hijau</label>
+          <label class="opsi"><input type="checkbox" name="pgk1" value="c"> c. Suhu udara</label>
+          <label class="opsi"><input type="checkbox" name="pgk1" value="d"> d. pH tanah</label>
+          <label class="opsi"><input type="checkbox" name="pgk1" value="e"> e. Bakteri dekomposer</label></div>
+
+        <div class="soal"><p class="tanya">2. Manakah yang termasuk contoh simbiosis mutualisme? (Pilih semua yang benar)</p>
+          <label class="opsi"><input type="checkbox" name="pgk2" value="a"> a. Lebah dan bunga</label>
+          <label class="opsi"><input type="checkbox" name="pgk2" value="b"> b. Ikan remora dan hiu</label>
+          <label class="opsi"><input type="checkbox" name="pgk2" value="c"> c. Bakteri Rhizobium dan tanaman kacang</label>
+          <label class="opsi"><input type="checkbox" name="pgk2" value="d"> d. Benalu dan pohon inang</label>
+          <label class="opsi"><input type="checkbox" name="pgk2" value="e"> e. Ikan badut dan anemon laut</label></div>
+
+        <div class="soal"><p class="tanya">3. Manakah yang termasuk karakteristik populasi? (Pilih semua yang benar)</p>
+          <label class="opsi"><input type="checkbox" name="pgk3" value="a"> a. Kepadatan (densitas)</label>
+          <label class="opsi"><input type="checkbox" name="pgk3" value="b"> b. Natalitas</label>
+          <label class="opsi"><input type="checkbox" name="pgk3" value="c"> c. Keanekaragaman spesies</label>
+          <label class="opsi"><input type="checkbox" name="pgk3" value="d"> d. Mortalitas</label>
+          <label class="opsi"><input type="checkbox" name="pgk3" value="e"> e. Migrasi</label></div>
+
+        <div class="soal"><p class="tanya">4. Manakah yang termasuk tahap daur nitrogen? (Pilih semua yang benar)</p>
+          <label class="opsi"><input type="checkbox" name="pgk4" value="a"> a. Fiksasi</label>
+          <label class="opsi"><input type="checkbox" name="pgk4" value="b"> b. Nitrifikasi</label>
+          <label class="opsi"><input type="checkbox" name="pgk4" value="c"> c. Fotosintesis</label>
+          <label class="opsi"><input type="checkbox" name="pgk4" value="d"> d. Amonifikasi</label>
+          <label class="opsi"><input type="checkbox" name="pgk4" value="e"> e. Denitrifikasi</label></div>
+
+        <div class="soal"><p class="tanya">5. Manakah yang termasuk adaptasi organisme terhadap lingkungan? (Pilih semua yang benar)</p>
+          <label class="opsi"><input type="checkbox" name="pgk5" value="a"> a. Kaktus memiliki duri untuk mengurangi penguapan</label>
+          <label class="opsi"><input type="checkbox" name="pgk5" value="b"> b. Beruang kutub memiliki lemak tebal</label>
+          <label class="opsi"><input type="checkbox" name="pgk5" value="c"> c. Ikan memiliki insang untuk bernapas di air</label>
+          <label class="opsi"><input type="checkbox" name="pgk5" value="d"> d. Burung memiliki sayap untuk terbang</label>
+          <label class="opsi"><input type="checkbox" name="pgk5" value="e"> e. Semua jawaban benar</label></div>
+
+        <div class="soal"><p class="tanya">6. Manakah yang termasuk jenis piramida ekologi? (Pilih semua yang benar)</p>
+          <label class="opsi"><input type="checkbox" name="pgk6" value="a"> a. Piramida jumlah</label>
+          <label class="opsi"><input type="checkbox" name="pgk6" value="b"> b. Piramida biomassa</label>
+          <label class="opsi"><input type="checkbox" name="pgk6" value="c"> c. Piramida energi</label>
+          <label class="opsi"><input type="checkbox" name="pgk6" value="d"> d. Piramida populasi</label>
+          <label class="opsi"><input type="checkbox" name="pgk6" value="e"> e. Piramida komunitas</label></div>
+
+        <div class="soal"><p class="tanya">7. Manakah yang termasuk gangguan keseimbangan ekosistem akibat aktivitas manusia? (Pilih semua yang benar)</p>
+          <label class="opsi"><input type="checkbox" name="pgk7" value="a"> a. Deforestasi</label>
+          <label class="opsi"><input type="checkbox" name="pgk7" value="b"> b. Polusi air</label>
+          <label class="opsi"><input type="checkbox" name="pgk7" value="c"> c. Letusan gunung berapi</label>
+          <label class="opsi"><input type="checkbox" name="pgk7" value="d"> d. Perubahan iklim</label>
+          <label class="opsi"><input type="checkbox" name="pgk7" value="e"> e. Overfishing</label></div>
+
+        <div class="soal"><p class="tanya">8. Manakah yang termasuk peran dekomposer dalam ekosistem? (Pilih semua yang benar)</p>
+          <label class="opsi"><input type="checkbox" name="pgk8" value="a"> a. Menguraikan bahan organik mati</label>
+          <label class="opsi"><input type="checkbox" name="pgk8" value="b"> b. Mengembalikan hara ke tanah</label>
+          <label class="opsi"><input type="checkbox" name="pgk8" value="c"> c. Memakan organisme hidup</label>
+          <label class="opsi"><input type="checkbox" name="pgk8" value="d"> d. Membersihkan ekosistem dari bangkai</label>
+          <label class="opsi"><input type="checkbox" name="pgk8" value="e"> e. Menghasilkan oksigen melalui fotosintesis</label></div>
+
+        <div class="soal"><p class="tanya">9. Manakah yang termasuk contoh bioma di Indonesia? (Pilih semua yang benar)</p>
+          <label class="opsi"><input type="checkbox" name="pgk9" value="a"> a. Hutan hujan tropis</label>
+          <label class="opsi"><input type="checkbox" name="pgk9" value="b"> b. Savana</label>
+          <label class="opsi"><input type="checkbox" name="pgk9" value="c"> c. Tundra</label>
+          <label class="opsi"><input type="checkbox" name="pgk9" value="d"> d. Mangrove</label>
+          <label class="opsi"><input type="checkbox" name="pgk9" value="e"> e. Terumbu karang</label></div>
+
+        <div class="soal"><p class="tanya">10. Manakah yang termasuk mekanisme umpan balik negatif dalam ekosistem? (Pilih semua yang benar)</p>
+          <label class="opsi"><input type="checkbox" name="pgk10" value="a"> a. Populasi rusa meningkat → predator meningkat → rusa menurun</label>
+          <label class="opsi"><input type="checkbox" name="pgk10" value="b"> b. Suhu naik → penguapan meningkat → hujan turun → suhu turun</label>
+          <label class="opsi"><input type="checkbox" name="pgk10" value="c"> c. Populasi algae meningkat → oksigen meningkat → ikan meningkat</label>
+          <label class="opsi"><input type="checkbox" name="pgk10" value="d"> d. CO2 meningkat → suhu naik → es mencair → CO2 meningkat lagi</label>
+          <label class="opsi"><input type="checkbox" name="pgk10" value="e"> e. Semua jawaban adalah umpan balik negatif</label></div>
+      </div>
+
+      <!-- BAGIAN C: BENAR/SALAH -->
+      <div class="fieldset">
+        <legend>📋 Bagian C – Benar/Salah (5 soal × 2 poin = 10 poin)</legend>
+        
+        <div class="soal"><p class="tanya">1. Energi dalam ekosistem bersiklus seperti materi.</p>
+          <label class="opsi"><input type="radio" name="bs1" value="benar"> Benar</label>
+          <label class="opsi"><input type="radio" name="bs1" value="salah"> Salah</label></div>
+
+        <div class="soal"><p class="tanya">2. Dekomposer termasuk dalam tingkat trofik linier dalam rantai makanan.</p>
+          <label class="opsi"><input type="radio" name="bs2" value="benar"> Benar</label>
+          <label class="opsi"><input type="radio" name="bs2" value="salah"> Salah</label></div>
+
+        <div class="soal"><p class="tanya">3. Daur fosfor melibatkan atmosfer sebagai komponen utama.</p>
+          <label class="opsi"><input type="radio" name="bs3" value="benar"> Benar</label>
+          <label class="opsi"><input type="radio" name="bs3" value="salah"> Salah</label></div>
+
+        <div class="soal"><p class="tanya">4. Piramida energi selalu berbentuk tegak dan tidak pernah terbalik.</p>
+          <label class="opsi"><input type="radio" name="bs4" value="benar"> Benar</label>
+          <label class="opsi"><input type="radio" name="bs4" value="salah"> Salah</label></div>
+
+        <div class="soal"><p class="tanya">5. Resiliensi adalah kemampuan ekosistem untuk pulih kembali setelah mengalami gangguan.</p>
+          <label class="opsi"><input type="radio" name="bs5" value="benar"> Benar</label>
+          <label class="opsi"><input type="radio" name="bs5" value="salah"> Salah</label></div>
+      </div>
+
+      <!-- BAGIAN D: MENJODOHKAN -->
+      <div class="fieldset">
+        <legend>📋 Bagian D – Menjodohkan (5 soal × 2 poin = 10 poin) — Cocokkan pernyataan di kiri dengan jawaban di kanan</legend>
+        
+        <div class="soal">
+          <p class="tanya">Pasangkan istilah di kiri dengan definisi yang tepat di kanan:</p>
+          <div class="jodohkan-grid">
+            <div>
+              <p style="font-weight:600;margin-bottom:10px;">Pernyataan:</p>
+              <div class="jodohkan-item"><label>1. Homeostasis</label></div>
+              <div class="jodohkan-item"><label>2. Biomagnifikasi</label></div>
+              <div class="jodohkan-item"><label>3. Eutrofikasi</label></div>
+              <div class="jodohkan-item"><label>4. Transpirasi</label></div>
+              <div class="jodohkan-item"><label>5. Nitrifikasi</label></div>
+            </div>
+            <div>
+              <p style="font-weight:600;margin-bottom:10px;">Definisi:</p>
+              <div class="jodohkan-item">
+                <label>a. Proses tumbuhan melepaskan uap air melalui stomata</label>
+                <input type="radio" name="jodoh1" value="a" style="margin-left:auto">
+              </div>
+              <div class="jodohkan-item">
+                <label>b. Kemampuan ekosistem mempertahankan kondisi stabil</label>
+                <input type="radio" name="jodoh2" value="b" style="margin-left:auto">
+              </div>
+              <div class="jodohkan-item">
+                <label>c. Peningkatan konsentrasi racun pada predator puncak</label>
+                <input type="radio" name="jodoh3" value="c" style="margin-left:auto">
+              </div>
+              <div class="jodohkan-item">
+                <label>d. Perubahan amonium menjadi nitrat oleh bakteri</label>
+                <input type="radio" name="jodoh4" value="d" style="margin-left:auto">
+              </div>
+              <div class="jodohkan-item">
+                <label>e. Ledakan alga akibat kelebihan nutrisi di perairan</label>
+                <input type="radio" name="jodoh5" value="e" style="margin-left:auto">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- HASIL -->
+      <div class="hasil" id="hasil">
+        <div class="angka" id="skorTotal">0</div>
+        <div class="rincian" id="rincian"></div>
+        <div class="predikat" id="predikat"></div>
+        <div class="feedback" id="feedback"></div>
+      </div>
+      <div class="status-kirim" id="statusKirim"></div>
+
+      <!-- TOMBOL AKSI -->
+      <div class="aksi">
+        <button type="button" class="btn btn-kirim" onclick="kirimDanLihatHasil()">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+        <button type="button" class="btn btn-hijau" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+        <button type="button" class="btn btn-hijau" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+        <button type="button" class="btn btn-kecil" style="background:#fff;border:2px solid var(--coklat);color:var(--coklat)" onclick="kirimEmailDosen()">✉️ KIRIM EMAIL DOSEN</button>
+        <button type="reset" class="btn btn-merah" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="footnav">
+    <a href="8.html">← Pertemuan 7: Daur Biogeokimia</a> |
+    <a href="#top">↑ Ke Atas</a> |
+    <a href="10.html">Pertemuan 10: Pengertian Lingkungan Hidup →</a>
+  </div>
+
+</div>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <p>© 2026 Monika Eka Putri, S.Pd. — SMA IT ABI CENTER | 📧 <a href="mailto:monikaekaputri23@gmail.com">monikaekaputri23@gmail.com</a><br>
+    Buku BIOLOGI • UJIAN TENGAH SEMESTER (UTS) — Bab 1: Ekosistem dan Interaksinya</p>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   UTS — PENILAIAN OTOMATIS + PENGIRIMAN FORMSUBMIT.CO
+   Email tujuan: monikaekaputri23@gmail.com
+   ============================================================ */
+
+const KUNCI_PG = {
+  pg1:'b', pg2:'c', pg3:'b', pg4:'c', pg5:'b', pg6:'c', pg7:'b', pg8:'c', pg9:'c', pg10:'b',
+  pg11:'b', pg12:'c', pg13:'b', pg14:'b', pg15:'b', pg16:'d', pg17:'a', pg18:'b', pg19:'c', pg20:'b'
+};
+
+const KUNCI_PGK = {
+  pgk1:['a','c','d'], pgk2:['a','c','e'], pgk3:['a','b','d','e'], pgk4:['a','b','d','e'], pgk5:['a','b','c','d','e'],
+  pgk6:['a','b','c'], pgk7:['a','b','d','e'], pgk8:['a','b','d'], pgk9:['a','b','d','e'], pgk10:['a','b']
+};
+
+const KUNCI_BS = { bs1:'salah', bs2:'salah', bs3:'salah', bs4:'benar', bs5:'benar' };
+
+const KUNCI_JODOH = { jodoh1:'b', jodoh2:'c', jodoh3:'e', jodoh4:'a', jodoh5:'d' };
+
+function hitungSkor(){
+  // Bagian A: PG (20 soal × 2 poin = 40)
+  let benarA = 0, detailA = [];
+  for (const [q,kunci] of Object.entries(KUNCI_PG)){
+    const sel = document.querySelector(`input[name="${q}"]:checked`);
+    const jawab = sel ? sel.value : '(kosong)';
+    const ok = jawab === kunci;
+    if (ok) benarA++;
+    detailA.push(`${q.replace('pg','Soal ')}: ${ok ? '✔️' : '✘ (kunci: '+kunci+')'}`);
+  }
+  const skorA = benarA * 2;
+
+  // Bagian B: PGK (10 soal × 2 poin = 20)
+  let benarB = 0, detailB = [];
+  for (const [q,kunci] of Object.entries(KUNCI_PGK)){
+    const selected = Array.from(document.querySelectorAll(`input[name="${q}"]:checked`)).map(cb => cb.value).sort();
+    const kunciSorted = [...kunci].sort();
+    const ok = JSON.stringify(selected) === JSON.stringify(kunciSorted);
+    if (ok) benarB++;
+    detailB.push(`${q.replace('pgk','Soal ')}: ${ok ? '✔️' : '✘ (kunci: '+kunci.join(',')+')'}`);
+  }
+  const skorB = benarB * 2;
+
+  // Bagian C: B/S (5 soal × 2 poin = 10)
+  let benarC = 0, detailC = [];
+  for (const [q,kunci] of Object.entries(KUNCI_BS)){
+    const sel = document.querySelector(`input[name="${q}"]:checked`);
+    const jawab = sel ? sel.value : '(kosong)';
+    const ok = jawab === kunci;
+    if (ok) benarC++;
+    detailC.push(`${q.replace('bs','Soal ')}: ${ok ? '✔️' : '✘ (kunci: '+kunci+')'}`);
+  }
+  const skorC = benarC * 2;
+
+  // Bagian D: Menjodohkan (5 soal × 2 poin = 10)
+  let benarD = 0, detailD = [];
+  for (const [q,kunci] of Object.entries(KUNCI_JODOH)){
+    const sel = document.querySelector(`input[name="${q}"]:checked`);
+    const jawab = sel ? sel.value : '(kosong)';
+    const ok = jawab === kunci;
+    if (ok) benarD++;
+    detailD.push(`${q.replace('jodoh','Pasangan ')}: ${ok ? '✔️' : '✘ (kunci: '+kunci+')'}`);
+  }
+  const skorD = benarD * 2;
+
+  // Total: 80 poin → konversi ke 100
+  const totalMentah = skorA + skorB + skorC + skorD;
+  const total = Math.round((totalMentah / 80) * 100);
+
+  let predikat;
+  if (total >= 90) predikat = 'A — Sangat Kompeten 🌟';
+  else if (total >= 80) predikat = 'B — Kompeten ✅';
+  else if (total >= 70) predikat = 'C — Cukup (perlu penguatan) 📖';
+  else predikat = 'D — Perlu Remedial 🔁';
+
+  return { skorA, skorB, skorC, skorD, total, predikat, benarA, benarB, benarC, benarD, detailA, detailB, detailC, detailD };
+}
+
+function validasi(){
+  const peringatan = document.getElementById('peringatan');
+  const pesan = [];
+  const nama = document.getElementById('nama').value.trim();
+  const nis = document.getElementById('nis').value.trim();
+  const kelas = document.getElementById('kelas').value;
+  const tanggal = document.getElementById('tanggal').value;
+  if (!nama) pesan.push('Nama Lengkap belum diisi.');
+  if (!nis) pesan.push('NIS/NISN belum diisi.');
+  if (!kelas) pesan.push('Kelas belum dipilih.');
+  if (!tanggal) pesan.push('Tanggal Ujian belum diisi.');
+  
+  // Validasi PG
+  for (let i=1;i<=20;i++){ if(!document.querySelector(`input[name="pg${i}"]:checked`)) pesan.push(`Soal PG ${i} belum dijawab.`); }
+  // Validasi PGK
+  for (let i=1;i<=10;i++){ if(document.querySelectorAll(`input[name="pgk${i}"]:checked`).length === 0) pesan.push(`Soal PGK ${i} belum dijawab.`); }
+  // Validasi B/S
+  for (let i=1;i<=5;i++){ if(!document.querySelector(`input[name="bs${i}"]:checked`)) pesan.push(`Soal B/S ${i} belum dijawab.`); }
+  // Validasi Menjodohkan
+  for (let i=1;i<=5;i++){ if(!document.querySelector(`input[name="jodoh${i}"]:checked`)) pesan.push(`Soal Menjodohkan ${i} belum dijawab.`); }
+
+  if (pesan.length){
+    peringatan.style.display = 'block';
+    peringatan.innerHTML = '⚠️ Mohon lengkapi semua jawaban terlebih dahulu!<br>' + pesan.slice(0,5).map(p=>'• '+p).join('<br>') + (pesan.length>5?`<br>...dan ${pesan.length-5} lainnya`:'');
+    peringatan.scrollIntoView({behavior:'smooth', block:'center'});
+    return false;
+  }
+  peringatan.style.display = 'none';
+  return true;
+}
+
+function tampilkanHasil(h){
+  const box = document.getElementById('hasil');
+  box.style.display = 'block';
+  document.getElementById('skorTotal').textContent = h.total;
+  document.getElementById('rincian').innerHTML =
+    `Bagian A (PG): <strong>${h.benarA}/20 → ${h.skorA}/40</strong> | Bagian B (PGK): <strong>${h.benarB}/10 → ${h.skorB}/20</strong> | Bagian C (B/S): <strong>${h.benarC}/5 → ${h.skorC}/10</strong> | Bagian D (Jodoh): <strong>${h.benarD}/5 → ${h.skorD}/10</strong><br>Total: <strong>${h.skorA+h.skorB+h.skorC+h.skorD}/80 → ${h.total}/100</strong>`;
+  document.getElementById('predikat').textContent = h.predikat;
+  document.getElementById('feedback').innerHTML =
+    '<strong>📌 Rincian Jawaban:</strong><br><br>' +
+    '<strong>Bagian A (Pilihan Ganda):</strong><br>' + h.detailA.join('<br>') +
+    '<br><br><strong>Bagian B (Pilihan Ganda Kompleks):</strong><br>' + h.detailB.join('<br>') +
+    '<br><br><strong>Bagian C (Benar/Salah):</strong><br>' + h.detailC.join('<br>') +
+    '<br><br><strong>Bagian D (Menjodohkan):</strong><br>' + h.detailD.join('<br>');
+  box.scrollIntoView({behavior:'smooth', block:'center'});
+}
+
+function siapkanDataTersembunyi(h){
+  document.getElementById('skorAHidden').value = h.skorA;
+  document.getElementById('skorBHidden').value = h.skorB;
+  document.getElementById('skorCHidden').value = h.skorC;
+  document.getElementById('skorDHidden').value = h.skorD;
+  document.getElementById('skorTotalHidden').value = h.total;
+  document.getElementById('predikatHidden').value = h.predikat;
+  document.getElementById('subjekEmail').value =
+    `Hasil UTS — ${document.getElementById('nama').value} (${document.getElementById('kelas').value}) — Skor ${h.total}/100`;
+}
+
+function status(msg, ok){
+  const s = document.getElementById('statusKirim');
+  s.style.display = 'block';
+  s.className = 'status-kirim ' + (ok ? 'sukses' : 'gagal');
+  s.innerHTML = msg;
+}
+
+async function kirimDanLihatHasil(){
+  if (!validasi()) return;
+  const h = hitungSkor();
+  tampilkanHasil(h);
+  siapkanDataTersembunyi(h);
+
+  const form = document.getElementById('formUji');
+  const fd = new FormData(form);
+  status('⏳ Mengirim jawaban ke email guru…', true);
+  try {
+    const res = await fetch('https://formsubmit.co/ajax/monikaekaputri23@gmail.com', {
+      method: 'POST', body: fd
+    });
+    const data = await res.json();
+    if (data.success === 'true' || data.success === true) {
+      status('✅ Jawaban berhasil dikirim ke <strong>monikaekaputri23@gmail.com</strong>. Skor Anda telah tersimpan di atas.', true);
+    } else {
+      throw new Error(data.message || 'Gagal');
+    }
+  } catch (err) {
+    status('⚠️ Pengiriman otomatis gagal ('+err.message+'). Skor tetap tampil di layar. Silakan gunakan tombol <strong>KIRIM EMAIL DOSEN</strong> sebagai alternatif.', false);
+  }
+}
+
+function kirimEmailDosen(){
+  if (!validasi()) return;
+  const h = hitungSkor();
+  tampilkanHasil(h);
+  siapkanDataTersembunyi(h);
+  document.getElementById('formUji').submit();
+}
+
+function unduhPDF(){
+  if (!validasi()) return;
+  const h = hitungSkor(); tampilkanHasil(h);
+  setTimeout(() => window.print(), 300);
+}
+
+function unduhSkor(){
+  if (!validasi()) return;
+  const h = hitungSkor(); tampilkanHasil(h);
+  const w = window.open('', '_blank');
+  w.document.write(`<!DOCTYPE html><html><head><title>Skor UTS - BIOLOGI</title>
+    <style>body{font-family:Segoe UI,Arial;padding:40px;color:#1f2937}
+    .box{border:2px solid #92400e;border-radius:12px;padding:28px;max-width:640px;margin:auto}
+    h1{color:#92400e;font-size:1.3rem} .skor{font-size:2.6rem;font-weight:800;color:#92400e}
+    table{width:100%;border-collapse:collapse;margin-top:14px} td,th{border:1px solid #d1d5db;padding:8px;font-size:.9rem;text-align:left}</style>
+    </head><body><div class="box">
+    <h1>📊 Skor UJIAN TENGAH SEMESTER (UTS) — Bab 1: Ekosistem dan Interaksinya</h1>
+    <p>Buku BIOLOGI — Monika Eka Putri, S.Pd. | SMA IT ABI CENTER</p>
+    <table>
+      <tr><th>Nama</th><td>${document.getElementById('nama').value}</td></tr>
+      <tr><th>NIS/NISN</th><td>${document.getElementById('nis').value}</td></tr>
+      <tr><th>Kelas</th><td>${document.getElementById('kelas').value}</td></tr>
+      <tr><th>Tanggal</th><td>${document.getElementById('tanggal').value}</td></tr>
+      <tr><th>Bagian A (PG)</th><td>${h.skorA}/40</td></tr>
+      <tr><th>Bagian B (PGK)</th><td>${h.skorB}/20</td></tr>
+      <tr><th>Bagian C (B/S)</th><td>${h.skorC}/10</td></tr>
+      <tr><th>Bagian D (Jodoh)</th><td>${h.skorD}/10</td></tr>
+      <tr><th>Total Mentah</th><td>${h.skorA+h.skorB+h.skorC+h.skorD}/80</td></tr>
+      <tr><th>Skor Total</th><td class="skor">${h.total}/100</td></tr>
+      <tr><th>Predikat</th><td>${h.predikat}</td></tr>
+    </table>
+    <p style="margin-top:18px;font-size:.8rem;color:#6b7280">Dokumen ini dihasilkan otomatis oleh sistem UTS e-book BIOLOGI. Simpan sebagai PDF melalui menu cetak browser (Ctrl/Cmd + P).</p>
+    </div><script>window.print()</script></body></html>`);
+  w.document.close();
+}
+
+function mulaiUlang(){
+  document.getElementById('hasil').style.display = 'none';
+  document.getElementById('statusKirim').style.display = 'none';
+  document.getElementById('peringatan').style.display = 'none';
+  document.querySelectorAll('.opsi.terpilih').forEach(o=>o.classList.remove('terpilih'));
+}
+
+document.querySelectorAll('.opsi input').forEach(r=>{
+  r.addEventListener('change', ()=>{
+    if (r.type === 'radio') {
+      r.closest('.soal').querySelectorAll('.opsi').forEach(o=>o.classList.remove('terpilih'));
+      r.closest('.opsi').classList.add('terpilih');
+    } else {
+      r.closest('.opsi').classList.toggle('terpilih');
+    }
+  });
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 5: Interaksi Antarorganisme - Predasi, Kompetisi, dan Netralisme — BIOLOGI</title>
+<meta name="description" content="Materi Pertemuan 5 Buku BIOLOGI: Interaksi antarorganisme melalui predasi, kompetisi (intra & interspesifik), dan netralisme, prinsip eksklusi kompetitif Gause, trofik cascade, serta uji formatif interaktif.">
+<style>
+  :root{
+    --hijau-gelap:#14532d; --hijau:#16a34a; --hijau-muda:#dcfce7; --krem:#f0fdf4;
+    --teks:#1f2937; --abu:#6b7280; --biru:#e0f2fe; --biru-tks:#075985;
+    --ungu:#f3e8ff; --ungu-tks:#6b21a8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}
+  html{scroll-behavior:smooth}
+  body{color:var(--teks);background:var(--krem);line-height:1.7}
+  a{text-decoration:none}
+  .container{width:min(980px,94%);margin:0 auto}
+
+  nav{position:sticky;top:0;z-index:50;background:rgba(20,83,45,.97);backdrop-filter:blur(6px)}
+  nav .container{display:flex;justify-content:space-between;align-items:center;padding:13px 0;flex-wrap:wrap;gap:8px}
+  .logo{color:#fff;font-weight:800;font-size:1.05rem}
+  .logo span{color:#86efac}
+  nav ul{display:flex;gap:18px;list-style:none;flex-wrap:wrap}
+  nav ul a{color:#d1fae5;font-size:.88rem;font-weight:600;transition:.2s}
+  nav ul a:hover{color:#fff}
+
+  header.bab{background:linear-gradient(135deg,#14532d,#166534 60%,#15803d);color:#fff;padding:64px 0 56px;text-align:center}
+  header.bab .label{display:inline-block;background:rgba(134,239,172,.2);border:1px solid rgba(134,239,172,.6);color:#bbf7d0;padding:5px 18px;border-radius:999px;font-weight:700;font-size:.85rem;margin-bottom:16px}
+  header.bab h1{font-size:clamp(1.6rem,4vw,2.5rem);margin-bottom:12px;line-height:1.25}
+  header.bab p{color:#dcfce7;max-width:680px;margin:0 auto 26px}
+  .btn{display:inline-block;padding:12px 24px;border-radius:10px;font-weight:700;transition:.25s;margin:5px}
+  .btn-primary{background:#86efac;color:#14532d}
+  .btn-primary:hover{background:#bbf7d0;transform:translateY(-2px)}
+  .btn-outline{border:2px solid #86efac;color:#86efac}
+  .btn-outline:hover{background:#86efac;color:#14532d}
+  .btn-kecil{padding:9px 18px;font-size:.85rem}
+
+  main{padding:48px 0}
+  .section{background:#fff;border-radius:14px;padding:34px;margin-bottom:30px;box-shadow:0 6px 20px rgba(20,83,45,.07)}
+  .section h2{color:var(--hijau-gelap);font-size:1.5rem;margin-bottom:16px;padding-bottom:10px;border-bottom:3px solid var(--hijau)}
+  .section h3{color:var(--hijau);font-size:1.15rem;margin:22px 0 10px}
+  .section h4{color:var(--hijau-gelap);font-size:1.02rem;margin:18px 0 8px}
+  .section p{margin-bottom:12px;text-align:justify}
+  .section ul,.section ol{margin:0 0 14px 26px}
+  .section li{margin-bottom:6px}
+  .section strong{color:var(--hijau-gelap)}
+
+  .box{border-radius:12px;padding:20px 22px;margin:18px 0;border-left:6px solid}
+  .box .judul{font-weight:800;margin-bottom:8px}
+  .box-konsep{background:var(--hijau-muda);border-color:var(--hijau)}
+  .box-kasus{background:var(--biru);border-color:var(--biru-tks)}
+  .box-kasus .judul{color:var(--biru-tks)}
+  .box-refleksi{background:var(--ungu);border-color:var(--ungu-tks)}
+  .box-refleksi .judul{color:var(--ungu-tks)}
+  .box-dalil{background:#ecfdf5;border:1px solid #059669;border-left:6px solid #059669}
+  .box-dalil .judul{color:#047857}
+  .box-dalil .arab{font-size:1.35rem;text-align:right;direction:rtl;font-family:'Traditional Arabic','Scheherazade New',serif;line-height:2;margin:8px 0;color:#065f46}
+  .box-dalil .terjemah{font-style:italic;color:#374151}
+  .box-dalil .sumber{font-size:.85rem;color:var(--abu);margin-top:6px}
+  .box-tips{background:#fefce8;border-color:#eab308}
+  .box-tips .judul{color:#a16207}
+  .box-waspada{background:#fef2f2;border-color:#dc2626}
+  .box-waspada .judul{color:#b91c1c}
+  .box-video{background:#111827;color:#e5e7eb;text-align:center;padding:26px}
+  .box-video .judul{color:#fbbf24}
+  .box-video small{color:#9ca3af}
+
+  .tabel-wrap{overflow-x:auto;margin:16px 0}
+  table{width:100%;border-collapse:collapse;font-size:.92rem;background:#fff}
+  th{background:var(--hijau-gelap);color:#fff;padding:11px 12px;text-align:left}
+  td{padding:10px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top}
+  tr:nth-child(even) td{background:#f8fafc}
+  table.kunci td:first-child{font-weight:700;color:var(--hijau-gelap)}
+
+  .uji{background:#fff;border-radius:14px;padding:34px;box-shadow:0 6px 20px rgba(20,83,45,.1);border-top:6px solid var(--hijau-gelap)}
+  .uji h2{color:var(--hijau-gelap);text-align:center;font-size:1.5rem;margin-bottom:6px}
+  .uji .sub{text-align:center;color:var(--abu);font-size:.9rem;margin-bottom:22px}
+  .fieldset{border:2px solid var(--hijau-muda);border-radius:12px;padding:20px;margin-bottom:22px}
+  .fieldset legend{font-weight:800;color:var(--hijau-gelap);padding:0 10px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font-weight:600;font-size:.9rem;margin-bottom:5px;color:#374151}
+  input[type=text],input[type=date],select,textarea{width:100%;padding:11px 13px;border:1.5px solid #d1d5db;border-radius:8px;font-size:.95rem;font-family:inherit;background:#fff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--hijau);box-shadow:0 0 0 3px rgba(22,163,74,.15)}
+  textarea{min-height:90px;resize:vertical}
+  .soal{margin-bottom:20px;padding-bottom:14px;border-bottom:1px dashed #e5e7eb}
+  .soal p.tanya{font-weight:600;margin-bottom:10px}
+  .opsi{display:block;margin-bottom:7px;padding:9px 13px;border:1.5px solid #e5e7eb;border-radius:8px;cursor:pointer;transition:.15s;font-size:.93rem}
+  .opsi:hover{border-color:var(--hijau);background:var(--krem)}
+  .opsi input{margin-right:10px;accent-color:var(--hijau)}
+  .opsi.terpilih{border-color:var(--hijau);background:var(--hijau-muda)}
+  .wajib{color:#dc2626}
+  .peringatan{display:none;background:#fef2f2;border:1.5px solid #fca5a5;color:#b91c1c;padding:14px 18px;border-radius:10px;margin-bottom:18px;font-weight:600}
+  .hasil{display:none;background:var(--hijau-muda);border:2px solid var(--hijau);border-radius:12px;padding:24px;margin:20px 0;text-align:center}
+  .hasil .angka{font-size:3rem;font-weight:800;color:var(--hijau-gelap)}
+  .hasil .rincian{color:#374151;margin:8px 0}
+  .hasil .predikat{display:inline-block;background:var(--hijau-gelap);color:#fff;padding:6px 20px;border-radius:999px;font-weight:700;margin-top:8px}
+  .hasil .feedback{text-align:left;margin-top:16px;font-size:.9rem;background:#fff;border-radius:10px;padding:16px}
+  .aksi{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
+  .aksi .btn{margin:0;font-size:.9rem}
+  .btn-kirim{background:var(--hijau-gelap);color:#fff}
+  .btn-kirim:hover{background:#166534}
+  .btn-hijau{background:var(--hijau);color:#fff}
+  .btn-hijau:hover{background:#15803d}
+  .btn-merah{background:#fff;border:2px solid #dc2626;color:#dc2626}
+  .btn-merah:hover{background:#dc2626;color:#fff}
+  .status-kirim{display:none;margin-top:14px;padding:12px 16px;border-radius:10px;font-weight:600;text-align:center}
+  .sukses{background:#dcfce7;color:#166534;border:1.5px solid #86efac}
+  .gagal{background:#fef2f2;color:#b91c1c;border:1.5px solid #fca5a5}
+
+  .footnav{text-align:center;margin:34px 0;font-size:.95rem}
+  .footnav a{color:var(--hijau-gelap);font-weight:700}
+  .footnav a:hover{text-decoration:underline}
+
+  footer.site{background:#0f2e1c;color:#9ca3af;text-align:center;padding:28px 0;font-size:.85rem}
+  footer.site a{color:#86efac}
+
+  @media(max-width:700px){.grid2{grid-template-columns:1fr}}
+  @media print{
+    nav,.btn,header.bab .aksi-top,.footnav,.aksi,.status-kirim,.peringatan{display:none!important}
+    .section,.uji{box-shadow:none;border:1px solid #ddd}
+    body{background:#fff}
+  }
+</style>
+</head>
+<body id="top">
+
+<nav>
+  <div class="container">
+    <div class="logo">🌿 BIOLOGI <span>— SMA IT ABI CENTER</span></div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+      <li><a href="respon-pembaca.html" target="_blank">Respon Pembaca</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="bab">
+  <div class="container">
+    <span class="label">📘 BAB 1 • Pertemuan 5 dari 18</span>
+    <h1>Interaksi Antarorganisme: Predasi, Kompetisi, dan Netralisme</h1>
+    <p>Menyelami tiga bentuk interaksi antarorganisme selain simbiosis — predasi (pemangsa-mangsa), kompetisi (persaingan intra & interspesifik), dan netralisme (koeksistensi tanpa interaksi langsung) — dilengkapi prinsip eksklusi kompetitif Gause, trofik cascade, serta refleksi Al-Qur'an dan Hadits tentang keadilan, keseimbangan, dan koeksistensi.</p>
+    <div class="aksi-top">
+      <a class="btn btn-outline btn-kecil" href="4.html">← Pertemuan 4</a>
+      <a class="btn btn-primary btn-kecil" href="#sub1">📖 Mulai Membaca</a>
+      <a class="btn btn-outline btn-kecil" href="6.html">Pertemuan 6 →</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="container">
+
+  <!-- PENDAHULUAN -->
+  <div class="section">
+    <h2>Pendahuluan</h2>
+    <p>Pada Pertemuan 4, kita telah membahas tiga bentuk simbiosis: mutualisme, komensalisme, dan parasitisme. Namun, interaksi antarorganisme tidak berhenti di situ. Di alam, organisme juga berinteraksi melalui <strong>predasi</strong> (satu organisme memakan organisme lain), <strong>kompetisi</strong> (dua organisme memperebutkan sumber daya yang sama), dan <strong>netralisme</strong> (dua organisme hidup berdampingan tanpa saling memengaruhi secara signifikan).</p>
+    <p>Ketiga interaksi ini adalah "mesin" yang menggerakkan dinamika ekosistem. Predasi mengendalikan populasi mangsa dan mencegah ledakan populasi. Kompetisi mendorong seleksi alam dan spesialisasi relung ekologi. Netralisme memungkinkan koeksistensi organisme yang tidak saling berinteraksi langsung. Bersama-sama, ketiganya menciptakan keseimbangan dinamis yang membuat ekosistem stabil selama jutaan tahun.</p>
+    <p>Pertemuan ini akan membedah ketiga interaksi tersebut secara mendalam, dilengkapi contoh konkret dari alam Indonesia dan dunia, analisis ekologis, serta refleksi spiritual dari Al-Qur'an dan Hadits. Pemahaman ini menjadi fondasi untuk materi berikutnya: rantai makanan dan aliran energi (Pertemuan 6), serta daur biogeokimia (Pertemuan 7).</p>
+
+    <div class="box box-video">
+      <div class="judul">🎬 Video: Predasi, Kompetisi, dan Koeksistensi di Alam</div>
+      <p>Saksikan bagaimana predator, mangsa, dan organisme yang berkompetisi berinteraksi dalam ekosistem nyata.</p>
+      <small>Sumber: Youtube / Kanal Pendidikan Biologi</small>
+    </div>
+
+    <div class="box box-konsep">
+      <div class="judul">🔑 Konsep Kunci</div>
+      <p><strong>Predasi (+/-):</strong> interaksi di mana satu organisme (predator) memakan organisme lain (mangsa).</p>
+      <p><strong>Kompetisi (-/-):</strong> interaksi di mana dua organisme memperebutkan sumber daya terbatas (makanan, ruang, cahaya, pasangan).</p>
+      <p><strong>Kompetisi Intraspesifik:</strong> kompetisi antarindividu satu spesies.</p>
+      <p><strong>Kompetisi Interspesifik:</strong> kompetisi antarindividu berbeda spesies.</p>
+      <p><strong>Prinsip Eksklusi Kompetitif Gause:</strong> dua spesies dengan relung ekologi identik tidak dapat koeksisten selamanya.</p>
+      <p><strong>Netralisme (0/0):</strong> interaksi di mana kedua organisme tidak saling memengaruhi secara signifikan.</p>
+      <p><strong>Trofik Cascade:</strong> efek berantai perubahan populasi predator pada seluruh ekosistem.</p>
+    </div>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 1: Serigala yang Mengubah Sungai di Yellowstone</div>
+      <p>Pada 1995, serigala abu-abu (<em>Canis lupus</em>) reintroduksi ke Taman Nasional Yellowstone, AS, setelah 70 tahun punah lokal. Hasilnya mengejutkan: populasi rusa elk turun → vegetasi tepi sungai (willow, aspen) tumbuh kembali → burung dan berang-berang kembali → bendungan berang-berang memperlambat aliran sungai → erosi berkurang → sungai menjadi lebih stabil dan dalam. Fenomena ini disebut <em>trofik cascade</em>: satu predator puncak mengubah seluruh lanskap ekosistem, bahkan bentuk fisik sungai.</p>
+      <p><strong>Pembelajaran:</strong> predasi bukan sekadar "yang kuat memakan yang lemah" — ia adalah <strong>regulator ekosistem</strong> yang menjaga keseimbangan dari hulu ke hilir.</p>
+    </div>
+
+    <div class="box box-refleksi">
+      <div class="judul">💭 Refleksi & Tadabbur: Keadilan dalam Rantai Makanan</div>
+      <p>Allah menciptakan sistem rantai makanan dengan keadilan sempurna. Predator tidak membunuh untuk kesenangan, tetapi untuk bertahan hidup. Mangsa tidak dibunuh secara sia-sia, tetapi menjadi bagian dari siklus kehidupan yang lebih besar. Dalam QS. Al-An'am [6]: 38, Allah berfirman: <em>"Dan tidak ada suatu binatang melata pun di bumi melainkan Allah-lah yang memberi rezekinya."</em> Setiap makhluk — predator maupun mangsa — mendapat rezeki yang dijamin Allah. Memahami ini membantu kita melihat alam dengan hikmah, bukan dengan emosi manusia.</p>
+    </div>
+  </div>
+
+  <!-- 1.1 -->
+  <div class="section" id="sub1">
+    <h2>1.1 Landasan Teoretis: Sejarah Konsep Predasi, Kompetisi, dan Netralisme</h2>
+
+    <h3>1.1.1 Sejarah Konsep Predasi</h3>
+    <ul>
+      <li><strong>Charles Darwin (1859):</strong> dalam <em>On the Origin of Species</em>, Darwin menjelaskan predasi sebagai salah satu mekanisme seleksi alam — predator memangsa individu lemah, menyisakan individu kuat.</li>
+      <li><strong>Alfred Lotka & Vito Volterra (1925–1926):</strong> mengembangkan model matematika predasi (persamaan Lotka-Volterra) yang menjelaskan fluktuasi populasi predator dan mangsa secara siklis.</li>
+      <li><strong>Robert Paine (1966):</strong> memperkenalkan konsep <em>keystone predator</em> (predator kunci) melalui eksperimen bintang laut <em>Pisaster</em> yang mengendalikan populasi kerang.</li>
+      <li><strong>1990-an–kini:</strong> Konsep <em>trofik cascade</em> dikembangkan untuk menjelaskan efek berantai predasi pada seluruh ekosistem.</li>
+    </ul>
+
+    <h3>1.1.2 Sejarah Konsep Kompetisi</h3>
+    <ul>
+      <li><strong>Charles Darwin (1859):</strong> kompetisi adalah salah satu mekanisme utama seleksi alam.</li>
+      <li><strong>Georgii Gause (1934):</strong> merumuskan <strong>Prinsip Eksklusi Kompetitif</strong> melalui eksperimen dengan <em>Paramecium</em>: dua spesies dengan relung identik tidak dapat koeksisten selamanya.</li>
+      <li><strong>G.E. Hutchinson (1957):</strong> mengembangkan konsep <em>relung ekologi</em> (niche) yang menjelaskan bagaimana spesies menghindari kompetisi melalui spesialisasi.</li>
+      <li><strong>Robert MacArthur (1958):</strong> mempelajari partisi relung pada burung warbler di hutan konifer — lima spesies koeksisten dengan memanfaatkan bagian pohon yang berbeda.</li>
+    </ul>
+
+    <h3>1.1.3 Sejarah Konsep Netralisme</h3>
+    <p>Konsep netralisme lebih kontroversial dalam ekologi modern. Beberapa ekolog berargumen bahwa <strong>netralisme "murni" hampir tidak ada</strong> — setiap organisme dalam ekosistem saling terhubung secara tidak langsung melalui rantai makanan dan daur materi. Namun, netralisme tetap berguna sebagai konsep untuk menggambarkan organisme yang hidup di habitat berbeda atau memiliki relung yang sangat berbeda sehingga interaksi langsungnya dapat diabaikan.</p>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 1 — Allah Memberi Rezeki Setiap Makhluk</div>
+      <div class="arab">وَمَا مِنْ دَابَّةٍ فِي الْأَرْضِ إِلَّا عَلَى اللَّهِ رِزْقُهَا</div>
+      <p class="terjemah">"Dan tidak ada suatu binatang melata pun di bumi melainkan Allah-lah yang memberi rezekinya." (QS. Hud [11]: 6)</p>
+      <p class="sumber">Ayat ini menegaskan bahwa predator maupun mangsa mendapat rezeki dari Allah. Predasi bukan "kekejaman", melainkan mekanisme rezeki yang Allah tetapkan. Setiap makhluk memiliki peran dalam ekosistem.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 2 — Larangan Menyia-nyiakan Nyawa Tanpa Hak</div>
+      <p class="terjemah" style="font-style:normal">Rasulullah ﷺ bersabda: <em>"Tidaklah seorang muslim membunuh seekor burung atau lebih kecil dari itu tanpa hak, melainkan Allah akan bertanya kepadanya pada hari kiamat."</em> (HR. An-Nasa'i no. 4446; hadits hasan)</p>
+      <p class="sumber">Hadits ini mengajarkan etika terhadap hewan: membunuh untuk makanan atau pengendalian populasi (predasi alami) diperbolehkan, tetapi menyakiti hewan tanpa hak (misal: perburuan sport, penyiksaan) dilarang. Ini selaras dengan prinsip ekologi: predasi alami adalah bagian dari keseimbangan, tetapi eksploitasi berlebihan adalah kerusakan.</p>
+    </div>
+  </div>
+
+  <!-- 1.2 -->
+  <div class="section">
+    <h2>1.2 Predasi (+/-): Pemangsa dan Mangsa</h2>
+    <p><strong>Predasi</strong> adalah interaksi di mana satu organisme (<strong>predator</strong>) membunuh dan memakan organisme lain (<strong>mangsa/prey</strong>). Predasi adalah interaksi <strong>+/-</strong>: predator diuntungkan (+), mangsa dirugikan (-). Namun, secara ekologis, predasi memiliki peran penting dalam menjaga keseimbangan ekosistem.</p>
+
+    <h3>1.2.1 Jenis-Jenis Predasi</h3>
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Jenis Predasi</th><th>Ciri</th><th>Contoh</th><th>Adaptasi Predator</th><th>Adaptasi Mangsa</th></tr>
+        <tr><td>Predasi Karnivora</td><td>Predator memakan hewan lain</td><td>Harimau-rusa, elang-tikus, hiu-ikan</td><td>Gigi tajam, cakar, kecepatan, kamuflase</td><td>Lari cepat, kamuflase, duri, racun</td></tr>
+        <tr><td>Herbivori</td><td>Hewan memakan tumbuhan</td><td>Sapi-rumput, ulat-daun, belalang-padi</td><td>Gigi geraham lebar, sistem pencernaan khusus</td><td>Duri, racun, daun keras, getah</td></tr>
+        <tr><td>Parasitoid</td><td>Parasit yang akhirnya membunuh inang</td><td>Tawon parasitoid-ulat</td><td>Ovipositor untuk menyuntikkan telur</td><td>Perilaku menghindar, sistem imun</td></tr>
+        <tr><td>Kanibalisme</td><td>Predasi antarindividu satu spesies</td><td>Betis laba-laba memakan jantan, beruang kutub muda dimangsa dewasa</td><td>Ukuran lebih besar, dominansi</td><td>Perilaku menghindar, kamuflase</td></tr>
+      </table>
+    </div>
+
+    <h3>1.2.2 Adaptasi Predator dan Mangsa: "Perlombaan Senjata Evolusioner"</h3>
+    <p>Predator dan mangsa terlibat dalam <strong>koevolusi</strong> — "perlombaan senjata" evolusioner yang berlangsung jutaan tahun. Predator berevolusi menjadi lebih efisien berburu; mangsa berevolusi menjadi lebih sulit ditangkap.</p>
+    <ul>
+      <li><strong>Adaptasi Predator:</strong> gigi tajam (harimau), cakar kuat (elang), racun (ular kobra), kecepatan (cheetah 110 km/jam), kamuflase (bunglon), ekolokasi (kelelawar).</li>
+      <li><strong>Adaptasi Mangsa:</strong> kamuflase (serangga daun), mimikri (kupu-kupu <em>Viceroy</em> meniru kupu-kupu beracun <em>Monarch</em>), duri (landak), racun (katak panah), autotomi (cecak memutuskan ekor), perilaku berkelompok (kawanan zebra).</li>
+    </ul>
+
+    <h3>1.2.3 Model Lotka-Volterra: Fluktuasi Siklis Predator-Mangsa</h3>
+    <p>Model matematika Lotka-Volterra (1925–1926) menjelaskan bahwa populasi predator dan mangsa berfluktuasi secara <strong>siklis</strong>:</p>
+    <ol>
+      <li>Mangsa banyak → predator mendapat banyak makanan → populasi predator meningkat.</li>
+      <li>Predator banyak → mangsa diburu berlebihan → populasi mangsa menurun.</li>
+      <li>Mangsa sedikit → predator kelaparan → populasi predator menurun.</li>
+      <li>Predator sedikit → mangsa tidak diburu → populasi mangsa meningkat kembali.</li>
+      <li>Siklus berulang.</li>
+    </ol>
+    <p>Contoh klasik: data Hudson's Bay Company (1845–1935) menunjukkan fluktuasi siklis populasi <strong>lynx (predator)</strong> dan <strong>kelinci salju (mangsa)</strong> dengan periode ~10 tahun.</p>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 2: Harimau Sumatra dan Rusa Sambar</div>
+      <p>Di Taman Nasional Kerinci Seblat, harimau Sumatra (<em>Panthera tigris sumatrae</em>) memangsa rusa sambar, babi hutan, dan kijang. Ketika populasi harimau menurun akibat perburuan liar, populasi rusa dan babi hutan meledak → vegetasi hutan rusak → ekosistem terganggu. Ini adalah contoh <strong>trofik cascade</strong>: hilangnya predator puncak merambat ke seluruh ekosistem.</p>
+      <p><strong>Pembelajaran:</strong> melindungi predator puncak bukan hanya tentang menyelamatkan satu spesies, tetapi tentang menjaga keseimbangan seluruh ekosistem.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 3 — Hewan Saling Memakan sebagai Sunnatullah</div>
+      <div class="arab">وَالْأَنْعَامَ خَلَقَهَا ۗ لَكُمْ فِيهَا دِفْءٌ وَمَنَافِعُ وَمِنْهَا تَأْكُلُونَ</div>
+      <p class="terjemah">"Dan Dia telah menciptakan binatang ternak untuk kamu; pada sebagian ada penghangat dan berbagai manfaat, dan sebagian kamu makan." (QS. An-Nahl [16]: 5)</p>
+      <p class="sumber">Ayat ini mengakui bahwa memakan hewan adalah bagian dari rezeki yang Allah berikan. Namun, Islam juga mengajarkan etika: menyembelih dengan cara yang baik (halal), tidak menyakiti hewan, dan tidak berlebihan. Ini selaras dengan predasi alami: predator membunuh untuk bertahan hidup, bukan untuk kesenangan.</p>
+    </div>
+  </div>
+
+  <!-- 1.3 -->
+  <div class="section">
+    <h2>1.3 Kompetisi (-/-): Persaingan untuk Bertahan Hidup</h2>
+    <p><strong>Kompetisi</strong> adalah interaksi di mana dua organisme <strong>memperebutkan sumber daya yang sama</strong> yang terbatas (makanan, air, cahaya, ruang, pasangan). Kompetisi adalah interaksi <strong>-/-</strong>: kedua pihak dirugikan karena harus mengeluarkan energi lebih untuk bersaing. Namun, kompetisi juga mendorong evolusi dan spesialisasi.</p>
+
+    <h3>1.3.1 Kompetisi Intraspesifik vs Interspesifik</h3>
+    <div class="tabel-wrap">
+      <table class="kunci">
+        <tr><th>Aspek</th><th>Kompetisi Intraspesifik</th><th>Kompetisi Interspesifik</th></tr>
+        <tr><td>Definisi</td><td>Kompetisi antarindividu <strong>satu spesies</strong></td><td>Kompetisi antarindividu <strong>berbeda spesies</strong></td></tr>
+        <tr><td>Sumber daya</td><td>Makanan, pasangan, wilayah, sarang</td><td>Makanan, ruang, cahaya, air</td></tr>
+        <tr><td>Intensitas</td><td>Lebih kuat (relung identik)</td><td>Lebih lemah (relung berbeda)</td></tr>
+        <tr><td>Contoh</td><td>Dua rusa jantan bertarung memperebutkan betina; dua pohon pinus bersaing mendapat cahaya</td><td>Harimau dan macan tutul bersaing memperebutkan rusa; gulma bersaing dengan padi mendapat nutrisi</td></tr>
+        <tr><td>Hasil evolusi</td><td>Seleksi seksual, hierarki dominansi</td><td>Partisi relung, spesialisasi, eksklusi kompetitif</td></tr>
+      </table>
+    </div>
+
+    <h3>1.3.2 Prinsip Eksklusi Kompetitif Gause (1934)</h3>
+    <p>Georgii Gause merumuskan: <strong>dua spesies dengan relung ekologi identik tidak dapat koeksisten selamanya</strong>. Salah satu akan menang, yang lain akan punah lokal atau bermigrasi. Gause membuktikan ini melalui eksperimen dengan dua spesies <em>Paramecium</em>: <em>P. aurelia</em> dan <em>P. caudatum</em>. Saat dipelihara bersama, <em>P. aurelia</em> menang dan <em>P. caudatum</em> punah.</p>
+    <p>Namun, di alam, spesies sering menghindari eksklusi kompetitif melalui <strong>partisi relung</strong> — membagi sumber daya berdasarkan waktu, ruang, atau jenis makanan. Contoh: lima spesies burung warbler di hutan konifer (MacArthur, 1958) koeksisten dengan memanfaatkan bagian pohon yang berbeda (puncak, tengah, bawah, batang, ranting).</p>
+
+    <h3>1.3.3 Contoh Kompetisi di Alam</h3>
+    <ul>
+      <li><strong>Harimau vs Macan Tutul (Sumatra):</strong> keduanya memangsa rusa dan babi hutan. Harimau berburu di daratan, macan tutul lebih sering di pohon. Partisi relung memungkinkan koeksistensi.</li>
+      <li><strong>Gulma vs Tanaman Budidaya:</strong> gulma (alang-alang, teki) bersaing dengan padi mendapat nutrisi, air, dan cahaya. Petani harus mengendalikan gulma agar padi tidak kalah bersaing.</li>
+      <li><strong>Burung Finch Darwin (Galapagos):</strong> 13 spesies burung finch berevolusi dari satu nenek moyang dengan bentuk paruh berbeda sesuai makanan (biji besar, biji kecil, serangga, kaktus). Ini adalah contoh <strong>radiasi adaptif</strong> akibat kompetisi.</li>
+      <li><strong>Pohon di Hutan Hujan Tropis:</strong> ratusan spesies pohon bersaing mendapat cahaya. Pohon tumbuh tinggi (kanopi 60 m), tumbuhan merambat (liana) memanjat pohon, epifit (anggrek) menempel di cabang. Partisi vertikal memungkinkan koeksistensi.</li>
+    </ul>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 3: Burung Finch Darwin dan Radiasi Adaptif</div>
+      <p>Pada 1835, Charles Darwin mengunjungi Kepulauan Galapagos dan mengamati 13 spesies burung finch dengan bentuk paruh berbeda. Penelitian modern menunjukkan: semua finch Galapagos berasal dari satu nenek moyang yang bermigrasi dari daratan Amerika Selatan ~2 juta tahun lalu. Ketika mereka menyebar ke pulau berbeda, mereka menghadapi makanan berbeda (biji besar, biji kecil, serangga, kaktus, darah burung laut). Kompetisi mendorong spesialisasi paruh → radiasi adaptif → 13 spesies baru.</p>
+      <p><strong>Pembelajaran:</strong> kompetisi bukan hanya "persaingan negatif" — ia adalah <strong>penggerak evolusi dan keanekaragaman hayati</strong>.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 4 — Keanekaragaman sebagai Tanda Kebesaran Allah</div>
+      <div class="arab">وَمِنْ آيَاتِهِ خَلْقُ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافُ أَلْسِنَتِكُمْ وَأَلْوَانِكُمْ</div>
+      <p class="terjemah">"Dan di antara tanda-tanda kekuasaan-Nya ialah menciptakan langit dan bumi dan berlain-lainan bahasamu dan warna kulitmu." (QS. Ar-Rum [30]: 22)</p>
+      <p class="sumber">Keanekaragaman spesies (hasil kompetisi dan radiasi adaptif) adalah <em>ayat</em> (tanda) kekuasaan Allah. Setiap spesies unik, dengan relung dan peran masing-masing. Kompetisi mendorong keanekaragaman, dan keanekaragaman adalah cerminan kebesaran Pencipta.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 5 — Keadilan dalam Berbagi Rezeki</div>
+      <div class="arab">وَلَا تَتَمَنَّوْا مَا فَضَّلَ اللَّهُ بِهِ بَعْضَكُمْكُمْ عَلَىٰ بَعْضٍ</div>
+      <p class="terjemah">"Dan janganlah kamu iri hati terhadap apa yang dikaruniakan Allah kepada sebahagian kamu lebih banyak dari sebahagian yang lain." (QS. An-Nisa [4]: 32)</p>
+      <p class="sumber">Dalam kompetisi, tidak semua organisme "menang" sama rata. Ada yang lebih kuat, ada yang lebih cepat beradaptasi. Ayat ini mengajarkan: menerima hasil kompetisi dengan lapang dada, dan fokus pada usaha (ikhtiar) bukan pada hasil. Ini selaras dengan seleksi alam: organisme yang beradaptasi terbaik akan bertahan.</p>
+    </div>
+  </div>
+
+  <!-- 1.4 -->
+  <div class="section">
+    <h2>1.4 Netralisme (0/0): Koeksistensi Tanpa Interaksi Langsung</h2>
+    <p><strong>Netralisme</strong> adalah interaksi di mana dua organisme <strong>tidak saling memengaruhi secara signifikan</strong>. Kedua pihak tidak diuntungkan, tidak dirugikan (0/0). Netralisme terjadi ketika organisme hidup di habitat berbeda, memiliki relung yang sangat berbeda, atau tidak berinteraksi langsung.</p>
+
+    <h3>1.4.1 Contoh Netralisme di Alam</h3>
+    <ul>
+      <li><strong>Gajah di savana Afrika vs Ikan di sungai Amazon:</strong> keduanya hidup di benua berbeda, habitat berbeda, tidak berinteraksi langsung.</li>
+      <li><strong>Burung camar di pantai vs Cacing tanah di kebun:</strong> relung ekologi sangat berbeda, tidak bersaing, tidak saling memakan.</li>
+      <li><strong>Manusia di kota vs Bakteri di ventilasi hidrotermal dasar laut:</strong> tidak ada interaksi langsung.</li>
+      <li><strong>Kupu-kupu di taman vs Ikan mas di kolam:</strong> hidup di habitat berbeda, tidak bersaing.</li>
+    </ul>
+
+    <h3>1.4.2 Perdebatan Ekologis: Apakah Netralisme "Murni" Ada?</h3>
+    <p>Banyak ekolog modern berargumen bahwa <strong>netralisme "murni" hampir tidak ada</strong> di ekosistem nyata. Alasannya:</p>
+    <ul>
+      <li><strong>Keterhubungan tidak langsung:</strong> dua organisme yang tampak tidak berinteraksi mungkin terhubung melalui rantai makanan. Contoh: gajah Afrika dan ikan Amazon tidak berinteraksi langsung, tetapi keduanya bergantung pada oksigen atmosfer yang sama.</li>
+      <li><strong>Daur biogeokimia global:</strong> semua organisme terhubung melalui daur C, N, P, H₂O. Perubahan pada satu spesies dapat merambat ke spesies lain melalui daur ini.</li>
+      <li><strong>Perubahan iklim global:</strong> emisi CO₂ dari aktivitas manusia memengaruhi seluruh ekosistem, termasuk organisme yang "tidak berinteraksi" dengan manusia.</li>
+    </ul>
+    <p>Namun, netralisme tetap berguna sebagai <strong>konsep ideal</strong> untuk menggambarkan organisme yang interaksinya sangat lemah sehingga dapat diabaikan dalam analisis ekologis.</p>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 4: Koeksistensi di Hutan Hujan Tropis</h2>
+      <p>Di hutan hujan tropis Kalimantan, ribuan spesies hidup berdampingan. Beberapa berinteraksi langsung (predasi, kompetisi, simbiosis), tetapi banyak juga yang "koeksisten" tanpa interaksi signifikan. Contoh: burung enggang di kanopi dan cacing tanah di lantai hutan — keduanya hidup di hutan yang sama, tetapi relungnya sangat berbeda (burung makan buah di atas, cacing mengurai serasah di bawah). Mereka tidak bersaing, tidak saling memakan, tidak bersimbiosis. Ini adalah contoh netralisme "praktis" — interaksi sangat lemah sehingga dapat diabaikan.</p>
+      <p><strong>Pembelajaran:</strong> netralisme memungkinkan <strong>koeksistensi damai</strong> — organisme dapat hidup berdampingan tanpa harus berinteraksi langsung. Ini adalah fondasi keanekaragaman hayati.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 6 — Koeksistensi Damai dalam Keberagaman</div>
+      <div class="arab">لَكُمْ دِينُكُمْ وَلِيَ دِينِ</div>
+      <p class="terjemah">"Untukmu agamamu, dan untukku agamaku." (QS. Al-Kafirun [109]: 6)</p>
+      <p class="sumber">Ayat ini mengajarkan prinsip koeksistensi damai: setiap pihak memiliki "jalannya" masing-masing tanpa harus saling mengganggu. Dalam ekologi, ini selaras dengan netralisme: organisme dengan relung berbeda dapat koeksisten tanpa interaksi signifikan. Keberagaman bukan ancaman, tetapi kekayaan.</p>
+    </div>
+  </div>
+
+  <!-- 1.5 -->
+  <div class="section">
+    <h2>1.5 Perbandingan Predasi, Kompetisi, dan Netralisme</h2>
+
+    <div class="tabel-wrap">
+      <table class="kunci">
+        <tr><th>Aspek</th><th>Predasi (+/-)</th><th>Kompetisi (-/-)</th><th>Netralisme (0/0)</th></tr>
+        <tr><td>Definisi</td><td>Satu organisme memakan organisme lain</td><td>Dua organisme memperebutkan sumber daya terbatas</td><td>Dua organisme tidak saling memengaruhi</td></tr>
+        <tr><td>Simbol</td><td>+ / −</td><td>− / −</td><td>0 / 0</td></tr>
+        <tr><td>Sifat hubungan</td><td>Pemangsa-mangsa, eksploitatif</td><td>Persaingan, antagonis</td><td>Koeksistensi, independen</td></tr>
+        <tr><td>Contoh klasik</td><td>Harimau-rusa, elang-tikus</td><td>Harimau-macan tutul, gulma-padi</td><td>Gajah Afrika-ikan Amazon</td></tr>
+        <tr><td>Dampak evolusi</td><td>Koevolusi predator-mangsa, adaptasi</td><td>Partisi relung, radiasi adaptif, eksklusi kompetitif</td><td>Tidak ada tekanan evolusi langsung</td></tr>
+        <tr><td>Peran ekologis</td><td>Mengendalikan populasi, trofik cascade</td><td>Mendorong spesialisasi, keanekaragaman</td><td>Memungkinkan koeksistensi damai</td></tr>
+        <tr><td>Analogi sosial</td><td>Hukum rimba, predator ekonomi</td><td>Persaingan bisnis, kompetisi olahraga</td><td>Koeksistensi budaya, toleransi</td></tr>
+        <tr><td>Refleksi spiritual</td><td>QS. Hud: 6 (rezeki setiap makhluk)</td><td>QS. Ar-Rum: 22 (keanekaragaman)</td><td>QS. Al-Kafirun: 6 (koeksistensi damai)</td></tr>
+      </table>
+    </div>
+
+    <h3>1.5.1 Spektrum Interaksi Antarorganisme</h3>
+    <p>Semua interaksi antarorganisme dapat dipandang sebagai <strong>spektrum</strong> dari yang paling positif hingga paling negatif:</p>
+    <p style="text-align:center;font-weight:700;padding:14px;background:var(--hijau-muda);border-radius:8px">Mutualisme (+/+) → Komensalisme (+/0) → Netralisme (0/0) → Kompetisi (-/-) → Parasitisme (+/-) → Predasi (+/-)</p>
+    <p>Dalam ekologi modern, batas antar kategori ini sering kabur. Suatu interaksi dapat bergeser tergantung kondisi lingkungan. Contoh: kompetisi dapat berubah menjadi predasi jika satu organisme mulai memakan organisme lain saat sumber daya sangat langka.</p>
+
+    <div class="box box-waspada">
+      <div class="judul">⚠️ Miskonsepsi yang Sering Terjadi</div>
+      <ul>
+        <li>❌ "Predasi selalu buruk untuk ekosistem." → Salah: predasi adalah regulator ekosistem yang mencegah ledakan populasi.</li>
+        <li>❌ "Kompetisi selalu menghasilkan kepunahan." → Salah: kompetisi sering menghasilkan partisi relung dan koeksistensi.</li>
+        <li>❌ "Netralisme berarti tidak ada hubungan sama sekali." → Salah: netralisme berarti interaksi sangat lemah, bukan tidak ada.</li>
+        <li>❌ "Predator selalu lebih 'jahat' dari mangsa." → Salah: predasi adalah mekanisme rezeki, bukan moralitas.</li>
+        <li>❌ "Kompetisi intraspesifik lebih lemah dari interspesifik." → Salah: kompetisi intraspesifik lebih kuat karena relung identik.</li>
+      </ul>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 7 — Keseimbangan dalam Segala Sesuatu</div>
+      <div class="arab">إِنَّا كُلَّ شَيْءٍ خَلَقْنَاهُ بِقَدَرٍ</div>
+      <p class="terjemah">"Sesungguhnya Kami menciptakan segala sesuatu menurut ukuran." (QS. Al-Qamar [54]: 49)</p>
+      <p class="sumber">Predasi, kompetisi, dan netralisme — semuanya diciptakan Allah dengan "ukuran" (kadar) tertentu. Tidak ada yang berlebihan, tidak ada yang kurang. Memahami ini membantu kita melihat alam dengan hikmah: setiap interaksi memiliki tujuan dalam keseimbangan ekosistem.</p>
+    </div>
+  </div>
+
+  <!-- 1.6 -->
+  <div class="section">
+    <h2>1.6 Aktivitas: Mengamati Interaksi Antarorganisme di Lingkungan Sekitar</h2>
+    <p><strong>Judul:</strong> "Detektif Ekologi: Mencari Jejak Predasi, Kompetisi, dan Netralisme" &nbsp;|&nbsp; <strong>Waktu:</strong> 2 JP &nbsp;|&nbsp; <strong>Alat:</strong> lup, kamera ponsel, alat tulis, buku identifikasi, aplikasi iNaturalist/PlantNet.</p>
+    <ol>
+      <li>Bentuk kelompok 4–5 orang. Jelajahi area sekolah (taman, kebun, tepi sungai, dinding bangunan).</li>
+      <li><strong>Tugas:</strong> Temukan minimal 6 contoh interaksi (2 predasi, 2 kompetisi, 2 netralisme). Dokumentasikan dengan foto/gambar.</li>
+      <li>Untuk setiap contoh, catat: (a) nama organisme, (b) jenis interaksi, (c) dampak masing-masing pihak, (d) bukti pengamatan.</li>
+      <li><strong>Analisis:</strong> Pilih satu contoh kompetisi. Diskusikan: apakah terjadi partisi relung? Apakah ada tanda eksklusi kompetitif?</li>
+      <li><strong>Presentasi:</strong> Buat poster "Peta Interaksi Ekologi Sekolah" dengan foto, diagram, dan analisis. Presentasikan di kelas.</li>
+      <li><strong>Refleksi:</strong> Tuliskan 1 paragraf: "Interaksi mana yang paling mengagumkan menurutmu? Mengapa? Kaitkan dengan nilai kehidupan sosial (keadilan, persaingan sehat, toleransi)."</li>
+    </ol>
+    <div class="box box-tips">
+      <div class="judul">💡 Indikator Keberhasilan Pertemuan 5</div>
+      <p>Setelah mempelajari pertemuan ini, peserta didik mampu: (1) menjelaskan pengertian predasi, kompetisi, dan netralisme; (2) memberikan minimal 3 contoh konkret untuk masing-masing interaksi; (3) membedakan kompetisi intra dan interspesifik; (4) menjelaskan prinsip eksklusi kompetitif Gause; serta (5) menyajikan minimal 3 dalil tentang keadilan, keanekaragaman, dan koeksistensi.</p>
+    </div>
+  </div>
+
+  <!-- KESIMPULAN -->
+  <div class="section">
+    <h2>Kesimpulan</h2>
+    <p>Interaksi antarorganisme tidak hanya terbatas pada simbiosis (mutualisme, komensalisme, parasitisme). Tiga interaksi penting lainnya — <strong>predasi (+/-)</strong>, <strong>kompetisi (-/-)</strong>, dan <strong>netralisme (0/0)</strong> — sama-sama berperan dalam menjaga dinamika dan keseimbangan ekosistem.</p>
+    <p><strong>Predasi</strong> adalah regulator ekosistem: predator mengendalikan populasi mangsa, mencegah ledakan populasi, dan memicu trofik cascade yang merambat ke seluruh ekosistem. Model Lotka-Volterra menjelaskan fluktuasi siklis predator-mangsa. <strong>Kompetisi</strong> mendorong seleksi alam, partisi relung, dan radiasi adaptif — seperti yang ditunjukkan burung finch Darwin di Galapagos. Prinsip Eksklusi Kompetitif Gause menjelaskan mengapa dua spesies dengan relung identik tidak dapat koeksisten selamanya. <strong>Netralisme</strong> memungkinkan koeksistensi damai organisme dengan relung berbeda, meskipun dalam ekologi modern netralisme "murni" jarang ada karena semua organisme terhubung melalui daur biogeokimia global.</p>
+    <p>Perspektif Islam memperkaya pemahaman ini: QS. Hud [11]: 6 menegaskan Allah memberi rezeki setiap makhluk (predator maupun mangsa); HR. An-Nasa'i melarang menyakiti hewan tanpa hak; QS. Ar-Rum [30]: 22 menyebut keanekaragaman sebagai tanda kekuasaan Allah; QS. An-Nisa [4]: 32 mengajarkan keadilan dalam berbagi rezeki; dan QS. Al-Kafirun [109]: 6 mengajarkan koeksistensi damai. Pertemuan berikutnya (Pertemuan 6) akan membahas rantai makanan, jaring-jaring makanan, tingkat trofik, aliran energi, dan piramida ekologi.</p>
+  </div>
+
+  <!-- DAFTAR PUSTAKA -->
+  <div class="section">
+    <h2>📚 Daftar Pustaka</h2>
+    <ol>
+      <li>Begon, M., Townsend, C. R., & Harper, J. L. (2006). <em>Ecology: From Individuals to Ecosystems</em> (4th ed.). Blackwell Publishing.</li>
+      <li>Campbell, N. A., Urey, L., & Cain, M. L. (2020). <em>Biology: Concepts & Connections</em> (9th ed.). Pearson.</li>
+      <li>Darwin, C. (1859). <em>On the Origin of Species</em>. London: John Murray.</li>
+      <li>Gause, G. F. (1934). <em>The Struggle for Existence</em>. Baltimore: Williams & Wilkins.</li>
+      <li>Lotka, A. J. (1925). <em>Elements of Physical Biology</em>. Baltimore: Williams & Wilkins.</li>
+      <li>MacArthur, R. H. (1958). Population ecology of some warblers of northeastern coniferous forests. <em>Ecology</em>, 39(4), 599–619.</li>
+      <li>Paine, R. T. (1966). Food web complexity and species diversity. <em>The American Naturalist</em>, 100(910), 65–75.</li>
+      <li>Resosardjono, S. (2004). <em>Ekologi: Lingkungan, Keanekaragaman Hayati, dan Pembangunan</em>. Jakarta: Kompas.</li>
+      <li>Smith, T. M., & Smith, R. L. (2015). <em>Elements of Ecology</em> (9th ed.). Pearson.</li>
+      <li>Volterra, V. (1926). Fluctuations in the abundance of a species considered mathematically. <em>Nature</em>, 118, 558–560.</li>
+      <li>Kementerian Pendidikan Dasar dan Menengah RI. (2025). <em>Buku Teks Biologi SMA/MA Kelas X</em>. Jakarta: Kemendikdasmen.</li>
+      <li>Putri, M. E. (2026). <em>Biologi: Ekosistem dan Interaksinya — Perubahan dan Pelestarian Lingkungan Hidup</em>. Bukittinggi: SMA IT ABI CENTER.</li>
+      <li>Al-Qur'an al-Karim: QS. Al-Kafirun [109]: 6; QS. An-Nisa [4]: 32; QS. Ar-Rum [30]: 22; QS. An-Nahl [16]: 5; QS. Al-Qamar [54]: 49; QS. Hud [11]: 6. HR. An-Nasa'i no. 4446 (larangan menyakiti hewan tanpa hak).</li>
+    </ol>
+  </div>
+
+  <!-- UJI FORMATIF -->
+  <div class="uji" id="uji">
+    <h2>📋 Uji Formatif Pertemuan 5</h2>
+    <p class="sub">📝 Bagian A: Pilihan Ganda (10 soal × 10 poin) &nbsp;|&nbsp; ✍️ Bagian B: Essay (5 soal × 20 poin) &nbsp;|&nbsp; 📚 Materi: Predasi, kompetisi, netralisme, prinsip Gause, trofik cascade, perspektif Islam</p>
+
+    <form id="formUji" action="https://formsubmit.co/monikaekaputri23@gmail.com" method="POST" target="_blank">
+      <input type="hidden" name="_subject" id="subjekEmail" value="Hasil Uji Formatif 5 - BIOLOGI">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_honey" style="display:none">
+      <input type="hidden" name="Skor_Bagian_A" id="skorAHidden" value="">
+      <input type="hidden" name="Skor_Bagian_B" id="skorBHidden" value="">
+      <input type="hidden" name="Skor_Total" id="skorTotalHidden" value="">
+      <input type="hidden" name="Predikat" id="predikatHidden" value="">
+
+      <div class="peringatan" id="peringatan"></div>
+
+      <!-- DATA PESERTA -->
+      <div class="fieldset">
+        <legend>📋 Data Peserta Didik</legend>
+        <div class="grid2">
+          <div><label>* Nama Lengkap <span class="wajib">*</span></label><input type="text" name="Nama_Lengkap" id="nama" placeholder="Nama lengkap"></div>
+          <div><label>* NIS / NISN <span class="wajib">*</span></label><input type="text" name="NIS_NISN" id="nis" placeholder="Nomor induk siswa"></div>
+          <div><label>* Kelas <span class="wajib">*</span></label>
+            <select name="Kelas" id="kelas">
+              <option value="">— Pilih Kelas —</option>
+              <option>X IPA</option><option>XI IPA</option><option>XII IPA</option>
+              <option>X IPS</option><option>XI IPS</option><option>XII IPS</option>
+            </select>
+          </div>
+          <div><label>📅 Tanggal Ujian <span class="wajib">*</span></label><input type="date" name="Tanggal_Ujian" id="tanggal"></div>
+          <div><label>Asrama / Non-Asrama</label>
+            <select name="Asrama"><option value="">— Opsional —</option><option>Asrama</option><option>Non-Asrama</option></select>
+          </div>
+          <div><label>Wali Kelas</label><input type="text" name="Wali_Kelas" placeholder="Opsional"></div>
+        </div>
+      </div>
+
+      <!-- BAGIAN A -->
+      <div class="fieldset">
+        <legend>📋 Bagian A – Pilihan Ganda (Skor 10/soal)</legend>
+        <div class="soal"><p class="tanya">1. Interaksi di mana satu organisme (predator) memakan organisme lain (mangsa) disebut...</p>
+          <label class="opsi"><input type="radio" name="pg1" value="a"> a. Kompetisi</label>
+          <label class="opsi"><input type="radio" name="pg1" value="b"> b. Predasi</label>
+          <label class="opsi"><input type="radio" name="pg1" value="c"> c. Netralisme</label>
+          <label class="opsi"><input type="radio" name="pg1" value="d"> d. Mutualisme</label></div>
+        <div class="soal"><p class="tanya">2. Kompetisi antarindividu dari spesies yang sama disebut...</p>
+          <label class="opsi"><input type="radio" name="pg2" value="a"> a. Kompetisi interspesifik</label>
+          <label class="opsi"><input type="radio" name="pg2" value="b"> b. Kompetisi intraspesifik</label>
+          <label class="opsi"><input type="radio" name="pg2" value="c"> c. Predasi</label>
+          <label class="opsi"><input type="radio" name="pg2" value="d"> d. Netralisme</label></div>
+        <div class="soal"><p class="tanya">3. Prinsip Eksklusi Kompetitif Gause menyatakan bahwa...</p>
+          <label class="opsi"><input type="radio" name="pg3" value="a"> a. Dua spesies dengan relung identik dapat koeksisten selamanya</label>
+          <label class="opsi"><input type="radio" name="pg3" value="b"> b. Dua spesies dengan relung identik tidak dapat koeksisten selamanya</label>
+          <label class="opsi"><input type="radio" name="pg3" value="c"> c. Semua spesies akan berkompetisi sampai punah</label>
+          <label class="opsi"><input type="radio" name="pg3" value="d"> d. Kompetisi hanya terjadi pada hewan</label></div>
+        <div class="soal"><p class="tanya">4. Fenomena di mana perubahan populasi predator puncak merambat ke seluruh ekosistem (seperti serigala di Yellowstone) disebut...</p>
+          <label class="opsi"><input type="radio" name="pg4" value="a"> a. Radiasi adaptif</label>
+          <label class="opsi"><input type="radio" name="pg4" value="b"> b. Trofik cascade</label>
+          <label class="opsi"><input type="radio" name="pg4" value="c"> c. Partisi relung</label>
+          <label class="opsi"><input type="radio" name="pg4" value="d"> d. Eksklusi kompetitif</label></div>
+        <div class="soal"><p class="tanya">5. Burung Finch Darwin di Galapagos dengan 13 spesies berbeda bentuk paruh adalah contoh...</p>
+          <label class="opsi"><input type="radio" name="pg5" value="a"> a. Predasi</label>
+          <label class="opsi"><input type="radio" name="pg5" value="b"> b. Netralisme</label>
+          <label class="opsi"><input type="radio" name="pg5" value="c"> c. Radiasi adaptif akibat kompetisi</label>
+          <label class="opsi"><input type="radio" name="pg5" value="d"> d. Mutualisme</label></div>
+        <div class="soal"><p class="tanya">6. Simbol (0/0) dalam ekologi menunjukkan jenis interaksi...</p>
+          <label class="opsi"><input type="radio" name="pg6" value="a"> a. Predasi</label>
+          <label class="opsi"><input type="radio" name="pg6" value="b"> b. Kompetisi</label>
+          <label class="opsi"><input type="radio" name="pg6" value="c"> c. Netralisme</label>
+          <label class="opsi"><input type="radio" name="pg6" value="d"> d. Mutualisme</label></div>
+        <div class="soal"><p class="tanya">7. Model matematika Lotka-Volterra menjelaskan...</p>
+          <label class="opsi"><input type="radio" name="pg7" value="a"> a. Fluktuasi siklis populasi predator dan mangsa</label>
+          <label class="opsi"><input type="radio" name="pg7" value="b"> b. Pertumbuhan eksponensial populasi</label>
+          <label class="opsi"><input type="radio" name="pg7" value="c"> c. Daur biogeokimia</label>
+          <label class="opsi"><input type="radio" name="pg7" value="d"> d. Aliran energi dalam rantai makanan</label></div>
+        <div class="soal"><p class="tanya">8. Menurut QS. Hud [11]: 6, Allah memberi rezeki kepada...</p>
+          <label class="opsi"><input type="radio" name="pg8" value="a"> a. Hanya manusia</label>
+          <label class="opsi"><input type="radio" name="pg8" value="b"> b. Hanya hewan herbivora</label>
+          <label class="opsi"><input type="radio" name="pg8" value="c"> c. Setiap binatang melata di bumi</label>
+          <label class="opsi"><input type="radio" name="pg8" value="d"> d. Hanya predator puncak</label></div>
+        <div class="soal"><p class="tanya">9. Lima spesies burung warbler yang koeksisten di hutan konifer dengan memanfaatkan bagian pohon berbeda adalah contoh...</p>
+          <label class="opsi"><input type="radio" name="pg9" value="a"> a. Eksklusi kompetitif</label>
+          <label class="opsi"><input type="radio" name="pg9" value="b"> b. Partisi relung</label>
+          <label class="opsi"><input type="radio" name="pg9" value="c"> c. Predasi</label>
+          <label class="opsi"><input type="radio" name="pg9" value="d"> d. Netralisme murni</label></div>
+        <div class="soal"><p class="tanya">10. QS. Al-Kafirun [109]: 6 ("Untukmu agamamu, dan untukku agamaku") selaras dengan konsep ekologi...</p>
+          <label class="opsi"><input type="radio" name="pg10" value="a"> a. Predasi</label>
+          <label class="opsi"><input type="radio" name="pg10" value="b"> b. Kompetisi</label>
+          <label class="opsi"><input type="radio" name="pg10" value="c"> c. Netralisme (koeksistensi damai)</label>
+          <label class="opsi"><input type="radio" name="pg10" value="d"> d. Parasitisme</label></div>
+      </div>
+
+      <!-- BAGIAN B -->
+      <div class="fieldset">
+        <legend>✍️ Bagian B – Essay (Skor 20/soal)</legend>
+        <div class="soal"><p class="tanya">1. Jelaskan perbedaan predasi, kompetisi, dan netralisme! Berikan masing-masing 3 contoh konkret dari alam Indonesia dan analisis dampaknya pada ekosistem!</p>
+          <textarea name="essay1" id="e1" placeholder="Tulis jawabanmu di sini (minimal 2 kalimat)..."></textarea></div>
+        <div class="soal"><p class="tanya">2. Analisis Prinsip Eksklusi Kompetitif Gause! Jelaskan eksperimennya dengan Paramecium, dan berikan contoh partisi relung di alam yang memungkinkan koeksistensi!</p>
+          <textarea name="essay2" id="e2" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">3. Jelaskan konsep trofik cascade dengan contoh serigala di Yellowstone atau harimau di Sumatra! Mengapa melindungi predator puncak penting untuk keseimbangan ekosistem?</p>
+          <textarea name="essay3" id="e3" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">4. Bandingkan kompetisi intraspesifik dan interspesifik dari segi definisi, intensitas, contoh, dan hasil evolusi! Mengapa kompetisi intraspesifik lebih kuat?</p>
+          <textarea name="essay4" id="e4" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">5. Kaitkan QS. Hud [11]: 6 dan QS. Ar-Rum [30]: 22 dengan konsep predasi dan kompetisi! Tuliskan 3 aksi nyata yang dapat kamu lakukan sebagai pelajar untuk menjaga keseimbangan ekosistem!</p>
+          <textarea name="essay5" id="e5" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+      </div>
+
+      <!-- HASIL -->
+      <div class="hasil" id="hasil">
+        <div class="angka" id="skorTotal">0</div>
+        <div class="rincian" id="rincian"></div>
+        <div class="predikat" id="predikat"></div>
+        <div class="feedback" id="feedback"></div>
+      </div>
+      <div class="status-kirim" id="statusKirim"></div>
+
+      <!-- TOMBOL AKSI -->
+      <div class="aksi">
+        <button type="button" class="btn btn-kirim" onclick="kirimDanLihatHasil()">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+        <button type="button" class="btn btn-hijau" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+        <button type="button" class="btn btn-hijau" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+        <button type="button" class="btn btn-kecil" style="background:#fff;border:2px solid var(--hijau-gelap);color:var(--hijau-gelap)" onclick="kirimEmailDosen()">✉️ KIRIM EMAIL DOSEN</button>
+        <button type="reset" class="btn btn-merah" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="footnav">
+    <a href="4.html">← Pertemuan 4: Simbiosis Mutualisme, Komensalisme, Parasitisme</a> |
+    <a href="#top">↑ Ke Atas</a> |
+    <a href="6.html">Pertemuan 6: Rantai Makanan, Jaring-Jaring Makanan, Tingkat Trofik →</a>
+  </div>
+
+</div>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <p>© 2026 Monika Eka Putri, S.Pd. — SMA IT ABI CENTER | 📧 <a href="mailto:monikaekaputri23@gmail.com">monikaekaputri23@gmail.com</a><br>
+    Buku BIOLOGI • Bab 1 – Pertemuan 5 dari 18</p>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   UJI FORMATIF — PENILAIAN OTOMATIS + PENGIRIMAN FORMSUBMIT.CO
+   Email tujuan: monikaekaputri23@gmail.com
+   CATATAN AKTIVASI: Saat pertama kali digunakan, FormSubmit akan
+   mengirim email aktivasi ke monikaekaputri23@gmail.com. Klik
+   tombol "Activate" pada email tersebut satu kali. Setelah aktif,
+   semua hasil uji otomatis masuk sebagai email baru terformat tabel.
+   ============================================================ */
+
+const KUNCI_PG = { pg1:'b', pg2:'b', pg3:'b', pg4:'b', pg5:'c', pg6:'c', pg7:'a', pg8:'c', pg9:'b', pg10:'c' };
+
+const KATA_KUNCI = {
+  e1: ['predasi','kompetisi','netralisme','predator','mangsa','sumber daya','koeksistensi','interaksi','ekosistem','contoh','indonesia','dampak'],
+  e2: ['gause','eksklusi','kompetitif','paramecium','relung','identik','koeksisten','partisi','spesialisasi','contoh','alam'],
+  e3: ['trofik','cascade','serigala','yellowstone','harimau','sumatra','predator puncak','populasi','rusa','vegetasi','ekosistem','keseimbangan','berantai'],
+  e4: ['intraspesifik','interspesifik','spesies','sama','berbeda','intensitas','relung','contoh','evolusi','seleksi','hierarki','dominansi'],
+  e5: ['hud','ar-rum','rezeki','keanekaragaman','predasi','kompetisi','aksi','menjaga','keseimbangan','ekosistem','khalifah','lestari','tadabbur','alam']
+};
+
+function hitungSkor(){
+  let benar = 0, detailPG = [];
+  for (const [q,kunci] of Object.entries(KUNCI_PG)){
+    const sel = document.querySelector(`input[name="${q}"]:checked`);
+    const jawab = sel ? sel.value : '(kosong)';
+    const ok = jawab === kunci;
+    if (ok) benar++;
+    detailPG.push(`${q.replace('pg','Soal ')}: ${ok ? '✔️ benar' : '✘ salah (kunci: '+kunci+')'}`);
+  }
+  const skorA = benar * 10;
+
+  let skorB = 0, detailEssay = [];
+  for (const [id,kw] of Object.entries(KATA_KUNCI)){
+    const teks = (document.getElementById(id).value || '').toLowerCase();
+    const cocok = kw.filter(k => teks.includes(k));
+    const s = Math.min(20, Math.round(20 * cocok.length / Math.max(kw.length,1)));
+    skorB += s;
+    detailEssay.push(`${id.toUpperCase().replace('E','Essay ')}: ${s}/20 — kata kunci terdeteksi: ${cocok.length}/${kw.length}`);
+  }
+
+  const total = Math.round((skorA + skorB) / 2);
+  let predikat;
+  if (total >= 90) predikat = 'A — Sangat Kompeten 🌟';
+  else if (total >= 80) predikat = 'B — Kompeten ✅';
+  else if (total >= 70) predikat = 'C — Cukup (perlu penguatan) 📖';
+  else predikat = 'D — Perlu Remedial 🔁';
+
+  return { skorA, skorB, total, predikat, benar, detailPG, detailEssay };
+}
+
+function validasi(){
+  const peringatan = document.getElementById('peringatan');
+  const pesan = [];
+  const nama = document.getElementById('nama').value.trim();
+  const nis = document.getElementById('nis').value.trim();
+  const kelas = document.getElementById('kelas').value;
+  const tanggal = document.getElementById('tanggal').value;
+  if (!nama) pesan.push('Nama Lengkap belum diisi.');
+  if (!nis) pesan.push('NIS/NISN belum diisi.');
+  if (!kelas) pesan.push('Kelas belum dipilih.');
+  if (!tanggal) pesan.push('Tanggal Ujian belum diisi.');
+  for (let i=1;i<=10;i++){ if(!document.querySelector(`input[name="pg${i}"]:checked`)) pesan.push(`Soal PG ${i} belum dijawab.`); }
+  for (let i=1;i<=5;i++){ if((document.getElementById('e'+i).value||'').trim().length < 15) pesan.push(`Essay ${i} belum dijawab (minimal 15 karakter).`); }
+
+  if (pesan.length){
+    peringatan.style.display = 'block';
+    peringatan.innerHTML = '⚠️ Mohon lengkapi data dan jawaban terlebih dahulu!<br>' + pesan.map(p=>'• '+p).join('<br>');
+    peringatan.scrollIntoView({behavior:'smooth', block:'center'});
+    return false;
+  }
+  peringatan.style.display = 'none';
+  return true;
+}
+
+function tampilkanHasil(h){
+  const box = document.getElementById('hasil');
+  box.style.display = 'block';
+  document.getElementById('skorTotal').textContent = h.total;
+  document.getElementById('rincian').innerHTML =
+    `Bagian A (PG): <strong>${h.benar}/10 benar → ${h.skorA}/100</strong> &nbsp;|&nbsp; Bagian B (Essay): <strong>${h.skorB}/100</strong> &nbsp;|&nbsp; Skor Total: <strong>${h.total}/100</strong>`;
+  document.getElementById('predikat').textContent = h.predikat;
+  document.getElementById('feedback').innerHTML =
+    '<strong>📌 Rincian Penilaian:</strong><br>' +
+    h.detailPG.join('<br>') + '<br><br>' + h.detailEssay.join('<br>') +
+    '<br><em>Catatan: skor essay berbasis kata kunci; guru akan memverifikasi ulang jawaban Anda.</em>';
+  box.scrollIntoView({behavior:'smooth', block:'center'});
+}
+
+function siapkanDataTersembunyi(h){
+  document.getElementById('skorAHidden').value = h.skorA;
+  document.getElementById('skorBHidden').value = h.skorB;
+  document.getElementById('skorTotalHidden').value = h.total;
+  document.getElementById('predikatHidden').value = h.predikat;
+  document.getElementById('subjekEmail').value =
+    `Hasil Uji Formatif 5 — ${document.getElementById('nama').value} (${document.getElementById('kelas').value}) — Skor ${h.total}/100`;
+}
+
+function status(msg, ok){
+  const s = document.getElementById('statusKirim');
+  s.style.display = 'block';
+  s.className = 'status-kirim ' + (ok ? 'sukses' : 'gagal');
+  s.innerHTML = msg;
+}
+
+async function kirimDanLihatHasil(){
+  if (!validasi()) return;
+  const h = hitungSkor();
+  tampilkanHasil(h);
+  siapkanDataTersembunyi(h);
+
+  const form = document.getElementById('formUji');
+  const fd = new FormData(form);
+  status('⏳ Mengirim jawaban ke email guru…', true);
+  try {
+    const res = await fetch('https://formsubmit.co/ajax/monikaekaputri23@gmail.com', {
+      method: 'POST', body: fd
+    });
+    const data = await res.json();
+    if (data.success === 'true' || data.success === true) {
+      status('✅ Jawaban berhasil dikirim ke <strong>monikaekaputri23@gmail.com</strong>. Skor Anda telah tersimpan di atas.', true);
+    } else {
+      throw new Error(data.message || 'Gagal');
+    }
+  } catch (err) {
+    status('⚠️ Pengiriman otomatis gagal ('+err.message+'). Skor tetap tampil di layar. Silakan gunakan tombol <strong>KIRIM EMAIL DOSEN</strong> sebagai alternatif.', false);
+  }
+}
+
+function kirimEmailDosen(){
+  if (!validasi()) return;
+  const h = hitungSkor();
+  tampilkanHasil(h);
+  siapkanDataTersembunyi(h);
+  document.getElementById('formUji').submit();
+}
+
+function unduhPDF(){
+  if (!validasi()) return;
+  const h = hitungSkor(); tampilkanHasil(h);
+  setTimeout(() => window.print(), 300);
+}
+
+function unduhSkor(){
+  if (!validasi()) return;
+  const h = hitungSkor(); tampilkanHasil(h);
+  const w = window.open('', '_blank');
+  w.document.write(`<!DOCTYPE html><html><head><title>Skor Uji Formatif 5</title>
+    <style>body{font-family:Segoe UI,Arial;padding:40px;color:#1f2937}
+    .box{border:2px solid #16a34a;border-radius:12px;padding:28px;max-width:640px;margin:auto}
+    h1{color:#14532d;font-size:1.3rem} .skor{font-size:2.6rem;font-weight:800;color:#14532d}
+    table{width:100%;border-collapse:collapse;margin-top:14px} td,th{border:1px solid #d1d5db;padding:8px;font-size:.9rem;text-align:left}</style>
+    </head><body><div class="box">
+    <h1>📊 Skor Uji Formatif — Pertemuan 5: Predasi, Kompetisi, dan Netralisme</h1>
+    <p>Buku BIOLOGI — Monika Eka Putri, S.Pd. | SMA IT ABI CENTER</p>
+    <table>
+      <tr><th>Nama</th><td>${document.getElementById('nama').value}</td></tr>
+      <tr><th>NIS/NISN</th><td>${document.getElementById('nis').value}</td></tr>
+      <tr><th>Kelas</th><td>${document.getElementById('kelas').value}</td></tr>
+      <tr><th>Tanggal</th><td>${document.getElementById('tanggal').value}</td></tr>
+      <tr><th>Bagian A (PG)</th><td>${h.skorA}/100</td></tr>
+      <tr><th>Bagian B (Essay)</th><td>${h.skorB}/100</td></tr>
+      <tr><th>Skor Total</th><td class="skor">${h.total}/100</td></tr>
+      <tr><th>Predikat</th><td>${h.predikat}</td></tr>
+    </table>
+    <p style="margin-top:18px;font-size:.8rem;color:#6b7280">Dokumen ini dihasilkan otomatis oleh sistem uji formatif e-book BIOLOGI. Simpan sebagai PDF melalui menu cetak browser (Ctrl/Cmd + P).</p>
+    </div><script>window.print()</script></body></html>`);
+  w.document.close();
+}
+
+function mulaiUlang(){
+  document.getElementById('hasil').style.display = 'none';
+  document.getElementById('statusKirim').style.display = 'none';
+  document.getElementById('peringatan').style.display = 'none';
+  document.querySelectorAll('.opsi.terpilih').forEach(o=>o.classList.remove('terpilih'));
+}
+
+document.querySelectorAll('.opsi input[type=radio]').forEach(r=>{
+  r.addEventListener('change', ()=>{
+    r.closest('.soal').querySelectorAll('.opsi').forEach(o=>o.classList.remove('terpilih'));
+    r.closest('.opsi').classList.add('terpilih');
+  });
+});
+</script>
+
+</body>
+</html>

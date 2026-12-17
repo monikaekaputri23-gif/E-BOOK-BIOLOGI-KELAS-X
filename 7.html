@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 7: Daur Biogeokimia dan Keseimbangan Ekosistem — BIOLOGI</title>
+<meta name="description" content="Materi Pertemuan 7 Buku BIOLOGI: Daur biogeokimia (air, karbon, nitrogen, fosfor, sulfur), keseimbangan ekosistem, homeostasis, gangguan keseimbangan, serta uji formatif interaktif.">
+<style>
+  :root{
+    --hijau-gelap:#14532d; --hijau:#16a34a; --hijau-muda:#dcfce7; --krem:#f0fdf4;
+    --teks:#1f2937; --abu:#6b7280; --biru:#e0f2fe; --biru-tks:#075985;
+    --ungu:#f3e8ff; --ungu-tks:#6b21a8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}
+  html{scroll-behavior:smooth}
+  body{color:var(--teks);background:var(--krem);line-height:1.7}
+  a{text-decoration:none}
+  .container{width:min(980px,94%);margin:0 auto}
+
+  nav{position:sticky;top:0;z-index:50;background:rgba(20,83,45,.97);backdrop-filter:blur(6px)}
+  nav .container{display:flex;justify-content:space-between;align-items:center;padding:13px 0;flex-wrap:wrap;gap:8px}
+  .logo{color:#fff;font-weight:800;font-size:1.05rem}
+  .logo span{color:#86efac}
+  nav ul{display:flex;gap:18px;list-style:none;flex-wrap:wrap}
+  nav ul a{color:#d1fae5;font-size:.88rem;font-weight:600;transition:.2s}
+  nav ul a:hover{color:#fff}
+
+  header.bab{background:linear-gradient(135deg,#14532d,#166534 60%,#15803d);color:#fff;padding:64px 0 56px;text-align:center}
+  header.bab .label{display:inline-block;background:rgba(134,239,172,.2);border:1px solid rgba(134,239,172,.6);color:#bbf7d0;padding:5px 18px;border-radius:999px;font-weight:700;font-size:.85rem;margin-bottom:16px}
+  header.bab h1{font-size:clamp(1.6rem,4vw,2.5rem);margin-bottom:12px;line-height:1.25}
+  header.bab p{color:#dcfce7;max-width:680px;margin:0 auto 26px}
+  .btn{display:inline-block;padding:12px 24px;border-radius:10px;font-weight:700;transition:.25s;margin:5px}
+  .btn-primary{background:#86efac;color:#14532d}
+  .btn-primary:hover{background:#bbf7d0;transform:translateY(-2px)}
+  .btn-outline{border:2px solid #86efac;color:#86efac}
+  .btn-outline:hover{background:#86efac;color:#14532d}
+  .btn-kecil{padding:9px 18px;font-size:.85rem}
+
+  main{padding:48px 0}
+  .section{background:#fff;border-radius:14px;padding:34px;margin-bottom:30px;box-shadow:0 6px 20px rgba(20,83,45,.07)}
+  .section h2{color:var(--hijau-gelap);font-size:1.5rem;margin-bottom:16px;padding-bottom:10px;border-bottom:3px solid var(--hijau)}
+  .section h3{color:var(--hijau);font-size:1.15rem;margin:22px 0 10px}
+  .section h4{color:var(--hijau-gelap);font-size:1.02rem;margin:18px 0 8px}
+  .section p{margin-bottom:12px;text-align:justify}
+  .section ul,.section ol{margin:0 0 14px 26px}
+  .section li{margin-bottom:6px}
+  .section strong{color:var(--hijau-gelap)}
+
+  .box{border-radius:12px;padding:20px 22px;margin:18px 0;border-left:6px solid}
+  .box .judul{font-weight:800;margin-bottom:8px}
+  .box-konsep{background:var(--hijau-muda);border-color:var(--hijau)}
+  .box-kasus{background:var(--biru);border-color:var(--biru-tks)}
+  .box-kasus .judul{color:var(--biru-tks)}
+  .box-refleksi{background:var(--ungu);border-color:var(--ungu-tks)}
+  .box-refleksi .judul{color:var(--ungu-tks)}
+  .box-dalil{background:#ecfdf5;border:1px solid #059669;border-left:6px solid #059669}
+  .box-dalil .judul{color:#047857}
+  .box-dalil .arab{font-size:1.35rem;text-align:right;direction:rtl;font-family:'Traditional Arabic','Scheherazade New',serif;line-height:2;margin:8px 0;color:#065f46}
+  .box-dalil .terjemah{font-style:italic;color:#374151}
+  .box-dalil .sumber{font-size:.85rem;color:var(--abu);margin-top:6px}
+  .box-tips{background:#fefce8;border-color:#eab308}
+  .box-tips .judul{color:#a16207}
+  .box-waspada{background:#fef2f2;border-color:#dc2626}
+  .box-waspada .judul{color:#b91c1c}
+  .box-video{background:#111827;color:#e5e7eb;text-align:center;padding:26px}
+  .box-video .judul{color:#fbbf24}
+  .box-video small{color:#9ca3af}
+
+  .tabel-wrap{overflow-x:auto;margin:16px 0}
+  table{width:100%;border-collapse:collapse;font-size:.92rem;background:#fff}
+  th{background:var(--hijau-gelap);color:#fff;padding:11px 12px;text-align:left}
+  td{padding:10px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top}
+  tr:nth-child(even) td{background:#f8fafc}
+  table.kunci td:first-child{font-weight:700;color:var(--hijau-gelap)}
+
+  .uji{background:#fff;border-radius:14px;padding:34px;box-shadow:0 6px 20px rgba(20,83,45,.1);border-top:6px solid var(--hijau-gelap)}
+  .uji h2{color:var(--hijau-gelap);text-align:center;font-size:1.5rem;margin-bottom:6px}
+  .uji .sub{text-align:center;color:var(--abu);font-size:.9rem;margin-bottom:22px}
+  .fieldset{border:2px solid var(--hijau-muda);border-radius:12px;padding:20px;margin-bottom:22px}
+  .fieldset legend{font-weight:800;color:var(--hijau-gelap);padding:0 10px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font-weight:600;font-size:.9rem;margin-bottom:5px;color:#374151}
+  input[type=text],input[type=date],select,textarea{width:100%;padding:11px 13px;border:1.5px solid #d1d5db;border-radius:8px;font-size:.95rem;font-family:inherit;background:#fff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--hijau);box-shadow:0 0 0 3px rgba(22,163,74,.15)}
+  textarea{min-height:90px;resize:vertical}
+  .soal{margin-bottom:20px;padding-bottom:14px;border-bottom:1px dashed #e5e7eb}
+  .soal p.tanya{font-weight:600;margin-bottom:10px}
+  .opsi{display:block;margin-bottom:7px;padding:9px 13px;border:1.5px solid #e5e7eb;border-radius:8px;cursor:pointer;transition:.15s;font-size:.93rem}
+  .opsi:hover{border-color:var(--hijau);background:var(--krem)}
+  .opsi input{margin-right:10px;accent-color:var(--hijau)}
+  .opsi.terpilih{border-color:var(--hijau);background:var(--hijau-muda)}
+  .wajib{color:#dc2626}
+  .peringatan{display:none;background:#fef2f2;border:1.5px solid #fca5a5;color:#b91c1c;padding:14px 18px;border-radius:10px;margin-bottom:18px;font-weight:600}
+  .hasil{display:none;background:var(--hijau-muda);border:2px solid var(--hijau);border-radius:12px;padding:24px;margin:20px 0;text-align:center}
+  .hasil .angka{font-size:3rem;font-weight:800;color:var(--hijau-gelap)}
+  .hasil .rincian{color:#374151;margin:8px 0}
+  .hasil .predikat{display:inline-block;background:var(--hijau-gelap);color:#fff;padding:6px 20px;border-radius:999px;font-weight:700;margin-top:8px}
+  .hasil .feedback{text-align:left;margin-top:16px;font-size:.9rem;background:#fff;border-radius:10px;padding:16px}
+  .aksi{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
+  .aksi .btn{margin:0;font-size:.9rem}
+  .btn-kirim{background:var(--hijau-gelap);color:#fff}
+  .btn-kirim:hover{background:#166534}
+  .btn-hijau{background:var(--hijau);color:#fff}
+  .btn-hijau:hover{background:#15803d}
+  .btn-merah{background:#fff;border:2px solid #dc2626;color:#dc2626}
+  .btn-merah:hover{background:#dc2626;color:#fff}
+  .status-kirim{display:none;margin-top:14px;padding:12px 16px;border-radius:10px;font-weight:600;text-align:center}
+  .sukses{background:#dcfce7;color:#166534;border:1.5px solid #86efac}
+  .gagal{background:#fef2f2;color:#b91c1c;border:1.5px solid #fca5a5}
+
+  .footnav{text-align:center;margin:34px 0;font-size:.95rem}
+  .footnav a{color:var(--hijau-gelap);font-weight:700}
+  .footnav a:hover{text-decoration:underline}
+
+  footer.site{background:#0f2e1c;color:#9ca3af;text-align:center;padding:28px 0;font-size:.85rem}
+  footer.site a{color:#86efac}
+
+  @media(max-width:700px){.grid2{grid-template-columns:1fr}}
+  @media print{
+    nav,.btn,header.bab .aksi-top,.footnav,.aksi,.status-kirim,.peringatan{display:none!important}
+    .section,.uji{box-shadow:none;border:1px solid #ddd}
+    body{background:#fff}
+  }
+</style>
+</head>
+<body id="top">
+
+<nav>
+  <div class="container">
+    <div class="logo">🌿 BIOLOGI <span>— SMA IT ABI CENTER</span></div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+      <li><a href="respon-pembaca.html" target="_blank">Respon Pembaca</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="bab">
+  <div class="container">
+    <span class="label">📘 BAB 1 • Pertemuan 7 dari 18</span>
+    <h1>Daur Biogeokimia dan Keseimbangan Ekosistem</h1>
+    <p>Menyelami siklus materi yang menghidupkan Bumi — daur air, karbon, nitrogen, fosfor, dan sulfur — memahami perbedaan mendasar antara aliran energi (satu arah) dan daur materi (siklus), serta konsep keseimbangan ekosistem (homeostasis) dan ancamannya — dilengkapi perspektif Al-Qur'an tentang siklus alam dan keseimbangan ilahi.</p>
+    <div class="aksi-top">
+      <a class="btn btn-outline btn-kecil" href="6.html">← Pertemuan 6</a>
+      <a class="btn btn-primary btn-kecil" href="#sub1">📖 Mulai Membaca</a>
+      <a class="btn btn-outline btn-kecil" href="8.html">Pertemuan 8 (UTS) →</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="container">
+
+  <!-- PENDAHULUAN -->
+  <div class="section">
+    <h2>Pendahuluan</h2>
+    <p>Pada Pertemuan 6, kita telah mempelajari bahwa <strong>energi mengalir satu arah</strong> dalam ekosistem: matahari → produsen → konsumen → dekomposer → panas. Energi tidak dapat didaur ulang — ia harus terus-menerus disuplai dari matahari. Namun, ada satu hal yang berbeda: <strong>materi</strong> (unsur-unsur kimia seperti karbon, nitrogen, fosfor, sulfur, dan air) <strong>bersiklus</strong> dalam ekosistem. Materi tidak hilang — ia hanya berpindah dari satu bentuk ke bentuk lain, dari satu komponen ke komponen lain, dalam siklus yang tak berujung.</p>
+    <p>Siklus materi ini disebut <strong>daur biogeokimia</strong> (bio = makhluk hidup, geo = bumi, kimia = unsur kimia). Daur ini adalah "sistem daur ulang" alami yang telah berjalan miliaran tahun, menjaga ketersediaan unsur-unsur esensial bagi kehidupan. Tanpa daur biogeokimia, kehidupan di Bumi akan punah dalam hitungan tahun — unsur-unsur penting akan terkunci dalam bentuk yang tidak dapat digunakan organisme.</p>
+    <p>Pertemuan ini akan membahas lima daur biogeokimia utama (air, karbon, nitrogen, fosfor, sulfur), konsep <strong>keseimbangan ekosistem (homeostasis)</strong>, serta ancaman terhadap keseimbangan ini akibat aktivitas manusia. Pemahaman ini menjadi fondasi untuk Bab 2 tentang perubahan dan pelestarian lingkungan hidup.</p>
+
+    <div class="box box-video">
+      <div class="judul">🎬 Video: Daur Biogeokimia — Sistem Daur Ulang Alam Semesta</div>
+      <p>Saksikan bagaimana air, karbon, nitrogen, fosfor, dan sulfur bersiklus melalui komponen biotik dan abiotik ekosistem.</p>
+      <small>Sumber: Youtube / Kanal Pendidikan Biologi</small>
+    </div>
+
+    <div class="box box-konsep">
+      <div class="judul">🔑 Konsep Kunci</div>
+      <p><strong>Daur Biogeokimia:</strong> siklus unsur kimia (C, N, P, S, H₂O) yang berpindah antara komponen biotik (makhluk hidup) dan abiotik (tanah, air, udara) dalam ekosistem.</p>
+      <p><strong>Perbedaan Energi vs Materi:</strong> Energi mengalir satu arah dan hilang sebagai panas; materi bersiklus dan dapat digunakan kembali.</p>
+      <p><strong>Keseimbangan Ekosistem (Homeostasis):</strong> kemampuan ekosistem mempertahankan kondisi stabil meskipun ada gangguan dari luar.</p>
+      <p><strong>Gangguan Keseimbangan:</strong> perubahan yang melampaui daya pulih ekosistem, menyebabkan kerusakan permanen.</p>
+      <p><strong>Resiliensi:</strong> kemampuan ekosistem untuk pulih kembali setelah mengalami gangguan.</p>
+    </div>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 1: Daur Nitrogen yang Terganggu — Eutrofikasi Danau</div>
+      <p>Di sebuah danau di Jawa Barat, petani di sekitarnya menggunakan pupuk nitrogen (urea) secara berlebihan. Hujan membawa kelebihan nitrogen ke danau → fitoplankton meledak (bloom) → menutupi permukaan air → cahaya tidak masuk → tumbuhan air mati → dekomposer menguraikan tumbuhan mati → oksigen terlarut habis → ikan mati massal. Danau yang semula jernih berubah hijau keruh dan berbau busuk.</p>
+      <p><strong>Pembelajaran:</strong> inilah <strong>eutrofikasi</strong> — gangguan daur nitrogen akibat aktivitas manusia. Satu perubahan kecil (pupuk berlebihan) merambat ke seluruh ekosistem danau, membuktikan betapa rapuhnya keseimbangan ekosistem.</p>
+    </div>
+
+    <div class="box box-refleksi">
+      <div class="judul">💭 Refleksi & Tadabbur: Siklus Alam sebagai Tanda Kebesaran Allah</div>
+      <p>Allah menggambarkan siklus air dalam Al-Qur'an dengan detail yang menakjubkan, ribuan tahun sebelum ilmuwan modern memahaminya. Dalam QS. Az-Zumar [39]: 21, Allah berfirman: <em>"Apakah kamu tidak memperhatikan, bahwa sesungguhnya Allah menurunkan air dari langit, maka diaturnya menjadi sumber-sumber air di bumi..."</em> Siklus air adalah salah satu dari banyak <em>ayat kauniyah</em> (tanda kebesaran Allah) yang menunjukkan keteraturan ciptaan-Nya. Memahami daur biogeokimia adalah bentuk <em>tadabbur alam</em> — merenungkan kebesaran Allah melalui keteraturan alam.</p>
+    </div>
+  </div>
+
+  <!-- 1.1 -->
+  <div class="section" id="sub1">
+    <h2>1.1 Landasan Teoretis: Sejarah Konsep Daur Biogeokimia</h2>
+
+    <h3>1.1.1 Sejarah Konsep Daur Biogeokimia</h3>
+    <ul>
+      <li><strong>Antoine Lavoisier (1770-an):</strong> bapak kimia modern, merumuskan hukum kekekalan massa — materi tidak dapat diciptakan atau dimusnahkan, hanya berubah bentuk. Ini adalah fondasi konsep daur materi.</li>
+      <li><strong>Justus von Liebig (1840):</strong> merumuskan Hukum Minimum — pertumbuhan organisme dibatasi oleh unsur yang paling sedikit. Ini menunjukkan pentingnya daur unsur kimia.</li>
+      <li><strong>Vladimir Vernadsky (1926):</strong> memperkenalkan konsep <em>biosfer</em> dan menunjukkan bagaimana kehidupan mengubah komposisi kimia Bumi melalui daur biogeokimia.</li>
+      <li><strong>Eugene Odum (1950-an):</strong> menyempurnakan konsep daur biogeokimia dalam ekologi modern, membedakan daur gas (C, N) dan daur sedimen (P, S).</li>
+    </ul>
+
+    <h3>1.1.2 Mengapa Daur Biogeokimia Penting?</h3>
+    <p>Daur biogeokimia adalah <strong>"sistem daur ulang" alami</strong> yang menjaga ketersediaan unsur esensial bagi kehidupan. Tanpa daur ini:</p>
+    <ul>
+      <li>Karbon akan terkunci dalam tubuh organisme mati → tidak ada CO₂ untuk fotosintesis → produsen mati → seluruh kehidupan runtuh.</li>
+      <li>Nitrogen akan terkunci dalam protein mati → tidak ada nitrogen untuk sintesis protein baru → organisme tidak dapat tumbuh.</li>
+      <li>Fosfor akan terkunci dalam tulang dan gigi → tidak ada fosfor untuk DNA dan ATP → kehidupan berhenti.</li>
+    </ul>
+    <p>Daur biogeokimia memastikan bahwa unsur-unsur ini <strong>selalu tersedia</strong> dalam bentuk yang dapat digunakan organisme, meskipun jumlah totalnya di Bumi terbatas.</p>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 1 — Siklus Air dalam Al-Qur'an</div>
+      <div class="arab">أَلَمْ تَرَ أَنَّ اللَّهَ يُزْجِي سَحَابًا ثُمَّ يُؤَلِّفُ بَيْنَهُ ثُمَّ يَجْعَلُهُ رُكَامًا فَتَرَى الْوَدْقَ يَخْرُجُ مِنْ خِلَالِهِ وَيُنَزِّلُ مِنَ السَّمَاءِ مِنْ جِبَالٍ فِيهَا مِنْ بَرَدٍ فَيُصِيبُ بِهِ مَنْ يَشَاءُ وَيَصْرِفُهُ عَنْ مَنْ يَشَاءُ ۖ يَكَادُ سَنَا بَرْقِهِ يَذْهَبُ بِالْأَبْصَارِ</div>
+      <p class="terjemah">"Apakah kamu tidak memperhatikan bahwa Allah mengarak awan, kemudian mengumpulkan antara (bagian-bagian)nya, kemudian menjadikannya bertindih-tindih, maka kamu lihat hujan keluar dari celah-celahnya dan Allah (juga) menurunkan (butiran-butiran) es dari langit, yaitu dari (gumpalan-gumpalan awan seperti) gunung-gunung, maka ditimpa-Nya dengan (butiran-butiran) es itu siapa yang dikehendaki-Nya dan dipalingkan-Nya dari siapa yang dikehendaki-Nya. Kilauan kilat awan itu hampir-hampir menghilangkan penglihatan." (QS. An-Nur [24]: 43)</p>
+      <p class="sumber">Ayat ini menggambarkan siklus air dengan detail: penguapan → pembentukan awan → kondensasi → hujan. Ini adalah deskripsi puitis tentang daur air yang baru dipahami ilmuwan modern pada abad ke-17.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 2 — Air sebagai Sumber Kehidupan</div>
+      <div class="arab">وَجَعَلْنَا مِنَ الْمَاءِ كُلَّ شَيْءٍ حَيٍّ ۖ أَفَلَا يُؤْمِنُونَ</div>
+      <p class="terjemah">"Dan dari air Kami jadikan segala sesuatu yang hidup. Maka mengapakah mereka tiada juga beriman?" (QS. Al-Anbiya [21]: 30)</p>
+      <p class="sumber">Ayat ini menegaskan bahwa air adalah fondasi kehidupan. Daur air adalah daur biogeokimia paling fundamental — tanpanya, tidak ada kehidupan di Bumi.</p>
+    </div>
+  </div>
+
+  <!-- 1.2 -->
+  <div class="section">
+    <h2>1.2 Daur Air (Hidrologi)</h2>
+    <p><strong>Daur air</strong> adalah siklus perpindahan air dari permukaan Bumi ke atmosfer dan kembali lagi. Air adalah satu-satunya zat di alam yang exists dalam tiga wujud (padat, cair, gas) pada kondisi normal Bumi, menjadikannya unik dalam daur biogeokimia.</p>
+
+    <h3>1.2.1 Tahapan Daur Air</h3>
+    <ol>
+      <li><strong>Evaporasi (Penguapan):</strong> air dari laut, danau, sungai menguap karena panas matahari → menjadi uap air di atmosfer.</li>
+      <li><strong>Transpirasi:</strong> tumbuhan melepaskan uap air melalui stomata → menambah uap air di atmosfer.</li>
+      <li><strong>Evapotranspirasi:</strong> gabungan evaporasi + transpirasi.</li>
+      <li><strong>Kondensasi:</strong> uap air di atmosfer mendingin → membentuk awan (titik-titik air kecil).</li>
+      <li><strong>Presipitasi (Hujan/Salju):</strong> titik air di awan membesar → jatuh sebagai hujan, salju, atau hujan es.</li>
+      <li><strong>Infiltrasi:</strong> air hujan meresap ke dalam tanah → menjadi air tanah.</li>
+      <li><strong>Run-off (Aliran Permukaan):</strong> air hujan yang tidak meresap mengalir ke sungai → danau → laut.</li>
+    </ol>
+
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Tahapan</th><th>Proses</th><th>Faktor yang Memengaruhi</th><th>Contoh di Indonesia</th></tr>
+        <tr><td>Evaporasi</td><td>Penguapan air permukaan</td><td>Suhu, kelembapan, angin</td><td>Penguapan tinggi di laut Indonesia (tropis)</td></tr>
+        <tr><td>Transpirasi</td><td>Pelepasan uap air oleh tumbuhan</td><td>Jenis tumbuhan, suhu, kelembapan</td><td>Hutan hujan tropis Sumatra/Kalimantan menyumbang uap air besar</td></tr>
+        <tr><td>Kondensasi</td><td>Pembentukan awan</td><td>Suhu, tekanan udara, partikel debu</td><td>Awan cumulonimbus di atas pegunungan</td></tr>
+        <tr><td>Presipitasi</td><td>Hujan/salju</td><td>Kelembapan, suhu, topografi</td><td>Hujan orografis di Bukit Barisan, hujan konvektif di Jakarta</td></tr>
+        <tr><td>Infiltrasi</td><td>Peresapan air ke tanah</td><td>Porositas tanah, vegetasi, kemiringan</td><td>Air tanah di daerah resapan (hutan, rawa)</td></tr>
+        <tr><td>Run-off</td><td>Aliran permukaan</td><td>Topografi, vegetasi, intensitas hujan</td><td>Banjir di Jakarta saat hujan lebat (run-off tinggi)</td></tr>
+      </table>
+    </div>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 2: Daur Air Terganggu — Banjir Jakarta</div>
+      <p>Jakarta mengalami banjir hampir setiap musim hujan. Penyebabnya: (1) <strong>berkurangnya daerah resapan</strong> akibat urbanisasi (betonisasi), (2) <strong>berkurangnya vegetasi</strong> yang menahan air (transpirasi menurun), (3) <strong>penurunan muka tanah</strong> akibat eksploitasi air tanah. Akibatnya: run-off meningkat, infiltrasi menurun, banjir terjadi.</p>
+      <p><strong>Solusi:</strong> reboisasi, pembuatan biopori, sumur resapan, penghijauan kota — semua ini bertujuan memulihkan daur air alami.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 3 — Air yang Diturunkan dengan Ukuran Tertentu</div>
+      <div class="arab">وَالَّذِي نَزَّلَ مِنَ السَّمَاءِ مَاءً بِقَدَرٍ فَأَنْشَرْنَا بِهِ بَلْدَةً مَيْتًا ۚ كَذَٰلِكَ تُخْرَجُونَ</div>
+      <p class="terjemah">"Dan yang menurunkan air dari langit menurut kadar (yang diperlukan) lalu Kami hidupkan dengan air itu negeri yang mati, seperti itulah kamu akan dikeluarkan (dari dalam kubur)." (QS. Az-Zukhruf [43]: 11)</p>
+      <p class="sumber">Kata <em>biqadar</em> (menurut kadar) menunjukkan bahwa hujan turun dengan "ukuran" yang tepat — tidak terlalu banyak (banjir), tidak terlalu sedikit (kekeringan). Ini adalah keseimbangan (mizan) yang Allah tetapkan dalam daur air.</p>
+    </div>
+  </div>
+
+  <!-- 1.3 -->
+  <div class="section">
+    <h2>1.3 Daur Karbon dan Oksigen</h2>
+    <p><strong>Daur karbon</strong> adalah siklus unsur karbon (C) antara atmosfer, organisme hidup, tanah, dan laut. Karbon adalah unsur fundamental kehidupan — semua molekul organik (karbohidrat, protein, lemak, DNA) mengandung karbon. Daur karbon erat kaitannya dengan <strong>daur oksigen</strong> karena kedua unsur ini saling terkait melalui fotosintesis dan respirasi.</p>
+
+    <h3>1.3.1 Tahapan Daur Karbon</h3>
+    <ol>
+      <li><strong>Fotosintesis:</strong> tumbuhan menyerap CO₂ dari atmosfer → mengubahnya menjadi glukosa (C₆H₁₂O₆) → melepaskan O₂.</li>
+      <li><strong>Respirasi:</strong> organisme (tumbuhan, hewan, mikroba) menguraikan glukosa → melepaskan CO₂ dan energi.</li>
+      <li><strong>Dekomposisi:</strong> dekomposer menguraikan organisme mati → melepaskan CO₂ ke atmosfer.</li>
+      <li><strong>Kombustion (Pembakaran):</strong> pembakaran bahan bakar fosil (minyak, batu bara, gas) → melepaskan CO₂ dalam jumlah besar.</li>
+      <li><strong>Penyerapan Laut:</strong> laut menyerap CO₂ dari atmosfer → digunakan oleh fitoplankton untuk fotosintesis.</li>
+      <li><strong>Sedimentasi:</strong> karbon terkubur dalam tanah/laut → menjadi batu bara, minyak, gas alam (jutaan tahun).</li>
+    </ol>
+
+    <h3>1.3.2 Daur Karbon Terganggu — Perubahan Iklim</h3>
+    <p>Aktivitas manusia (pembakaran bahan bakar fosil, deforestasi) melepaskan CO₂ dalam jumlah besar → konsentrasi CO₂ atmosfer meningkat dari 280 ppm (pra-industri) menjadi 420 ppm (2024) → efek rumah kaca meningkat → suhu global naik → <strong>perubahan iklim</strong>.</p>
+    <p>Dampak perubahan iklim: es kutub mencair, permukaan laut naik, cuaca ekstrem, kekeringan, banjir, gagal panen, kepunahan spesies. Ini adalah contoh nyata bagaimana gangguan daur biogeokimia dapat mengancam seluruh kehidupan di Bumi.</p>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 4 — Larangan Berlebih-lebihan (Israf) dalam Eksploitasi Alam</div>
+      <div class="arab">وَلَا تُفْسِدُوا فِي الْأَرْضِ بَعْدَ إِصْلَاحِهَا</div>
+      <p class="terjemah">"Dan janganlah kamu membuat kerusakan di muka bumi, sesudah (Allah) memperbaikinya." (QS. Al-A'raf [7]: 56)</p>
+      <p class="sumber">Pembakaran bahan bakar fosil secara berlebihan adalah bentuk <em>fasad</em> (kerusakan) di muka bumi. Allah telah menciptakan keseimbangan daur karbon yang sempurna; manusia yang mengganggu keseimbangan ini akan menuai akibatnya (perubahan iklim).</p>
+    </div>
+  </div>
+
+  <!-- 1.4 -->
+  <div class="section">
+    <h2>1.4 Daur Nitrogen</h2>
+    <p><strong>Daur nitrogen</strong> adalah siklus unsur nitrogen (N) antara atmosfer, tanah, air, dan organisme hidup. Nitrogen adalah komponen penting protein, DNA, dan klorofil. Meskipun 78% atmosfer adalah nitrogen (N₂), organisme tidak dapat menggunakannya langsung — nitrogen harus "difiksasi" (diubah) menjadi bentuk yang dapat diserap tumbuhan (amonium NH₄⁺ atau nitrat NO₃⁻).</p>
+
+    <h3>1.4.1 Tahapan Daur Nitrogen</h3>
+    <ol>
+      <li><strong>Fiksasi Nitrogen:</strong> N₂ atmosfer diubah menjadi NH₃/NH₄⁺ oleh bakteri fiksasi (<em>Rhizobium</em> di akar kacang-kacangan, <em>Azotobacter</em> di tanah bebas, atau oleh petir).</li>
+      <li><strong>Nitrifikasi:</strong> NH₄⁺ diubah menjadi NO₂⁻ oleh bakteri <em>Nitrosomonas</em>, lalu NO₂⁻ diubah menjadi NO₃⁻ oleh bakteri <em>Nitrobacter</em>. NO₃⁻ adalah bentuk yang diserap tumbuhan.</li>
+      <li><strong>Asimilasi:</strong> tumbuhan menyerap NO₃⁻ → mengubahnya menjadi protein → hewan memakan tumbuhan → nitrogen masuk ke rantai makanan.</li>
+      <li><strong>Amonifikasi:</strong> dekomposer menguraikan protein organisme mati → melepaskan NH₄⁺ ke tanah.</li>
+      <li><strong>Denitrifikasi:</strong> bakteri denitrifikasi (<em>Pseudomonas</em>) mengubah NO₃⁻ kembali menjadi N₂ → dilepaskan ke atmosfer.</li>
+    </ol>
+
+    <div class="tabel-wrap">
+      <table class="kunci">
+        <tr><th>Tahapan</th><th>Proses</th><th>Bakteri yang Terlibat</th><th>Hasil</th></tr>
+        <tr><td>Fiksasi</td><td>N₂ → NH₃/NH₄⁺</td><td><em>Rhizobium</em>, <em>Azotobacter</em>, <em>Clostridium</em></td><td>Nitrogen tersedia untuk tumbuhan</td></tr>
+        <tr><td>Nitrifikasi</td><td>NH₄⁺ → NO₂⁻ → NO₃⁻</td><td><em>Nitrosomonas</em>, <em>Nitrobacter</em></td><td>Nitrat (bentuk yang diserap tumbuhan)</td></tr>
+        <tr><td>Asimilasi</td><td>NO₃⁻ → protein tumbuhan</td><td>Tumbuhan</td><td>Nitrogen masuk rantai makanan</td></tr>
+        <tr><td>Amonifikasi</td><td>Protein mati → NH₄⁺</td><td>Dekomposer (bakteri, jamur)</td><td>Nitrogen kembali ke tanah</td></tr>
+        <tr><td>Denitrifikasi</td><td>NO₃⁻ → N₂</td><td><em>Pseudomonas</em>, <em>Paracoccus</em></td><td>Nitrogen kembali ke atmosfer</td></tr>
+      </table>
+    </div>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 3: Pupuk Buatan dan Gangguan Daur Nitrogen</div>
+      <p>Petani modern menggunakan pupuk nitrogen buatan (urea, ZA) secara berlebihan untuk meningkatkan hasil panen. Namun, kelebihan nitrogen tidak diserap tumbuhan → larut ke air tanah → mencemari air minum (nitrat berbahaya bagi bayi) → atau mengalir ke sungai/danau → eutrofikasi (ledakan alga) → oksigen habis → ikan mati.</p>
+      <p><strong>Solusi:</strong> penggunaan pupuk organik, rotasi tanaman dengan kacang-kacangan (yang memiliki <em>Rhizobium</em>), dan penerapan pertanian presisi (pupuk sesuai kebutuhan).</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 5 — Tumbuhan Kacang-kacangan sebagai Sumber Rezeki</div>
+      <div class="arab">وَهُوَ الَّذِي أَنْزَلَ مِنَ السَّمَاءِ مَاءً فَأَخْرَجْنَا بِهِ نَبَاتَ كُلِّ شَيْءٍ فَأَخْرَجْنَا مِنْهُ خَضِرًا نُخْرِجُ مِنْهُ حَبًّا مُتَرَاكِبًا وَمِنَ النَّخْلِ مِنْ طَلْعِهَا قِنْوَانٌ دَانِيَةٌ وَجَنَّاتٍ مِنْ أَعْنَابٍ وَالزَّيْتُونَ وَالرُّمَّانَ مُشْتَبِهًا وَغَيْرَ مُتَشَابِهٍ ۗ انْظُرُوا إِلَىٰ ثَمَرِهِ إِذَا أَثْمَرَ وَيَنْعِهِ</div>
+      <p class="terjemah">"Dan Dialah yang menurunkan air hujan dari langit, lalu Kami tumbuhkan dengan air itu segala macam tumbuh-tumbuhan maka Kami keluarkan dari tumbuh-tumbuhan itu tanaman yang menghijau. Kami keluarkan dari tanaman yang menghijau itu butir yang banyak; dan dari mayang korma mengurai tangkai-tangkai yang menjulai, dan kebun-kebun anggur, dan (Kami keluarkan pula) zaitun dan delima yang serupa dan yang tidak serupa. Perhatikanlah buahnya di waktu pohonnya berbuah dan (perhatikan pulalah) kematangannya." (QS. Al-An'am [6]: 99)</p>
+      <p class="sumber">Ayat ini menggambarkan keanekaragaman tumbuhan yang Allah ciptakan, termasuk kacang-kacangan yang memiliki kemampuan fiksasi nitrogen alami. Ini adalah "karunia tersembunyi" Allah — tumbuhan yang dapat "memupuk diri sendiri" melalui simbiosis dengan bakteri <em>Rhizobium</em>.</p>
+    </div>
+  </div>
+
+  <!-- 1.5 -->
+  <div class="section">
+    <h2>1.5 Daur Fosfor dan Sulfur</h2>
+
+    <h3>1.5.1 Daur Fosfor</h3>
+    <p><strong>Daur fosfor</strong> adalah siklus unsur fosfor (P) antara batuan, tanah, air, dan organisme hidup. Fosfor adalah komponen penting DNA, RNA, ATP (molekul energi), dan tulang/gigi. Berbeda dengan daur karbon dan nitrogen, <strong>daur fosfor tidak melibatkan atmosfer</strong> — fosfor bersiklus melalui tanah dan air (daur sedimen).</p>
+    <ol>
+      <li><strong>Pelapukan Batuan:</strong> batuan fosfat lapuk → melepaskan fosfor ke tanah.</li>
+      <li><strong>Penyerapan Tumbuhan:</strong> tumbuhan menyerap fosfor dari tanah → masuk rantai makanan.</li>
+      <li><strong>Dekomposisi:</strong> organisme mati diuraikan → fosfor kembali ke tanah.</li>
+      <li><strong>Sedimentasi:</strong> fosfor terbawa ke laut → mengendap di dasar laut → menjadi batuan fosfat (jutaan tahun) → terangkat ke permukaan (proses geologi) → siklus berulang.</li>
+    </ol>
+
+    <h3>1.5.2 Daur Sulfur</h3>
+    <p><strong>Daur sulfur</strong> adalah siklus unsur sulfur/belerang (S) antara atmosfer, tanah, air, dan organisme hidup. Sulfur adalah komponen protein (asam amino sistein dan metionin) dan vitamin.</p>
+    <ol>
+      <li><strong>Emisi Alami:</strong> gunung berapi, dekomposisi, dan aktivitas mikroba melepaskan H₂S dan SO₂ ke atmosfer.</li>
+      <li><strong>Oksidasi:</strong> SO₂ di atmosfer bereaksi dengan O₂ dan air → menjadi H₂SO₄ (asam sulfat).</li>
+      <li><strong>Hujan Asam:</strong> H₂SO₄ jatuh sebagai hujan asam → merusak tumbuhan, bangunan, dan ekosistem perairan.</li>
+      <li><strong>Penyerapan Tumbuhan:</strong> tumbuhan menyerap sulfat (SO₄²⁻) dari tanah → masuk rantai makanan.</li>
+      <li><strong>Dekomposisi:</strong> organisme mati diuraikan → sulfur kembali ke tanah/atmosfer.</li>
+    </ol>
+
+    <div class="tabel-wrap">
+      <table class="kunci">
+        <tr><th>Daur</th><th>Unsur</th><th>Komponen Utama</th><th>Peran Biologis</th><th>Gangguan Umum</th></tr>
+        <tr><td>Daur Air</td><td>H₂O</td><td>Atmosfer, laut, daratan</td><td>Pelarut universal, medium reaksi</td><td>Banjir, kekeringan, polusi air</td></tr>
+        <tr><td>Daur Karbon</td><td>C</td><td>Atmosfer (CO₂), organisme, laut, bahan bakar fosil</td><td>Komponen semua molekul organik</td><td>Perubahan iklim (CO₂ berlebihan)</td></tr>
+        <tr><td>Daur Nitrogen</td><td>N</td><td>Atmosfer (N₂), tanah, organisme</td><td>Komponen protein, DNA, klorofil</td><td>Eutrofikasi, polusi nitrat</td></tr>
+        <tr><td>Daur Fosfor</td><td>P</td><td>Batuan, tanah, air</td><td>Komponen DNA, ATP, tulang</td><td>Eutrofikasi (fosfat berlebihan)</td></tr>
+        <tr><td>Daur Sulfur</td><td>S</td><td>Atmosfer (SO₂), tanah, organisme</td><td>Komponen protein, vitamin</td><td>Hujan asam</td></tr>
+      </table>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 6 — Gunung Berapi dan Sulfur</div>
+      <div class="arab">وَالْجِبَالَ أَوْتَادًا</div>
+      <p class="terjemah">"Dan gunung-gunung sebagai pasak?" (QS. An-Naba' [78]: 7)</p>
+      <p class="sumber">Gunung berapi (yang "menancap" seperti pasak) adalah bagian dari daur sulfur — mereka melepaskan SO₂ ke atmosfer. Ini menunjukkan bahwa bahkan fenomena "merusak" seperti letusan gunung berapi adalah bagian dari keseimbangan alam yang Allah tetapkan.</p>
+    </div>
+  </div>
+
+  <!-- 1.6 -->
+  <div class="section">
+    <h2>1.6 Keseimbangan Ekosistem (Homeostasis)</h2>
+    <p><strong>Keseimbangan ekosistem</strong> adalah kondisi di mana ekosistem mempertahankan stabilitas meskipun ada gangguan dari luar. Konsep ini disebut <strong>homeostasis</strong> (dari bahasa Yunani: <em>homeo</em> = sama, <em>stasis</em> = berdiri). Ekosistem yang seimbang memiliki kemampuan untuk <strong>pulih kembali</strong> setelah mengalami gangguan — kemampuan ini disebut <strong>resiliensi</strong>.</p>
+
+    <h3>1.6.1 Mekanisme Keseimbangan Ekosistem</h3>
+    <ul>
+      <li><strong>Umpan Balik Negatif:</strong> mekanisme yang menstabilkan ekosistem. Contoh: populasi rusa meningkat → predator (serigala) mendapat banyak makanan → populasi predator meningkat → populasi rusa turun → populasi predator turun → keseimbangan pulih.</li>
+      <li><strong>Keanekaragaman Hayati:</strong> ekosistem dengan keanekaragaman tinggi lebih stabil karena jika satu spesies hilang, spesies lain dapat mengambil alih perannya.</li>
+      <li><strong>Redundansi Fungsional:</strong> beberapa spesies memiliki peran serupa — jika satu hilang, yang lain dapat menggantikan.</li>
+    </ul>
+
+    <h3>1.6.2 Gangguan Keseimbangan Ekosistem</h3>
+    <p>Keseimbangan ekosistem dapat terganggu oleh:</p>
+    <ul>
+      <li><strong>Bencana Alam:</strong> gempa bumi, tsunami, letusan gunung berapi, kebakaran hutan alami. Ekosistem biasanya dapat pulih dari gangguan ini (resiliensi tinggi).</li>
+      <li><strong>Aktivitas Manusia:</strong> deforestasi, polusi, perubahan iklim, introduksi spesies asing, overfishing. Gangguan ini seringkali bersifat permanen karena melampaui daya pulih ekosistem.</li>
+    </ul>
+
+    <h3>1.6.3 Contoh Gangguan Keseimbangan</h3>
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Jenis Gangguan</th><th>Penyebab</th><th>Dampak</th><th>Contoh di Indonesia</th></tr>
+        <tr><td>Deforestasi</td><td>Penebangan liar, perluasan perkebunan</td><td>Hilangnya habitat, erosi, banjir, perubahan iklim lokal</td><td>Deforestasi hutan Sumatra/Kalimantan untuk sawit</td></tr>
+        <tr><td>Polusi Air</td><td>Limbah industri, sampah plastik, pupuk berlebihan</td><td>Eutrofikasi, kematian ikan, pencemaran air tanah</td><td>Pencemaran Sungai Citarum, limbah tambang di Papua</td></tr>
+        <tr><td>Perubahan Iklim</td><td>Emisi CO₂ dari bahan bakar fosil</td><td>Suhu naik, es mencair, cuaca ekstrem, kenaikan muka laut</td><td>Pencairan es di Puncak Jaya, banjir Jakarta</td></tr>
+        <tr><td>Spesies Asing Invasif</td><td>Introduksi spesies dari luar</td><td>Kompetisi dengan spesies lokal, kepunahan spesies asli</td><td>Ikan sapu-sapu di sungai Indonesia, eceng gondok</td></tr>
+        <tr><td>Overfishing</td><td>Penangkapan ikan berlebihan</td><td>Penurunan populasi ikan, kerusakan terumbu karang</td><td>Overfishing di Laut Jawa, penangkapan ikan dengan bom</td></tr>
+      </table>
+    </div>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 4: Terumbu Karang Indonesia yang Terancam</div>
+      <p>Indonesia memiliki terumbu karang terluas di dunia (Segitiga Terumbu Karang), namun 60% terumbu karang Indonesia dalam kondisi rusak. Penyebab: (1) <strong>penangkapan ikan dengan bom/racun</strong> (merusak struktur karang), (2) <strong>pemanasan global</strong> (pemutihan karang), (3) <strong>polusi</strong> (sedimen dari deforestasi, limbah), (4) <strong>asidifikasi laut</strong> (CO₂ berlebih membuat air laut asam → karang sulit membentuk kerangka kalsium karbonat).</p>
+      <p><strong>Upaya Restorasi:</strong> transplantasi karang, pembuatan terumbu karang buatan, kawasan konservasi laut, pengurangan emisi CO₂. Ini adalah contoh bagaimana manusia dapat membantu memulihkan keseimbangan ekosistem.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 7 — Manusia sebagai Khalifah Pemelihara Bumi</div>
+      <div class="arab">وَإِذْ قَالَ رَبُّكَ لِلْمَلَائِكَةِ إِنِّي جَاعِلٌ فِي الْأَرْضِ خَلِيفَةً</div>
+      <p class="terjemah">"Dan (ingatlah) ketika Tuhanmu berfirman kepada para malaikat, 'Sesungguhnya Aku hendak menjadikan khalifah di muka bumi.'" (QS. Al-Baqarah [2]: 30)</p>
+      <p class="sumber">Sebagai khalifah, manusia memiliki tanggung jawab untuk <em>memelihara</em> keseimbangan ekosistem, bukan merusaknya. Memahami daur biogeokimia dan keseimbangan ekosistem adalah bagian dari amanah ini — kita harus menggunakan pengetahuan ini untuk menjaga Bumi, bukan mengeksploitasinya.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 8 — Larangan Berbuat Kerusakan di Bumi</div>
+      <div class="arab">وَلَا تُفْسِدُوا فِي الْأَرْضِ بَعْدَ إِصْلَاحِهَا</div>
+      <p class="terjemah">"Dan janganlah kamu membuat kerusakan di muka bumi, sesudah (Allah) memperbaikinya." (QS. Al-A'raf [7]: 56)</p>
+      <p class="sumber">Ayat ini adalah larangan eksplisit terhadap aktivitas yang mengganggu keseimbangan ekosistem. Deforestasi, polusi, perubahan iklim — semua ini adalah bentuk <em>fasad</em> (kerusakan) yang dilarang. Allah telah menciptakan Bumi dalam keseimbangan sempurna; tugas kita adalah memelihara, bukan merusak.</p>
+    </div>
+  </div>
+
+  <!-- 1.7 -->
+  <div class="section">
+    <h2>1.7 Aktivitas: Simulasi Daur Biogeokimia dan Analisis Keseimbangan</h2>
+    <p><strong>Judul:</strong> "Siklus Kehidupan: Memodelkan Daur Biogeokimia" &nbsp;|&nbsp; <strong>Waktu:</strong> 2 JP &nbsp;|&nbsp; <strong>Alat:</strong> kertas karton, spidol, gunting, lem, gambar komponen ekosistem, benang.</p>
+    <ol>
+      <li>Bentuk kelompok 4–5 orang. Setiap kelompok memilih satu daur biogeokimia (air, karbon, nitrogen, fosfor, atau sulfur).</li>
+      <li><strong>Tugas:</strong> Buat diagram daur biogeokimia pilihanmu di kertas karton. Gambar komponen biotik (tumbuhan, hewan, dekomposer) dan abiotik (atmosfer, tanah, air). Gunakan panah untuk menunjukkan aliran unsur.</li>
+      <li><strong>Simulasi Gangguan:</strong> Pilih satu gangguan (deforestasi, polusi, perubahan iklim). Diskusikan: bagaimana gangguan ini memengaruhi daur yang kamu pilih? Apa dampaknya pada ekosistem?</li>
+      <li><strong>Presentasi:</strong> Setiap kelompok mempresentasikan diagram dan analisis gangguan. Kelompok lain memberikan pertanyaan dan saran.</li>
+      <li><strong>Refleksi:</strong> Tuliskan 1 paragraf: "Apa yang dapat kamu lakukan sebagai pelajar untuk menjaga keseimbangan daur biogeokimia di lingkungan sekitarmu?"</li>
+    </ol>
+    <div class="box box-tips">
+      <div class="judul">💡 Indikator Keberhasilan Pertemuan 7</div>
+      <p>Setelah mempelajari pertemuan ini, peserta didik mampu: (1) menjelaskan lima daur biogeokimia utama (air, karbon, nitrogen, fosfor, sulfur); (2) membedakan aliran energi (satu arah) dan daur materi (siklus); (3) menganalisis dampak gangguan manusia terhadap daur biogeokimia; (4) menjelaskan konsep keseimbangan ekosistem (homeostasis) dan resiliensi; serta (5) menyajikan minimal 3 dalil tentang keseimbangan alam dan tanggung jawab manusia sebagai khalifah.</p>
+    </div>
+  </div>
+
+  <!-- KESIMPULAN -->
+  <div class="section">
+    <h2>Kesimpulan</h2>
+    <p>Daur biogeokimia adalah siklus unsur kimia (air, karbon, nitrogen, fosfor, sulfur) yang berpindah antara komponen biotik dan abiotik ekosistem. Berbeda dengan <strong>energi yang mengalir satu arah</strong> dan hilang sebagai panas, <strong>materi bersiklus</strong> dan dapat digunakan kembali — inilah yang membuat kehidupan di Bumi dapat berlanjut miliaran tahun.</p>
+    <p><strong>Daur air</strong> adalah fondasi kehidupan — tanpa air, tidak ada kehidupan. <strong>Daur karbon</strong> erat kaitannya dengan oksigen dan perubahan iklim. <strong>Daur nitrogen</strong> melibatkan bakteri fiksasi, nitrifikasi, dan denitrifikasi — gangguan daur ini menyebabkan eutrofikasi. <strong>Daur fosfor</strong> adalah daur sedimen (tidak melibatkan atmosfer) — fosfor penting untuk DNA dan ATP. <strong>Daur sulfur</strong> terkait dengan hujan asam dan aktivitas gunung berapi.</p>
+    <p><strong>Keseimbangan ekosistem (homeostasis)</strong> adalah kemampuan ekosistem mempertahankan stabilitas melalui umpan balik negatif, keanekaragaman hayati, dan redundansi fungsional. Namun, keseimbangan ini rapuh — aktivitas manusia (deforestasi, polusi, perubahan iklim) dapat mengganggu keseimbangan secara permanen. Perspektif Islam memperkaya pemahaman ini: QS. An-Nur [24]: 43 menggambarkan siklus air; QS. Al-Anbiya [21]: 30 menegaskan air sebagai sumber kehidupan; QS. Az-Zukhruf [43]: 11 menyebut hujan turun "menurut kadar"; QS. Al-A'raf [7]: 56 melarang kerusakan di bumi; dan QS. Al-Baqarah [2]: 30 menetapkan manusia sebagai khalifah pemelihara Bumi. Pertemuan berikutnya (Pertemuan 8) adalah Ujian Tengah Semester (UTS) untuk materi Bab 1: Ekosistem dan Interaksinya.</p>
+  </div>
+
+  <!-- DAFTAR PUSTAKA -->
+  <div class="section">
+    <h2>📚 Daftar Pustaka</h2>
+    <ol>
+      <li>Campbell, N. A., Urey, L., & Cain, M. L. (2020). <em>Biology: Concepts & Connections</em> (9th ed.). Pearson.</li>
+      <li>Irwan, Z. D. (2008). <em>Ekologi Hewan</em>. Jakarta: Bumi Aksara.</li>
+      <li>Lavoisier, A. (1789). <em>Traité Élémentaire de Chimie</em>. Paris: Cuchet.</li>
+      <li>Odum, E. P., & Barrett, G. W. (2006). <em>Fundamentals of Ecology</em> (5th ed.). Thomson Brooks/Cole.</li>
+      <li>Resosardjono, S. (2004). <em>Ekologi: Lingkungan, Keanekaragaman Hayati, dan Pembangunan</em>. Jakarta: Kompas.</li>
+      <li>Schlesinger, W. H., & Bernhardt, E. S. (2013). <em>Biogeochemistry: An Analysis of Global Change</em> (3rd ed.). Academic Press.</li>
+      <li>Smith, T. M., & Smith, R. L. (2015). <em>Elements of Ecology</em> (9th ed.). Pearson.</li>
+      <li>Vernadsky, V. I. (1926). <em>The Biosphere</em>. New York: Springer (terjemahan 1998).</li>
+      <li>Kementerian Pendidikan Dasar dan Menengah RI. (2025). <em>Buku Teks Biologi SMA/MA Kelas X</em>. Jakarta: Kemendikdasmen.</li>
+      <li>Putri, M. E. (2026). <em>Biologi: Ekosistem dan Interaksinya — Perubahan dan Pelestarian Lingkungan Hidup</em>. Bukittinggi: SMA IT ABI CENTER.</li>
+      <li>Al-Qur'an al-Karim: QS. Al-A'raf [7]: 56; QS. Al-An'am [6]: 99; QS. Al-Anbiya [21]: 30; QS. Al-Baqarah [2]: 30; QS. An-Nur [24]: 43; QS. Az-Zukhruf [43]: 11; QS. An-Naba' [78]: 7.</li>
+    </ol>
+  </div>
+
+  <!-- UJI FORMATIF -->
+  <div class="uji" id="uji">
+    <h2>📋 Uji Formatif Pertemuan 7</h2>
+    <p class="sub">📝 Bagian A: Pilihan Ganda (10 soal × 10 poin) &nbsp;|&nbsp; ✍️ Bagian B: Essay (5 soal × 20 poin) &nbsp;|&nbsp; 📚 Materi: Daur biogeokimia (air, karbon, nitrogen, fosfor, sulfur), keseimbangan ekosistem, homeostasis</p>
+
+    <form id="formUji" action="https://formsubmit.co/monikaekaputri23@gmail.com" method="POST" target="_blank">
+      <input type="hidden" name="_subject" id="subjekEmail" value="Hasil Uji Formatif 7 - BIOLOGI">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_honey" style="display:none">
+      <input type="hidden" name="Skor_Bagian_A" id="skorAHidden" value="">
+      <input type="hidden" name="Skor_Bagian_B" id="skorBHidden" value="">
+      <input type="hidden" name="Skor_Total" id="skorTotalHidden" value="">
+      <input type="hidden" name="Predikat" id="predikatHidden" value="">
+
+      <div class="peringatan" id="peringatan"></div>
+
+      <!-- DATA PESERTA -->
+      <div class="fieldset">
+        <legend>📋 Data Peserta Didik</legend>
+        <div class="grid2">
+          <div><label>* Nama Lengkap <span class="wajib">*</span></label><input type="text" name="Nama_Lengkap" id="nama" placeholder="Nama lengkap"></div>
+          <div><label>* NIS / NISN <span class="wajib">*</span></label><input type="text" name="NIS_NISN" id="nis" placeholder="Nomor induk siswa"></div>
+          <div><label>* Kelas <span class="wajib">*</span></label>
+            <select name="Kelas" id="kelas">
+              <option value="">— Pilih Kelas —</option>
+              <option>X IPA</option><option>XI IPA</option><option>XII IPA</option>
+              <option>X IPS</option><option>XI IPS</option><option>XII IPS</option>
+            </select>
+          </div>
+          <div><label>📅 Tanggal Ujian <span class="wajib">*</span></label><input type="date" name="Tanggal_Ujian" id="tanggal"></div>
+          <div><label>Asrama / Non-Asrama</label>
+            <select name="Asrama"><option value="">— Opsional —</option><option>Asrama</option><option>Non-Asrama</option></select>
+          </div>
+          <div><label>Wali Kelas</label><input type="text" name="Wali_Kelas" placeholder="Opsional"></div>
+        </div>
+      </div>
+
+      <!-- BAGIAN A -->
+      <div class="fieldset">
+        <legend>📋 Bagian A – Pilihan Ganda (Skor 10/soal)</legend>
+        <div class="soal"><p class="tanya">1. Perbedaan mendasar antara aliran energi dan daur materi dalam ekosistem adalah...</p>
+          <label class="opsi"><input type="radio" name="pg1" value="a"> a. Energi bersiklus, materi mengalir satu arah</label>
+          <label class="opsi"><input type="radio" name="pg1" value="b"> b. Energi mengalir satu arah, materi bersiklus</label>
+          <label class="opsi"><input type="radio" name="pg1" value="c"> c. Keduanya bersiklus</label>
+          <label class="opsi"><input type="radio" name="pg1" value="d"> d. Keduanya mengalir satu arah</label></div>
+        <div class="soal"><p class="tanya">2. Tahapan daur air di mana tumbuhan melepaskan uap air melalui stomata disebut...</p>
+          <label class="opsi"><input type="radio" name="pg2" value="a"> a. Evaporasi</label>
+          <label class="opsi"><input type="radio" name="pg2" value="b"> b. Transpirasi</label>
+          <label class="opsi"><input type="radio" name="pg2" value="c"> c. Kondensasi</label>
+          <label class="opsi"><input type="radio" name="pg2" value="d"> d. Presipitasi</label></div>
+        <div class="soal"><p class="tanya">3. Bakteri yang berperan dalam fiksasi nitrogen di akar tanaman kacang-kacangan adalah...</p>
+          <label class="opsi"><input type="radio" name="pg3" value="a"> a. <em>Nitrosomonas</em></label>
+          <label class="opsi"><input type="radio" name="pg3" value="b"> b. <em>Nitrobacter</em></label>
+          <label class="opsi"><input type="radio" name="pg3" value="c"> c. <em>Rhizobium</em></label>
+          <label class="opsi"><input type="radio" name="pg3" value="d"> d. <em>Pseudomonas</em></label></div>
+        <div class="soal"><p class="tanya">4. Daur biogeokimia yang TIDAK melibatkan atmosfer adalah...</p>
+          <label class="opsi"><input type="radio" name="pg4" value="a"> a. Daur karbon</label>
+          <label class="opsi"><input type="radio" name="pg4" value="b"> b. Daur nitrogen</label>
+          <label class="opsi"><input type="radio" name="pg4" value="c"> c. Daur fosfor</label>
+          <label class="opsi"><input type="radio" name="pg4" value="d"> d. Daur sulfur</label></div>
+        <div class="soal"><p class="tanya">5. Fenomena di mana kelebihan nutrisi (nitrogen, fosfor) menyebabkan ledakan alga dan kematian ikan di danau disebut...</p>
+          <label class="opsi"><input type="radio" name="pg5" value="a"> a. Biomagnifikasi</label>
+          <label class="opsi"><input type="radio" name="pg5" value="b"> b. Eutrofikasi</label>
+          <label class="opsi"><input type="radio" name="pg5" value="c"> c. Denitrifikasi</label>
+          <label class="opsi"><input type="radio" name="pg5" value="d"> d. Asidifikasi</label></div>
+        <div class="soal"><p class="tanya">6. Kemampuan ekosistem untuk pulih kembali setelah mengalami gangguan disebut...</p>
+          <label class="opsi"><input type="radio" name="pg6" value="a"> a. Homeostasis</label>
+          <label class="opsi"><input type="radio" name="pg6" value="b"> b. Resiliensi</label>
+          <label class="opsi"><input type="radio" name="pg6" value="c"> c. Adaptasi</label>
+          <label class="opsi"><input type="radio" name="pg6" value="d"> d. Evolusi</label></div>
+        <div class="soal"><p class="tanya">7. Hujan asam disebabkan oleh gangguan pada daur...</p>
+          <label class="opsi"><input type="radio" name="pg7" value="a"> a. Karbon</label>
+          <label class="opsi"><input type="radio" name="pg7" value="b"> b. Nitrogen</label>
+          <label class="opsi"><input type="radio" name="pg7" value="c"> c. Fosfor</label>
+          <label class="opsi"><input type="radio" name="pg7" value="d"> d. Sulfur</label></div>
+        <div class="soal"><p class="tanya">8. Menurut QS. An-Nur [24]: 43, Allah menggambarkan siklus...</p>
+          <label class="opsi"><input type="radio" name="pg8" value="a"> a. Daur karbon</label>
+          <label class="opsi"><input type="radio" name="pg8" value="b"> b. Daur nitrogen</label>
+          <label class="opsi"><input type="radio" name="pg8" value="c"> c. Daur air (awan, hujan)</label>
+          <label class="opsi"><input type="radio" name="pg8" value="d"> d. Daur fosfor</label></div>
+        <div class="soal"><p class="tanya">9. Mekanisme umpan balik negatif dalam ekosistem berfungsi untuk...</p>
+          <label class="opsi"><input type="radio" name="pg9" value="a"> a. Mempercepat perubahan ekosistem</label>
+          <label class="opsi"><input type="radio" name="pg9" value="b"> b. Menstabilkan ekosistem</label>
+          <label class="opsi"><input type="radio" name="pg9" value="c"> c. Menghancurkan keseimbangan</label>
+          <label class="opsi"><input type="radio" name="pg9" value="d"> d. Meningkatkan populasi predator</label></div>
+        <div class="soal"><p class="tanya">10. QS. Al-A'raf [7]: 56 ("Dan janganlah kamu membuat kerusakan di muka bumi") selaras dengan konsep ekologi...</p>
+          <label class="opsi"><input type="radio" name="pg10" value="a"> a. Daur biogeokimia yang seimbang</label>
+          <label class="opsi"><input type="radio" name="pg10" value="b"> b. Aliran energi satu arah</label>
+          <label class="opsi"><input type="radio" name="pg10" value="c"> c. Piramida ekologi</label>
+          <label class="opsi"><input type="radio" name="pg10" value="d"> d. Simbiosis mutualisme</label></div>
+      </div>
+
+      <!-- BAGIAN B -->
+      <div class="fieldset">
+        <legend>✍️ Bagian B – Essay (Skor 20/soal)</legend>
+        <div class="soal"><p class="tanya">1. Jelaskan perbedaan mendasar antara aliran energi dan daur materi dalam ekosistem! Mengapa materi dapat bersiklus sedangkan energi tidak? Berikan contoh konkret dari daur karbon!</p>
+          <textarea name="essay1" id="e1" placeholder="Tulis jawabanmu di sini (minimal 2 kalimat)..."></textarea></div>
+        <div class="soal"><p class="tanya">2. Analisis daur nitrogen secara lengkap! Jelaskan peran bakteri <em>Rhizobium</em>, <em>Nitrosomonas</em>, <em>Nitrobacter</em>, dan <em>Pseudomonas</em> dalam daur ini! Apa yang terjadi jika daur nitrogen terganggu oleh pupuk buatan berlebihan?</p>
+          <textarea name="essay2" id="e2" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">3. Bandingkan lima daur biogeokimia utama (air, karbon, nitrogen, fosfor, sulfur) dari segi komponen utama, peran biologis, dan gangguan umum! Mengapa daur fosfor tidak melibatkan atmosfer?</p>
+          <textarea name="essay3" id="e3" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">4. Jelaskan konsep keseimbangan ekosistem (homeostasis) dan resiliensi! Berikan contoh mekanisme umpan balik negatif dalam ekosistem! Apa yang terjadi jika gangguan melampaui daya pulih ekosistem?</p>
+          <textarea name="essay4" id="e4" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">5. Kaitkan QS. An-Nur [24]: 43 dan QS. Al-A'raf [7]: 56 dengan konsep daur biogeokimia dan keseimbangan ekosistem! Tuliskan 3 aksi nyata yang dapat kamu lakukan sebagai pelajar untuk menjaga keseimbangan daur biogeokimia di lingkungan sekitarmu!</p>
+          <textarea name="essay5" id="e5" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+      </div>
+
+      <!-- HASIL -->
+      <div class="hasil" id="hasil">
+        <div class="angka" id="skorTotal">0</div>
+        <div class="rincian" id="rincian"></div>
+        <div class="predikat" id="predikat"></div>
+        <div class="feedback" id="feedback"></div>
+      </div>
+      <div class="status-kirim" id="statusKirim"></div>
+
+      <!-- TOMBOL AKSI -->
+      <div class="aksi">
+        <button type="button" class="btn btn-kirim" onclick="kirimDanLihatHasil()">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+        <button type="button" class="btn btn-hijau" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+        <button type="button" class="btn btn-hijau" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+        <button type="button" class="btn btn-kecil" style="background:#fff;border:2px solid var(--hijau-gelap);color:var(--hijau-gelap)" onclick="kirimEmailDosen()">✉️ KIRIM EMAIL DOSEN</button>
+        <button type="reset" class="btn btn-merah" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="footnav">
+    <a href="6.html">← Pertemuan 6: Rantai Makanan, Aliran Energi, dan Piramida Ekologi</a> |
+    <a href="#top">↑ Ke Atas</a> |
+    <a href="8.html">Pertemuan 8: UJIAN TENGAH SEMESTER (UTS) →</a>
+  </div>
+
+</div>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <p>© 2026 Monika Eka Putri, S.Pd. — SMA IT ABI CENTER | 📧 <a href="mailto:monikaekaputri23@gmail.com">monikaekaputri23@gmail.com</a><br>
+    Buku BIOLOGI • Bab 1 – Pertemuan 7 dari 18</p>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   UJI FORMATIF — PENILAIAN OTOMATIS + PENGIRIMAN FORMSUBMIT.CO
+   Email tujuan: monikaekaputri23@gmail.com
+   CATATAN AKTIVASI: Saat pertama kali digunakan, FormSubmit akan
+   mengirim email aktivasi ke monikaekaputri23@gmail.com. Klik
+   tombol "Activate" pada email tersebut satu kali. Setelah aktif,
+   semua hasil uji otomatis masuk sebagai email baru terformat tabel.
+   ============================================================ */
+
+const KUNCI_PG = { pg1:'b', pg2:'b', pg3:'c', pg4:'c', pg5:'b', pg6:'b', pg7:'d', pg8:'c', pg9:'b', pg10:'a' };
+
+const KATA_KUNCI = {
+  e1: ['aliran energi','daur materi','satu arah','siklus','karbon','fotosintesis','respirasi','co2','energi','matahari','panas','tidak dapat didaur ulang'],
+  e2: ['nitrogen','rhizobium','fiksasi','nitrosomonas','nitrifikasi','nitrobacter','pseudomonas','denitrifikasi','amonium','nitrat','eutrofikasi','pupuk','gangguan'],
+  e3: ['air','karbon','nitrogen','fosfor','sulfur','atmosfer','tanah','laut','peran','gangguan','fosfor','sedimen','batuan'],
+  e4: ['keseimbangan','homeostasis','resiliensi','umpan balik','negatif','stabil','gangguan','pulih','predator','mangsa','populasi','daya pulih'],
+  e5: ['an-nur','al-araf','daur biogeokimia','keseimbangan','aksi','menjaga','hemat air','kurangi emisi','daur ulang','khalifah','lestari','tadabbur','alam']
+};
+
+function hitungSkor(){
+  let benar = 0, detailPG = [];
+  for (const [q,kunci] of Object.entries(KUNCI_PG)){
+    const sel = document.querySelector(`input[name="${q}"]:checked`);
+    const jawab = sel ? sel.value : '(kosong)';
+    const ok = jawab === kunci;
+    if (ok) benar++;
+    detailPG.push(`${q.replace('pg','Soal ')}: ${ok ? '✔️ benar' : '✘ salah (kunci: '+kunci+')'}`);
+  }
+  const skorA = benar * 10;
+
+  let skorB = 0, detailEssay = [];
+  for (const [id,kw] of Object.entries(KATA_KUNCI)){
+    const teks = (document.getElementById(id).value || '').toLowerCase();
+    const cocok = kw.filter(k => teks.includes(k));
+    const s = Math.min(20, Math.round(20 * cocok.length / Math.max(kw.length,1)));
+    skorB += s;
+    detailEssay.push(`${id.toUpperCase().replace('E','Essay ')}: ${s}/20 — kata kunci terdeteksi: ${cocok.length}/${kw.length}`);
+  }
+
+  const total = Math.round((skorA + skorB) / 2);
+  let predikat;
+  if (total >= 90) predikat = 'A — Sangat Kompeten 🌟';
+  else if (total >= 80) predikat = 'B — Kompeten ✅';
+  else if (total >= 70) predikat = 'C — Cukup (perlu penguatan) 📖';
+  else predikat = 'D — Perlu Remedial 🔁';
+
+  return { skorA, skorB, total, predikat, benar, detailPG, detailEssay };
+}
+
+function validasi(){
+  const peringatan = document.getElementById('peringatan');
+  const pesan = [];
+  const nama = document.getElementById('nama').value.trim();
+  const nis = document.getElementById('nis').value.trim();
+  const kelas = document.getElementById('kelas').value;
+  const tanggal = document.getElementById('tanggal').value;
+  if (!nama) pesan.push('Nama Lengkap belum diisi.');
+  if (!nis) pesan.push('NIS/NISN belum diisi.');
+  if (!kelas) pesan.push('Kelas belum dipilih.');
+  if (!tanggal) pesan.push('Tanggal Ujian belum diisi.');
+  for (let i=1;i<=10;i++){ if(!document.querySelector(`input[name="pg${i}"]:checked`)) pesan.push(`Soal PG ${i} belum dijawab.`); }
+  for (let i=1;i<=5;i++){ if((document.getElementById('e'+i).value||'').trim().length < 15) pesan.push(`Essay ${i} belum dijawab (minimal 15 karakter).`); }
+
+  if (pesan.length){
+    peringatan.style.display = 'block';
+    peringatan.innerHTML = '⚠️ Mohon lengkapi data dan jawaban terlebih dahulu!<br>' + pesan.map(p=>'• '+p).join('<br>');
+    peringatan.scrollIntoView({behavior:'smooth', block:'center'});
+    return false;
+  }
+  peringatan.style.display = 'none';
+  return true;
+}
+
+function tampilkanHasil(h){
+  const box = document.getElementById('hasil');
+  box.style.display = 'block';
+  document.getElementById('skorTotal').textContent = h.total;
+  document.getElementById('rincian').innerHTML =
+    `Bagian A (PG): <strong>${h.benar}/10 benar → ${h.skorA}/100</strong> &nbsp;|&nbsp; Bagian B (Essay): <strong>${h.skorB}/100</strong> &nbsp;|&nbsp; Skor Total: <strong>${h.total}/100</strong>`;
+  document.getElementById('predikat').textContent = h.predikat;
+  document.getElementById('feedback').innerHTML =
+    '<strong>📌 Rincian Penilaian:</strong><br>' +
+    h.detailPG.join('<br>') + '<br><br>' + h.detailEssay.join('<br>') +
+    '<br><em>Catatan: skor essay berbasis kata kunci; guru akan memverifikasi ulang jawaban Anda.</em>';
+  box.scrollIntoView({behavior:'smooth', block:'center'});
+}
+
+function siapkanDataTersembunyi(h){
+  document.getElementById('skorAHidden').value = h.skorA;
+  document.getElementById('skorBHidden').value = h.skorB;
+  document.getElementById('skorTotalHidden').value = h.total;
+  document.getElementById('predikatHidden').value = h.predikat;
+  document.getElementById('subjekEmail').value =
+    `Hasil Uji Formatif 7 — ${document.getElementById('nama').value} (${document.getElementById('kelas').value}) — Skor ${h.total}/100`;
+}
+
+function status(msg, ok){
+  const s = document.getElementById('statusKirim');
+  s.style.display = 'block';
+  s.className = 'status-kirim ' + (ok ? 'sukses' : 'gagal');
+  s.innerHTML = msg;
+}
+
+async function kirimDanLihatHasil(){
+  if (!validasi()) return;
+  const h = hitungSkor();
+  tampilkanHasil(h);
+  siapkanDataTersembunyi(h);
+
+  const form = document.getElementById('formUji');
+  const fd = new FormData(form);
+  status('⏳ Mengirim jawaban ke email guru…', true);
+  try {
+    const res = await fetch('https://formsubmit.co/ajax/monikaekaputri23@gmail.com', {
+      method: 'POST', body: fd
+    });
+    const data = await res.json();
+    if (data.success === 'true' || data.success === true) {
+      status('✅ Jawaban berhasil dikirim ke <strong>monikaekaputri23@gmail.com</strong>. Skor Anda telah tersimpan di atas.', true);
+    } else {
+      throw new Error(data.message || 'Gagal');
+    }
+  } catch (err) {
+    status('⚠️ Pengiriman otomatis gagal ('+err.message+'). Skor tetap tampil di layar. Silakan gunakan tombol <strong>KIRIM EMAIL DOSEN</strong> sebagai alternatif.', false);
+  }
+}
+
+function kirimEmailDosen(){
+  if (!validasi()) return;
+  const h = hitungSkor();
+  tampilkanHasil(h);
+  siapkanDataTersembunyi(h);
+  document.getElementById('formUji').submit();
+}
+
+function unduhPDF(){
+  if (!validasi()) return;
+  const h = hitungSkor(); tampilkanHasil(h);
+  setTimeout(() => window.print(), 300);
+}
+
+function unduhSkor(){
+  if (!validasi()) return;
+  const h = hitungSkor(); tampilkanHasil(h);
+  const w = window.open('', '_blank');
+  w.document.write(`<!DOCTYPE html><html><head><title>Skor Uji Formatif 7</title>
+    <style>body{font-family:Segoe UI,Arial;padding:40px;color:#1f2937}
+    .box{border:2px solid #16a34a;border-radius:12px;padding:28px;max-width:640px;margin:auto}
+    h1{color:#14532d;font-size:1.3rem} .skor{font-size:2.6rem;font-weight:800;color:#14532d}
+    table{width:100%;border-collapse:collapse;margin-top:14px} td,th{border:1px solid #d1d5db;padding:8px;font-size:.9rem;text-align:left}</style>
+    </head><body><div class="box">
+    <h1>📊 Skor Uji Formatif — Pertemuan 7: Daur Biogeokimia dan Keseimbangan Ekosistem</h1>
+    <p>Buku BIOLOGI — Monika Eka Putri, S.Pd. | SMA IT ABI CENTER</p>
+    <table>
+      <tr><th>Nama</th><td>${document.getElementById('nama').value}</td></tr>
+      <tr><th>NIS/NISN</th><td>${document.getElementById('nis').value}</td></tr>
+      <tr><th>Kelas</th><td>${document.getElementById('kelas').value}</td></tr>
+      <tr><th>Tanggal</th><td>${document.getElementById('tanggal').value}</td></tr>
+      <tr><th>Bagian A (PG)</th><td>${h.skorA}/100</td></tr>
+      <tr><th>Bagian B (Essay)</th><td>${h.skorB}/100</td></tr>
+      <tr><th>Skor Total</th><td class="skor">${h.total}/100</td></tr>
+      <tr><th>Predikat</th><td>${h.predikat}</td></tr>
+    </table>
+    <p style="margin-top:18px;font-size:.8rem;color:#6b7280">Dokumen ini dihasilkan otomatis oleh sistem uji formatif e-book BIOLOGI. Simpan sebagai PDF melalui menu cetak browser (Ctrl/Cmd + P).</p>
+    </div><script>window.print()</script></body></html>`);
+  w.document.close();
+}
+
+function mulaiUlang(){
+  document.getElementById('hasil').style.display = 'none';
+  document.getElementById('statusKirim').style.display = 'none';
+  document.getElementById('peringatan').style.display = 'none';
+  document.querySelectorAll('.opsi.terpilih').forEach(o=>o.classList.remove('terpilih'));
+}
+
+document.querySelectorAll('.opsi input[type=radio]').forEach(r=>{
+  r.addEventListener('change', ()=>{
+    r.closest('.soal').querySelectorAll('.opsi').forEach(o=>o.classList.remove('terpilih'));
+    r.closest('.opsi').classList.add('terpilih');
+  });
+});
+</script>
+
+</body>
+</html>

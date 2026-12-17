@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 6: Rantai Makanan, Jaring-Jaring Makanan, Tingkat Trofik, Aliran Energi, dan Piramida Ekologi — BIOLOGI</title>
+<meta name="description" content="Materi Pertemuan 6 Buku BIOLOGI: Rantai makanan, jaring-jaring makanan, tingkat trofik, aliran energi (Hukum 10% Lindeman), piramida ekologi, biomagnifikasi, serta uji formatif interaktif.">
+<style>
+  :root{
+    --hijau-gelap:#14532d; --hijau:#16a34a; --hijau-muda:#dcfce7; --krem:#f0fdf4;
+    --teks:#1f2937; --abu:#6b7280; --biru:#e0f2fe; --biru-tks:#075985;
+    --ungu:#f3e8ff; --ungu-tks:#6b21a8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}
+  html{scroll-behavior:smooth}
+  body{color:var(--teks);background:var(--krem);line-height:1.7}
+  a{text-decoration:none}
+  .container{width:min(980px,94%);margin:0 auto}
+
+  nav{position:sticky;top:0;z-index:50;background:rgba(20,83,45,.97);backdrop-filter:blur(6px)}
+  nav .container{display:flex;justify-content:space-between;align-items:center;padding:13px 0;flex-wrap:wrap;gap:8px}
+  .logo{color:#fff;font-weight:800;font-size:1.05rem}
+  .logo span{color:#86efac}
+  nav ul{display:flex;gap:18px;list-style:none;flex-wrap:wrap}
+  nav ul a{color:#d1fae5;font-size:.88rem;font-weight:600;transition:.2s}
+  nav ul a:hover{color:#fff}
+
+  header.bab{background:linear-gradient(135deg,#14532d,#166534 60%,#15803d);color:#fff;padding:64px 0 56px;text-align:center}
+  header.bab .label{display:inline-block;background:rgba(134,239,172,.2);border:1px solid rgba(134,239,172,.6);color:#bbf7d0;padding:5px 18px;border-radius:999px;font-weight:700;font-size:.85rem;margin-bottom:16px}
+  header.bab h1{font-size:clamp(1.6rem,4vw,2.5rem);margin-bottom:12px;line-height:1.25}
+  header.bab p{color:#dcfce7;max-width:680px;margin:0 auto 26px}
+  .btn{display:inline-block;padding:12px 24px;border-radius:10px;font-weight:700;transition:.25s;margin:5px}
+  .btn-primary{background:#86efac;color:#14532d}
+  .btn-primary:hover{background:#bbf7d0;transform:translateY(-2px)}
+  .btn-outline{border:2px solid #86efac;color:#86efac}
+  .btn-outline:hover{background:#86efac;color:#14532d}
+  .btn-kecil{padding:9px 18px;font-size:.85rem}
+
+  main{padding:48px 0}
+  .section{background:#fff;border-radius:14px;padding:34px;margin-bottom:30px;box-shadow:0 6px 20px rgba(20,83,45,.07)}
+  .section h2{color:var(--hijau-gelap);font-size:1.5rem;margin-bottom:16px;padding-bottom:10px;border-bottom:3px solid var(--hijau)}
+  .section h3{color:var(--hijau);font-size:1.15rem;margin:22px 0 10px}
+  .section h4{color:var(--hijau-gelap);font-size:1.02rem;margin:18px 0 8px}
+  .section p{margin-bottom:12px;text-align:justify}
+  .section ul,.section ol{margin:0 0 14px 26px}
+  .section li{margin-bottom:6px}
+  .section strong{color:var(--hijau-gelap)}
+
+  .box{border-radius:12px;padding:20px 22px;margin:18px 0;border-left:6px solid}
+  .box .judul{font-weight:800;margin-bottom:8px}
+  .box-konsep{background:var(--hijau-muda);border-color:var(--hijau)}
+  .box-kasus{background:var(--biru);border-color:var(--biru-tks)}
+  .box-kasus .judul{color:var(--biru-tks)}
+  .box-refleksi{background:var(--ungu);border-color:var(--ungu-tks)}
+  .box-refleksi .judul{color:var(--ungu-tks)}
+  .box-dalil{background:#ecfdf5;border:1px solid #059669;border-left:6px solid #059669}
+  .box-dalil .judul{color:#047857}
+  .box-dalil .arab{font-size:1.35rem;text-align:right;direction:rtl;font-family:'Traditional Arabic','Scheherazade New',serif;line-height:2;margin:8px 0;color:#065f46}
+  .box-dalil .terjemah{font-style:italic;color:#374151}
+  .box-dalil .sumber{font-size:.85rem;color:var(--abu);margin-top:6px}
+  .box-tips{background:#fefce8;border-color:#eab308}
+  .box-tips .judul{color:#a16207}
+  .box-waspada{background:#fef2f2;border-color:#dc2626}
+  .box-waspada .judul{color:#b91c1c}
+  .box-video{background:#111827;color:#e5e7eb;text-align:center;padding:26px}
+  .box-video .judul{color:#fbbf24}
+  .box-video small{color:#9ca3af}
+
+  .tabel-wrap{overflow-x:auto;margin:16px 0}
+  table{width:100%;border-collapse:collapse;font-size:.92rem;background:#fff}
+  th{background:var(--hijau-gelap);color:#fff;padding:11px 12px;text-align:left}
+  td{padding:10px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top}
+  tr:nth-child(even) td{background:#f8fafc}
+  table.kunci td:first-child{font-weight:700;color:var(--hijau-gelap)}
+
+  .uji{background:#fff;border-radius:14px;padding:34px;box-shadow:0 6px 20px rgba(20,83,45,.1);border-top:6px solid var(--hijau-gelap)}
+  .uji h2{color:var(--hijau-gelap);text-align:center;font-size:1.5rem;margin-bottom:6px}
+  .uji .sub{text-align:center;color:var(--abu);font-size:.9rem;margin-bottom:22px}
+  .fieldset{border:2px solid var(--hijau-muda);border-radius:12px;padding:20px;margin-bottom:22px}
+  .fieldset legend{font-weight:800;color:var(--hijau-gelap);padding:0 10px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font-weight:600;font-size:.9rem;margin-bottom:5px;color:#374151}
+  input[type=text],input[type=date],select,textarea{width:100%;padding:11px 13px;border:1.5px solid #d1d5db;border-radius:8px;font-size:.95rem;font-family:inherit;background:#fff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--hijau);box-shadow:0 0 0 3px rgba(22,163,74,.15)}
+  textarea{min-height:90px;resize:vertical}
+  .soal{margin-bottom:20px;padding-bottom:14px;border-bottom:1px dashed #e5e7eb}
+  .soal p.tanya{font-weight:600;margin-bottom:10px}
+  .opsi{display:block;margin-bottom:7px;padding:9px 13px;border:1.5px solid #e5e7eb;border-radius:8px;cursor:pointer;transition:.15s;font-size:.93rem}
+  .opsi:hover{border-color:var(--hijau);background:var(--krem)}
+  .opsi input{margin-right:10px;accent-color:var(--hijau)}
+  .opsi.terpilih{border-color:var(--hijau);background:var(--hijau-muda)}
+  .wajib{color:#dc2626}
+  .peringatan{display:none;background:#fef2f2;border:1.5px solid #fca5a5;color:#b91c1c;padding:14px 18px;border-radius:10px;margin-bottom:18px;font-weight:600}
+  .hasil{display:none;background:var(--hijau-muda);border:2px solid var(--hijau);border-radius:12px;padding:24px;margin:20px 0;text-align:center}
+  .hasil .angka{font-size:3rem;font-weight:800;color:var(--hijau-gelap)}
+  .hasil .rincian{color:#374151;margin:8px 0}
+  .hasil .predikat{display:inline-block;background:var(--hijau-gelap);color:#fff;padding:6px 20px;border-radius:999px;font-weight:700;margin-top:8px}
+  .hasil .feedback{text-align:left;margin-top:16px;font-size:.9rem;background:#fff;border-radius:10px;padding:16px}
+  .aksi{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
+  .aksi .btn{margin:0;font-size:.9rem}
+  .btn-kirim{background:var(--hijau-gelap);color:#fff}
+  .btn-kirim:hover{background:#166534}
+  .btn-hijau{background:var(--hijau);color:#fff}
+  .btn-hijau:hover{background:#15803d}
+  .btn-merah{background:#fff;border:2px solid #dc2626;color:#dc2626}
+  .btn-merah:hover{background:#dc2626;color:#fff}
+  .status-kirim{display:none;margin-top:14px;padding:12px 16px;border-radius:10px;font-weight:600;text-align:center}
+  .sukses{background:#dcfce7;color:#166534;border:1.5px solid #86efac}
+  .gagal{background:#fef2f2;color:#b91c1c;border:1.5px solid #fca5a5}
+
+  .footnav{text-align:center;margin:34px 0;font-size:.95rem}
+  .footnav a{color:var(--hijau-gelap);font-weight:700}
+  .footnav a:hover{text-decoration:underline}
+
+  footer.site{background:#0f2e1c;color:#9ca3af;text-align:center;padding:28px 0;font-size:.85rem}
+  footer.site a{color:#86efac}
+
+  @media(max-width:700px){.grid2{grid-template-columns:1fr}}
+  @media print{
+    nav,.btn,header.bab .aksi-top,.footnav,.aksi,.status-kirim,.peringatan{display:none!important}
+    .section,.uji{box-shadow:none;border:1px solid #ddd}
+    body{background:#fff}
+  }
+</style>
+</head>
+<body id="top">
+
+<nav>
+  <div class="container">
+    <div class="logo">🌿 BIOLOGI <span>— SMA IT ABI CENTER</span></div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+      <li><a href="respon-pembaca.html" target="_blank">Respon Pembaca</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="bab">
+  <div class="container">
+    <span class="label">📘 BAB 1 • Pertemuan 6 dari 18</span>
+    <h1>Rantai Makanan, Jaring-Jaring Makanan, Tingkat Trofik, Aliran Energi, dan Piramida Ekologi</h1>
+    <p>Menelusuri bagaimana energi mengalir dari matahari melalui produsen ke konsumen, memahami rantai dan jaring-jaring makanan, tingkat trofik, Hukum 10% Lindeman, berbagai jenis piramida ekologi, serta fenomena biomagnifikasi — dilengkapi perspektif Al-Qur'an tentang aliran rezeki dan keseimbangan alam.</p>
+    <div class="aksi-top">
+      <a class="btn btn-outline btn-kecil" href="5.html">← Pertemuan 5</a>
+      <a class="btn btn-primary btn-kecil" href="#sub1">📖 Mulai Membaca</a>
+      <a class="btn btn-outline btn-kecil" href="7.html">Pertemuan 7 →</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="container">
+
+  <!-- PENDAHULUAN -->
+  <div class="section">
+    <h2>Pendahuluan</h2>
+    <p>Pada Pertemuan 1–5, kita telah memahami ekosistem, komponen biotik-abiotik, hierarki kehidupan, dan berbagai interaksi antarorganisme (simbiosis, predasi, kompetisi). Namun, semua interaksi itu tidak akan berarti tanpa satu hal yang menggerakkannya: <strong>energi</strong>. Energi adalah "bahan bakar" yang membuat ekosistem hidup, bergerak, dan berfungsi.</p>
+    <p>Di alam, energi tidak diciptakan dan tidak dimusnahkan, tetapi <strong>mengalir</strong> dari satu organisme ke organisme lain melalui proses makan dan dimakan. Aliran ini membentuk <strong>rantai makanan</strong>, yang saling berkaitan menjadi <strong>jaring-jaring makanan</strong>. Setiap posisi dalam rantai makanan disebut <strong>tingkat trofik</strong>. Namun, aliran energi ini tidak efisien — hanya sekitar 10% energi yang diteruskan ke tingkat trofik berikutnya, sementara 90% hilang sebagai panas (Hukum 10% Lindeman).</p>
+    <p>Konsep aliran energi ini divisualisasikan melalui <strong>piramida ekologi</strong> (piramida jumlah, biomassa, dan energi). Pemahaman tentang aliran energi juga menjelaskan fenomena berbahaya seperti <strong>biomagnifikasi</strong> — penumpukan racun pada predator puncak, yang menjadi peringatan keras bagi manusia tentang dampak pencemaran lingkungan.</p>
+    <p>Pertemuan ini menjadi jembatan krusial antara interaksi organisme (Pertemuan 4–5) dengan daur materi (Pertemuan 7). Jika energi <em>mengalir satu arah</em>, maka materi <em>bersiklus</em> — perbedaan fundamental yang akan kita pelajari lebih lanjut.</p>
+
+    <div class="box box-video">
+      <div class="judul">🎬 Video: Aliran Energi dalam Ekosistem — Dari Matahari ke Predator Puncak</div>
+      <p>Saksikan bagaimana energi matahari diubah oleh produsen dan mengalir melalui rantai makanan hingga ke dekomposer.</p>
+      <small>Sumber: Youtube / Kanal Pendidikan Biologi</small>
+    </div>
+
+    <div class="box box-konsep">
+      <div class="judul">🔑 Konsep Kunci</div>
+      <p><strong>Rantai Makanan:</strong> urutan perpindahan energi dari satu organisme ke organisme lain melalui proses makan dan dimakan.</p>
+      <p><strong>Jaring-Jaring Makanan:</strong> kumpulan rantai makanan yang saling berkaitan dalam suatu ekosistem.</p>
+      <p><strong>Tingkat Trofik:</strong> posisi organisme dalam rantai makanan berdasarkan sumber energinya (Trofik I = produsen, Trofik II = konsumen I, dst.).</p>
+      <p><strong>Aliran Energi:</strong> perpindahan energi satu arah dari matahari → produsen → konsumen → dekomposer → panas.</p>
+      <p><strong>Hukum 10% (Lindeman):</strong> hanya ~10% energi yang diteruskan ke tingkat trofik berikutnya; 90% hilang melalui respirasi, aktivitas, dan panas.</p>
+      <p><strong>Piramida Ekologi:</strong> visualisasi grafis dari jumlah, biomassa, atau energi pada setiap tingkat trofik.</p>
+      <p><strong>Biomagnifikasi:</strong> peningkatan konsentrasi zat berbahaya (seperti DDT, merkuri) pada organisme di tingkat trofik yang lebih tinggi.</p>
+    </div>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 1: Tragedi DDT dan Elang Botak</div>
+      <p>Pada 1950–1960-an, pestisida DDT disemprotkan secara massal untuk membunuh nyamuk. DDT masuk ke perairan → diserap fitoplankton → dimakan zooplankton → dimakan ikan kecil → dimakan ikan besar → dimakan elang botak. Karena DDT tidak dapat diuraikan tubuh (<em>non-biodegradable</em>), konsentrasinya meningkat di setiap tingkat trofik. Di elang botak (predator puncak), konsentrasi DDT mencapai <strong>10 juta kali</strong> lebih tinggi daripada di air. Akibatnya, cangkang telur elang menjadi tipis dan pecah sebelum menetas → populasi elang botak nyaris punah.</p>
+      <p><strong>Pembelajaran:</strong> inilah <strong>biomagnifikasi</strong>. Racun yang tampak "aman" di tingkat rendah menjadi mematikan di puncak rantai makanan. Fenomena ini menjadi alasan DDT dilarang global (Konvensi Stockholm, 2001).</p>
+    </div>
+
+    <div class="box box-refleksi">
+      <div class="judul">💭 Refleksi & Tadabbur: Derajat dan Rezeki dalam Ekosistem</div>
+      <p>Allah menciptakan makhluk-Nya dengan derajat dan rezeki yang berbeda-beda, termasuk dalam ekosistem. Dalam QS. Al-An'am [6]: 165, Allah berfirman: <em>"Dia-lah yang menjadikan kamu khalifah di bumi dan Dia yang meninggikan sebagian kamu atas sebagian (yang lain) beberapa derajat..."</em> Tingkat trofik dalam ekosistem adalah manifestasi dari "derajat" ekologis ini — produsen di dasar, predator puncak di atas. Namun, setiap tingkat memiliki rezeki yang dijamin Allah (QS. Hud [11]: 6). Memahami aliran energi adalah bentuk syukur atas sistem rezeki yang Allah rancang dengan sempurna.</p>
+    </div>
+  </div>
+
+  <!-- 1.1 -->
+  <div class="section" id="sub1">
+    <h2>1.1 Landasan Teoretis: Sejarah Konsep Aliran Energi</h2>
+
+    <h3>1.1.1 Sejarah Konsep Rantai Makanan dan Tingkat Trofik</h3>
+    <ul>
+      <li><strong>Al-Jahiz (Abad ke-9):</strong> ilmuwan Muslim dari Basrah yang pertama kali mendeskripsikan konsep rantai makanan dalam kitab <em>Kitab al-Hayawan</em> (Buku Hewan), menjelaskan bagaimana hewan saling memakan dan bergantung pada lingkungan.</li>
+      <li><strong>Charles Elton (1927):</strong> memperkenalkan konsep <em>food chain</em> (rantai makanan) dan <em>pyramid of numbers</em> (piramida jumlah) dalam bukunya <em>Animal Ecology</em>.</li>
+      <li><strong>Raymond Lindeman (1942):</strong> mempublikasikan paper legendaris "The Trophic-Dynamic Aspect of Ecology" yang merumuskan <strong>Hukum 10%</strong> dan konsep tingkat trofik secara kuantitatif.</li>
+      <li><strong>Eugene Odum (1950-an):</strong> menyempurnakan konsep aliran energi dan piramida ekologi dalam ekologi modern.</li>
+    </ul>
+
+    <h3>1.1.2 Mengapa Aliran Energi Penting?</h3>
+    <p>Aliran energi adalah <strong>"denyut nadi" ekosistem</strong>. Tanpa aliran energi:</p>
+    <ul>
+      <li>Produsen tidak dapat berfotosintesis.</li>
+      <li>Konsumen kelaparan dan mati.</li>
+      <li>Dekomposer kehabisan bahan organik untuk diuraikan.</li>
+      <li>Ekosistem runtuh sepenuhnya.</li>
+    </ul>
+    <p>Berbeda dengan <strong>materi</strong> yang bersiklus (daur biogeokimia — Pertemuan 7), <strong>energi mengalir satu arah</strong> dan akhirnya hilang sebagai panas. Inilah mengapa ekosistem membutuhkan suplai energi matahari secara terus-menerus.</p>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 1 — Tanda Kekuasaan Allah dalam Aliran Energi</div>
+      <div class="arab">إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ وَالْفُلْكِ الَّتِي تَجْرِي فِي الْبَحْرِ بِمَا يَنْفَعُ النَّاسَ وَمَا أَنْزَلَ اللَّهُ مِنَ السَّمَاءِ مِنْ مَاءٍ فَأَحْيَا بِهِ الْأَرْضَ بَعْدَ مَوْتِهَا</div>
+      <p class="terjemah">"Sesungguhnya dalam penciptaan langit dan bumi, silih bergantinya malam dan siang, bahtera yang berlayar di laut membawa apa yang berguna bagi manusia, dan apa yang Allah turunkan dari langit berupa air, lalu dengan air itu Dia menghidupkan bumi sesudah mati (kering)-nya..." (QS. Al-Baqarah [2]: 164)</p>
+      <p class="sumber">Ayat ini merangkum aliran energi: matahari (siang-malam) → air hujan → menghidupkan bumi (produsen) → membawa apa yang berguna bagi manusia (konsumen). Ini adalah deskripsi puitis tentang rantai makanan dan aliran energi.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 2 — Rezeki yang Mengalir dari Alam</div>
+      <div class="arab">وَإِنَّ لَكُمْ فِي الْأَنْعَامِ لَعِبْرَةً ۖ نُسْقِيكُمْ مِمَّا فِي بُطُونِهِ مِنْ بَيْنِ فَرْثٍ وَدَمٍ لَبَنًا خَالِصًا سَائِغًا لِلشَّارِبِينَ</div>
+      <p class="terjemah">"Dan sesungguhnya pada binatang ternak itu benar-benar terdapat pelajaran bagi kamu. Kami memberimu minum dari pada apa yang berada dalam perutnya (berupa) susu yang bersih antara tahi dan darah, yang mudah ditelan bagi orang-orang yang meminumnya." (QS. An-Nahl [16]: 66)</p>
+      <p class="sumber">Ayat ini menggambarkan aliran energi secara konkret: rumput (produsen) → dimakan sapi (konsumen I) → diubah menjadi susu (energi kimia) → diminum manusia (konsumen II). Energi matahari akhirnya sampai ke manusia melalui rantai makanan ini.</p>
+    </div>
+  </div>
+
+  <!-- 1.2 -->
+  <div class="section">
+    <h2>1.2 Rantai Makanan dan Jaring-Jaring Makanan</h2>
+
+    <h3>1.2.1 Rantai Makanan (Food Chain)</h3>
+    <p><strong>Rantai makanan</strong> adalah urutan linier perpindahan energi dari satu organisme ke organisme lain melalui proses makan dan dimakan. Ada dua tipe utama rantai makanan:</p>
+    <ul>
+      <li><strong>Rantai Makanan Perumput (Grazing):</strong> dimulai dari produsen (tumbuhan hijau). Contoh: Padi → Tikus → Ular → Elang.</li>
+      <li><strong>Rantai Makanan Detritus:</strong> dimulai dari bahan organik mati (detritus). Contoh: Serasah daun → Cacing tanah → Ayam → Manusia.</li>
+    </ul>
+
+    <h3>1.2.2 Jaring-Jaring Makanan (Food Web)</h3>
+    <p>Di alam nyata, organisme jarang hanya memakan satu jenis makanan. Seekor tikus tidak hanya makan padi, tetapi juga biji-bijian lain, serangga, bahkan buah. Ular tidak hanya makan tikus, tetapi juga katak dan burung kecil. Kumpulan rantai makanan yang saling berkaitan dan tumpang tindih ini disebut <strong>jaring-jaring makanan</strong>.</p>
+    <p>Jaring-jaring makanan menunjukkan <strong>kompleksitas ekosistem</strong>. Semakin kompleks jaring-jaring makanan, semakin <strong>stabil</strong> ekosistem tersebut — karena jika satu spesies hilang, predator masih memiliki alternatif makanan lain.</p>
+
+    <div class="tabel-wrap">
+      <table class="kunci">
+        <tr><th>Aspek</th><th>Rantai Makanan</th><th>Jaring-Jaring Makanan</th></tr>
+        <tr><td>Definisi</td><td>Urutan linier makan dan dimakan</td><td>Kumpulan rantai makanan yang saling berkaitan</td></tr>
+        <tr><td>Bentuk</td><td>Garis lurus (A → B → C → D)</td><td>Jaring kompleks dengan banyak cabang</td></tr>
+        <tr><td>Kompleksitas</td><td>Sederhana, jarang terjadi di alam</td><td>Kompleks, mencerminkan kondisi alam nyata</td></tr>
+        <tr><td>Stabilitas</td><td>Rentan terhadap gangguan</td><td>Lebih stabil terhadap perubahan</td></tr>
+        <tr><td>Contoh</td><td>Padi → Tikus → Ular → Elang</td><td>Padi dimakan tikus, burung, belalang; tikus dimakan ular, elang, kucing</td></tr>
+      </table>
+    </div>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 2: Rantai Makanan di Sawah Indonesia</div>
+      <p>Di sawah petani di Jawa: Padi (produsen) → Belalang (konsumen I) → Katak (konsumen II) → Ular (konsumen III) → Elang (konsumen IV). Namun, ini bukan satu-satunya rantai. Padi juga dimakan tikus; tikus dimakan ular dan elang; belalang juga dimakan burung pipit; burung pipit dimakan elang. Semua ini membentuk <strong>jaring-jaring makanan sawah</strong>. Ketika petani menyemprot pestisida dan membunuh belalang, katak kehilangan makanan → populasi katak turun → ular kelaparan → populasi tikus meledak karena tidak ada predator → gagal panen. Inilah mengapa memahami jaring-jaring makanan penting untuk pertanian berkelanjutan.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 3 — Setiap Makhluk adalah "Umat" dalam Jaring Kehidupan</div>
+      <div class="arab">وَمَا مِنْ دَابَّةٍ فِي الْأَرْضِ وَلَا طَائِرٍ يَطِيرُ بِجَنَاحَيْهِ إِلَّا أُمَمٌ أَمْثَالُكُمْ</div>
+      <p class="terjemah">"Dan tidak ada suatu binatang melata pun di bumi melainkan Allah-lah yang memberi rezekinya, dan burung-burung yang terbang dengan sayapnya, melainkan mereka adalah umat-umat (komunitas) seperti kamu." (QS. Al-An'am [6]: 38)</p>
+      <p class="sumber">Kata <em>umam</em> (umat-umat) menunjukkan bahwa setiap spesies memiliki peran dalam jaring-jaring makanan. Menghilangkan satu "umat" berarti merobek satu bagian jaring — dan dampaknya merambat ke seluruh ekosistem.</p>
+    </div>
+  </div>
+
+  <!-- 1.3 -->
+  <div class="section">
+    <h2>1.3 Tingkat Trofik</h2>
+    <p><strong>Tingkat trofik</strong> adalah posisi organisme dalam rantai makanan berdasarkan sumber energinya. Setiap langkah dalam rantai makanan merupakan satu tingkat trofik.</p>
+
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Tingkat Trofik</th><th>Sumber Energi</th><th>Contoh Organisme</th><th>Peran Ekologis</th></tr>
+        <tr><td><strong>Trofik I</strong> (Produsen)</td><td>Matahari (fotosintesis) atau reaksi kimia (kemosintesis)</td><td>Padi, pohon, fitoplankton, ganggang</td><td>Mengubah energi matahari menjadi energi kimia (makanan)</td></tr>
+        <tr><td><strong>Trofik II</strong> (Konsumen I / Herbivora)</td><td>Memakan produsen</td><td>Tikus, belalang, zooplankton, sapi, ulat</td><td>Transfer energi dari produsen ke konsumen tingkat tinggi</td></tr>
+        <tr><td><strong>Trofik III</strong> (Konsumen II / Karnivora Kecil)</td><td>Memakan konsumen I</td><td>Katak, burung pipit, ikan kecil, ayam</td><td>Mengendalikan populasi herbivora</td></tr>
+        <tr><td><strong>Trofik IV</strong> (Konsumen III / Karnivora Besar)</td><td>Memakan konsumen II</td><td>Ular, ikan besar, kucing hutan</td><td>Predator menengah</td></tr>
+        <tr><td><strong>Trofik V</strong> (Konsumen Puncak / Apex Predator)</td><td>Memakan konsumen III</td><td>Elang, harimau, hiu putih, singa</td><td>Regulator ekosistem, tidak memiliki predator alami</td></tr>
+        <tr><td><strong>Dekomposer</strong> (Pengurai)</td><td>Semua tingkat trofik (bahan organik mati)</td><td>Jamur, bakteri, cacing tanah</td><td>Menguraikan materi, mengembalikan hara ke tanah</td></tr>
+      </table>
+    </div>
+
+    <p><strong>Catatan penting:</strong> Dekomposer tidak dimasukkan ke dalam tingkat trofik linier karena mereka mengurai materi dari <em>semua</em> tingkat trofik. Mereka adalah "ujung" sekaligus "awal" dari daur materi.</p>
+
+    <div class="box box-tips">
+      <div class="judul">💡 Cara Menentukan Tingkat Trofik</div>
+      <ul>
+        <li>Hitung dari <strong>produsen</strong> sebagai Trofik I.</li>
+        <li>Setiap panah (→) dalam rantai makanan menambahkan satu tingkat trofik.</li>
+        <li>Contoh: Padi (I) → Tikus (II) → Ular (III) → Elang (IV). Elang berada di Trofik IV.</li>
+        <li>Organisme omnivora (seperti manusia) dapat menempati <strong>beberapa tingkat trofik</strong> sekaligus tergantung makanannya.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 1.4 -->
+  <div class="section">
+    <h2>1.4 Aliran Energi dan Hukum 10% Lindeman</h2>
+
+    <h3>1.4.1 Karakteristik Aliran Energi</h3>
+    <p>Aliran energi dalam ekosistem memiliki tiga karakteristik utama:</p>
+    <ol>
+      <li><strong>Bersumber dari matahari:</strong> 99% energi ekosistem berasal dari fotosintesis (1% dari kemosintesis di ventilasi hidrotermal).</li>
+      <li><strong>Mengalir satu arah (unidirectional):</strong> Matahari → Produsen → Konsumen → Panas. Energi tidak dapat didaur ulang.</li>
+      <li><strong>Berkurang di setiap tingkat trofik:</strong> Hanya ~10% energi yang diteruskan; 90% hilang.</li>
+    </ol>
+
+    <h3>1.4.2 Hukum 10% Lindeman (1942)</h3>
+    <p>Raymond Lindeman merumuskan: <strong>hanya sekitar 10% energi dari satu tingkat trofik yang diteruskan ke tingkat trofik berikutnya</strong>. Sisanya (90%) hilang karena:</p>
+    <ul>
+      <li><strong>Respirasi:</strong> organisme menggunakan energi untuk bernapas, bergerak, dan metabolisme (dilepas sebagai panas).</li>
+      <li><strong>Ekskresi:</strong> energi dalam feses dan urine yang tidak tercerna.</li>
+      <li><strong>Bagian yang tidak dimakan:</strong> akar, tulang, bulu, kulit yang tidak dikonsumsi predator.</li>
+    </ul>
+
+    <div class="box box-konsep">
+      <div class="judul">📊 Ilustrasi Hukum 10%</div>
+      <p>Jika produsen (padi) menangkap <strong>10.000 kkal</strong> energi matahari:</p>
+      <ul>
+        <li>Konsumen I (tikus) hanya mendapat <strong>1.000 kkal</strong> (10%).</li>
+        <li>Konsumen II (ular) hanya mendapat <strong>100 kkal</strong> (10% dari 1.000).</li>
+        <li>Konsumen III (elang) hanya mendapat <strong>10 kkal</strong> (10% dari 100).</li>
+      </ul>
+      <p>Inilah mengapa rantai makanan <strong>jarang melebihi 4–5 tingkat trofik</strong> — energi di tingkat puncak sudah terlalu sedikit untuk mendukung populasi besar.</p>
+    </div>
+
+    <h3>1.4.3 Implikasi Ekologis Hukum 10%</h3>
+    <ul>
+      <li><strong>Mengapa produsen paling melimpah?</strong> Karena mereka memiliki energi paling banyak.</li>
+      <li><strong>Mengapa predator puncak langka?</strong> Karena energi di tingkat mereka sangat terbatas. Seekor harimau membutuhkan wilayah berburu ratusan kilometer persegi.</li>
+      <li><strong>Mengapa vegetarian lebih "efisien" secara energi?</strong> Memakan tumbuhan (Trofik II) lebih efisien daripada memakan daging (Trofik III atau IV) karena lebih sedikit energi yang hilang.</li>
+    </ul>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 4 — Larangan Berlebih-lebihan (Israf)</div>
+      <div class="arab">يَا بَنِي آدَمَ خُذُوا زِينَتَكُمْ عِنْدَ كُلِّ مَسْجِدٍ وَكُلُوا وَاشْرَبُوا وَلَا تُسْرِفُوا ۚ إِنَّهُ لَا يُحِبُّ الْمُسْرِفِينَ</div>
+      <p class="terjemah">"Hai anak Adam, pakailah pakaianmu yang indah di setiap (memasuki) mesjid, makan dan minumlah, dan janganlah berlebih-lebihan. Sesungguhnya Allah tidak menyukai orang-orang yang berlebih-lebihan." (QS. Al-A'raf [7]: 31)</p>
+      <p class="sumber">Hukum 10% mengajarkan bahwa energi di alam <strong>terbatas</strong>. Memakan daging (tingkat trofik tinggi) membutuhkan 10x lebih banyak sumber daya daripada memakan tumbuhan. Israf (berlebih-lebihan) dalam konsumsi, terutama daging, tidak hanya boros secara energi, tetapi juga membebani ekosistem. Islam mengajarkan keseimbangan dalam konsumsi.</p>
+    </div>
+  </div>
+
+  <!-- 1.5 -->
+  <div class="section">
+    <h2>1.5 Piramida Ekologi</h2>
+    <p><strong>Piramida ekologi</strong> adalah representasi grafis dari struktur trofik suatu ekosistem. Ada tiga jenis piramida ekologi:</p>
+
+    <h3>1.5.1 Piramida Jumlah</h3>
+    <p>Menggambarkan <strong>jumlah individu</strong> pada setiap tingkat trofik. Umumnya berbentuk tegak (produsen paling banyak), tetapi <strong>dapat terbalik</strong>. Contoh terbalik: satu pohon (produsen) dihuni ribuan ulat (konsumen I) dan ratusan burung (konsumen II).</p>
+
+    <h3>1.5.2 Piramida Biomassa</h3>
+    <p>Menggambarkan <strong>berat kering total</strong> organisme pada setiap tingkat trofik. Umumnya tegak di ekosistem darat (biomassa tumbuhan > herbivora > karnivora). Namun, <strong>dapat terbalik di ekosistem perairan</strong>: fitoplankton (produsen) memiliki biomassa lebih kecil daripada zooplankton (konsumen I) karena fitoplankton bereproduksi sangat cepat.</p>
+
+    <h3>1.5.3 Piramida Energi</h3>
+    <p>Menggambarkan <strong>jumlah energi</strong> yang tersimpan pada setiap tingkat trofik dalam satuan waktu (kkal/m²/tahun). <strong>Piramida energi SELALU TEGAK</strong> — tidak pernah terbalik — karena Hukum 10% Lindeman berlaku universal. Inilah mengapa piramida energi dianggap sebagai representasi paling akurat dari struktur ekosistem.</p>
+
+    <div class="tabel-wrap">
+      <table class="kunci">
+        <tr><th>Jenis Piramida</th><th>Yang Diukur</th><th>Bentuk</th><th>Kelebihan</th><th>Kekurangan</th></tr>
+        <tr><td>Piramida Jumlah</td><td>Jumlah individu</td><td>Tegak / Terbalik</td><td>Mudah dihitung</td><td>Tidak memperhitungkan ukuran organisme</td></tr>
+        <tr><td>Piramida Biomassa</td><td>Berat kering total</td><td>Tegak / Terbalik</td><td>Lebih akurat dari jumlah</td><td>Sulit diukur, bisa terbalik di perairan</td></tr>
+        <tr><td>Piramida Energi</td><td>Energi per satuan waktu</td><td><strong>Selalu Tegak</strong></td><td>Paling akurat, memperhitungkan laju produksi</td><td>Sulit diukur, butuh data jangka panjang</td></tr>
+      </table>
+    </div>
+
+    <h3>1.5.4 Biomagnifikasi: Sisi Gelap Aliran Energi</h3>
+    <p>Selain energi, zat berbahaya (polutan) juga "mengalir" melalui rantai makanan. Namun, berbeda dengan energi yang hilang 90%, polutan yang <strong>non-biodegradable</strong> (tidak dapat diuraikan) justru <strong>terakumulasi</strong> di jaringan lemak organisme. Konsentrasi polutan meningkat di setiap tingkat trofik — fenomena ini disebut <strong>biomagnifikasi</strong> atau <strong>biological magnification</strong>.</p>
+    <p>Contoh polutan yang mengalami biomagnifikasi: DDT, merkuri (Hg), PCB, dioksin. Dampaknya paling parah pada predator puncak (elang, hiu, manusia).</p>
+
+    <div class="box box-waspada">
+      <div class="judul">⚠️ Miskonsepsi yang Sering Terjadi</div>
+      <ul>
+        <li>❌ "Energi bersiklus seperti materi." → Salah: energi mengalir satu arah dan hilang sebagai panas; hanya materi yang bersiklus.</li>
+        <li>❌ "Piramida jumlah selalu tegak." → Salah: bisa terbalik (contoh: 1 pohon → 1000 ulat).</li>
+        <li>❌ "Piramida energi bisa terbalik." → Salah: piramida energi SELALU tegak karena Hukum 10%.</li>
+        <li>❌ "Dekomposer adalah tingkat trofik tertinggi." → Salah: dekomposer mengurai semua tingkat, bukan bagian dari rantai linier.</li>
+        <li>❌ "Predator puncak paling banyak jumlahnya." → Salah: predator puncak paling sedikit karena energi di tingkat mereka paling terbatas.</li>
+      </ul>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 5 — Larangan Merusak Keseimbangan (Mizan)</div>
+      <div class="arab">وَالسَّمَاءَ رَفَعَهَا وَوَضَعَ الْمِيزَانَ ۝ أَلَّا تَطْغَوْا فِي الْمِيزَانِ</div>
+      <p class="terjemah">"Dan Allah telah meninggikan langit dan Dia meletakkan neraca (keadilan), supaya kamu jangan melampaui batas tentang neraca itu." (QS. Ar-Rahman [55]: 7–8)</p>
+      <p class="sumber">Biomagnifikasi adalah bentuk "melampaui batas neraca" — manusia menyemprotkan racun yang akhirnya menumpuk di predator puncak, termasuk diri sendiri. Ayat ini memperingatkan: merusak keseimbangan alam (mizan) akan berbalik merugikan manusia.</p>
+    </div>
+  </div>
+
+  <!-- 1.6 -->
+  <div class="section">
+    <h2>1.6 Aktivitas: Simulasi Jaring-Jaring Makanan dan Aliran Energi</h2>
+    <p><strong>Judul:</strong> "Benang Merah Kehidupan: Simulasi Jaring-Jaring Makanan" &nbsp;|&nbsp; <strong>Waktu:</strong> 2 JP &nbsp;|&nbsp; <strong>Alat:</strong> kartu gambar organisme, gulungan benang kasur, gunting, kertas, alat tulis.</p>
+    <ol>
+      <li>Bentuk kelompok 10–15 orang. Setiap siswa mendapat satu kartu organisme (padi, tikus, ular, elang, jamur, belalang, katak, dll.).</li>
+      <li>Berdiri melingkar. Siswa "Padi" memegang ujung benang, lalu melempar gulungan ke siswa "Tikus" sambil berkata: "Aku memberimu energi." Tikus memegang benang, lalu melempar ke "Ular", dst.</li>
+      <li>Lanjutkan hingga semua organisme terhubung. Akan terbentuk "jaring" benang yang rumit.</li>
+      <li><strong>Simulasi gangguan:</strong> Guru menyebut: "Pestisida membunuh semua belalang!" Siswa "Belalang" melepaskan benang dan duduk. Amati: siapa yang merasakan tarikan benang mengendur? (Katak, burung pipit). Diskusikan dampaknya.</li>
+      <li><strong>Analisis energi:</strong> Hitung energi yang sampai ke setiap tingkat trofik menggunakan Hukum 10%. Mulai dari 10.000 kkal di produsen.</li>
+      <li>Gambar jaring-jaring makanan hasil simulasi di kertas, beri label tingkat trofik dan panah aliran energi.</li>
+      <li>Refleksi: <em>"Apa yang terjadi jika produsen (padi) hilang? Mengapa piramida energi selalu tegak?"</em></li>
+    </ol>
+    <div class="box box-tips">
+      <div class="judul">💡 Indikator Keberhasilan Pertemuan 6</div>
+      <p>Setelah mempelajari pertemuan ini, peserta didik mampu: (1) membedakan rantai makanan dan jaring-jaring makanan; (2) menentukan tingkat trofik organisme dalam rantai makanan; (3) menghitung aliran energi menggunakan Hukum 10% Lindeman; (4) membedakan tiga jenis piramida ekologi; serta (5) menjelaskan fenomena biomagnifikasi dan dampaknya.</p>
+    </div>
+  </div>
+
+  <!-- KESIMPULAN -->
+  <div class="section">
+    <h2>Kesimpulan</h2>
+    <p>Ekosistem berfungsi karena adanya <strong>aliran energi</strong> yang menggerakkan seluruh interaksi antarorganisme. Energi mengalir satu arah dari matahari → produsen → konsumen → dekomposer → panas, melalui <strong>rantai makanan</strong> yang saling berkaitan menjadi <strong>jaring-jaring makanan</strong>. Setiap posisi dalam rantai makanan disebut <strong>tingkat trofik</strong> (Trofik I = produsen, Trofik II = konsumen I, dst.).</p>
+    <p><strong>Hukum 10% Lindeman</strong> menjelaskan bahwa hanya ~10% energi yang diteruskan ke tingkat trofik berikutnya; 90% hilang melalui respirasi, aktivitas, dan panas. Inilah mengapa rantai makanan jarang melebihi 4–5 tingkat, dan mengapa predator puncak selalu berjumlah sedikit. Konsep ini divisualisasikan melalui <strong>piramida ekologi</strong> (jumlah, biomassa, energi), di mana piramida energi selalu tegak.</p>
+    <p>Sisi gelap aliran energi adalah <strong>biomagnifikasi</strong> — penumpukan polutan non-biodegradable (DDT, merkuri) di predator puncak. Fenomena ini menjadi peringatan keras tentang dampak pencemaran lingkungan. Perspektif Islam memperkaya pemahaman ini: QS. Al-Baqarah [2]: 164 merangkum aliran energi dari matahari ke manusia; QS. An-Nahl [16]: 66 menggambarkan rantai makanan susu; QS. Al-An'am [6]: 165 menyebut derajat ekologis; dan QS. Ar-Rahman [55]: 7–8 memperingatkan larangan melampaui batas neraca alam. Pertemuan berikutnya (Pertemuan 7) akan membahas daur biogeokimia dan keseimbangan ekosistem.</p>
+  </div>
+
+  <!-- DAFTAR PUSTAKA -->
+  <div class="section">
+    <h2>📚 Daftar Pustaka</h2>
+    <ol>
+      <li>Al-Jahiz. (860). <em>Kitab al-Hayawan</em> (Buku Hewan). Basrah: Naskah Klasik.</li>
+      <li>Campbell, N. A., Urey, L., & Cain, M. L. (2020). <em>Biology: Concepts & Connections</em> (9th ed.). Pearson.</li>
+      <li>Carson, R. (1962). <em>Silent Spring</em>. Boston: Houghton Mifflin.</li>
+      <li>Elton, C. S. (1927). <em>Animal Ecology</em>. London: Sidgwick & Jackson.</li>
+      <li>Lindeman, R. L. (1942). The trophic-dynamic aspect of ecology. <em>Ecology</em>, 23(4), 399–417.</li>
+      <li>Odum, E. P., & Barrett, G. W. (2006). <em>Fundamentals of Ecology</em> (5th ed.). Thomson Brooks/Cole.</li>
+      <li>Resosardjono, S. (2004). <em>Ekologi: Lingkungan, Keanekaragaman Hayati, dan Pembangunan</em>. Jakarta: Kompas.</li>
+      <li>Smith, T. M., & Smith, R. L. (2015). <em>Elements of Ecology</em> (9th ed.). Pearson.</li>
+      <li>Kementerian Pendidikan Dasar dan Menengah RI. (2025). <em>Buku Teks Biologi SMA/MA Kelas X</em>. Jakarta: Kemendikdasmen.</li>
+      <li>Putri, M. E. (2026). <em>Biologi: Ekosistem dan Interaksinya — Perubahan dan Pelestarian Lingkungan Hidup</em>. Bukittinggi: SMA IT ABI CENTER.</li>
+      <li>Al-Qur'an al-Karim: QS. Al-A'raf [7]: 31; QS. Al-An'am [6]: 38, 165; QS. Al-Baqarah [2]: 164; QS. An-Nahl [16]: 66; QS. Ar-Rahman [55]: 7–8; QS. Hud [11]: 6.</li>
+    </ol>
+  </div>
+
+  <!-- UJI FORMATIF -->
+  <div class="uji" id="uji">
+    <h2>📋 Uji Formatif Pertemuan 6</h2>
+    <p class="sub">📝 Bagian A: Pilihan Ganda (10 soal × 10 poin) &nbsp;|&nbsp; ✍️ Bagian B: Essay (5 soal × 20 poin) &nbsp;|&nbsp; 📚 Materi: Rantai makanan, jaring-jaring makanan, tingkat trofik, aliran energi, piramida ekologi, biomagnifikasi</p>
+
+    <form id="formUji" action="https://formsubmit.co/monikaekaputri23@gmail.com" method="POST" target="_blank">
+      <input type="hidden" name="_subject" id="subjekEmail" value="Hasil Uji Formatif 6 - BIOLOGI">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_honey" style="display:none">
+      <input type="hidden" name="Skor_Bagian_A" id="skorAHidden" value="">
+      <input type="hidden" name="Skor_Bagian_B" id="skorBHidden" value="">
+      <input type="hidden" name="Skor_Total" id="skorTotalHidden" value="">
+      <input type="hidden" name="Predikat" id="predikatHidden" value="">
+
+      <div class="peringatan" id="peringatan"></div>
+
+      <!-- DATA PESERTA -->
+      <div class="fieldset">
+        <legend>📋 Data Peserta Didik</legend>
+        <div class="grid2">
+          <div><label>* Nama Lengkap <span class="wajib">*</span></label><input type="text" name="Nama_Lengkap" id="nama" placeholder="Nama lengkap"></div>
+          <div><label>* NIS / NISN <span class="wajib">*</span></label><input type="text" name="NIS_NISN" id="nis" placeholder="Nomor induk siswa"></div>
+          <div><label>* Kelas <span class="wajib">*</span></label>
+            <select name="Kelas" id="kelas">
+              <option value="">— Pilih Kelas —</option>
+              <option>X IPA</option><option>XI IPA</option><option>XII IPA</option>
+              <option>X IPS</option><option>XI IPS</option><option>XII IPS</option>
+            </select>
+          </div>
+          <div><label>📅 Tanggal Ujian <span class="wajib">*</span></label><input type="date" name="Tanggal_Ujian" id="tanggal"></div>
+          <div><label>Asrama / Non-Asrama</label>
+            <select name="Asrama"><option value="">— Opsional —</option><option>Asrama</option><option>Non-Asrama</option></select>
+          </div>
+          <div><label>Wali Kelas</label><input type="text" name="Wali_Kelas" placeholder="Opsional"></div>
+        </div>
+      </div>
+
+      <!-- BAGIAN A -->
+      <div class="fieldset">
+        <legend>📋 Bagian A – Pilihan Ganda (Skor 10/soal)</legend>
+        <div class="soal"><p class="tanya">1. Urutan perpindahan energi dari satu organisme ke organisme lain melalui proses makan dan dimakan disebut...</p>
+          <label class="opsi"><input type="radio" name="pg1" value="a"> a. Jaring-jaring makanan</label>
+          <label class="opsi"><input type="radio" name="pg1" value="b"> b. Rantai makanan</label>
+          <label class="opsi"><input type="radio" name="pg1" value="c"> c. Piramida ekologi</label>
+          <label class="opsi"><input type="radio" name="pg1" value="d"> d. Daur biogeokimia</label></div>
+        <div class="soal"><p class="tanya">2. Kumpulan rantai makanan yang saling berkaitan dalam suatu ekosistem disebut...</p>
+          <label class="opsi"><input type="radio" name="pg2" value="a"> a. Rantai makanan detritus</label>
+          <label class="opsi"><input type="radio" name="pg2" value="b"> b. Rantai makanan perumput</label>
+          <label class="opsi"><input type="radio" name="pg2" value="c"> c. Jaring-jaring makanan</label>
+          <label class="opsi"><input type="radio" name="pg2" value="d"> d. Tingkat trofik</label></div>
+        <div class="soal"><p class="tanya">3. Dalam rantai makanan "Padi → Tikus → Ular → Elang", padi menempati tingkat trofik...</p>
+          <label class="opsi"><input type="radio" name="pg3" value="a"> a. Trofik I (Produsen)</label>
+          <label class="opsi"><input type="radio" name="pg3" value="b"> b. Trofik II (Konsumen I)</label>
+          <label class="opsi"><input type="radio" name="pg3" value="c"> c. Trofik III (Konsumen II)</label>
+          <label class="opsi"><input type="radio" name="pg3" value="d"> d. Trofik IV (Konsumen III)</label></div>
+        <div class="soal"><p class="tanya">4. Hukum 10% Lindeman menyatakan bahwa...</p>
+          <label class="opsi"><input type="radio" name="pg4" value="a"> a. 90% energi diteruskan ke tingkat trofik berikutnya</label>
+          <label class="opsi"><input type="radio" name="pg4" value="b"> b. Hanya ~10% energi yang diteruskan ke tingkat trofik berikutnya</label>
+          <label class="opsi"><input type="radio" name="pg4" value="c"> c. Energi bersiklus 100% dalam ekosistem</label>
+          <label class="opsi"><input type="radio" name="pg4" value="d"> d. Produsen hanya menangkap 10% energi matahari</label></div>
+        <div class="soal"><p class="tanya">5. Jenis piramida ekologi yang SELALU berbentuk tegak (tidak pernah terbalik) adalah...</p>
+          <label class="opsi"><input type="radio" name="pg5" value="a"> a. Piramida jumlah</label>
+          <label class="opsi"><input type="radio" name="pg5" value="b"> b. Piramida biomassa</label>
+          <label class="opsi"><input type="radio" name="pg5" value="c"> c. Piramida energi</label>
+          <label class="opsi"><input type="radio" name="pg5" value="d"> d. Piramida jumlah dan biomassa</label></div>
+        <div class="soal"><p class="tanya">6. Peningkatan konsentrasi zat berbahaya (seperti DDT) pada organisme di tingkat trofik yang lebih tinggi disebut...</p>
+          <label class="opsi"><input type="radio" name="pg6" value="a"> a. Bioakumulasi</label>
+          <label class="opsi"><input type="radio" name="pg6" value="b"> b. Biomagnifikasi</label>
+          <label class="opsi"><input type="radio" name="pg6" value="c"> c. Biodegradasi</label>
+          <label class="opsi"><input type="radio" name="pg6" value="d"> d. Eutrofikasi</label></div>
+        <div class="soal"><p class="tanya">7. Rantai makanan yang dimulai dari bahan organik mati (detritus) disebut...</p>
+          <label class="opsi"><input type="radio" name="pg7" value="a"> a. Rantai makanan perumput</label>
+          <label class="opsi"><input type="radio" name="pg7" value="b"> b. Rantai makanan predator</label>
+          <label class="opsi"><input type="radio" name="pg7" value="c"> c. Rantai makanan detritus</label>
+          <label class="opsi"><input type="radio" name="pg7" value="d"> d. Rantai makanan parasit</label></div>
+        <div class="soal"><p class="tanya">8. Karakteristik utama aliran energi dalam ekosistem adalah...</p>
+          <label class="opsi"><input type="radio" name="pg8" value="a"> a. Bersiklus dan dapat didaur ulang</label>
+          <label class="opsi"><input type="radio" name="pg8" value="b"> b. Mengalir dua arah (bolak-balik)</label>
+          <label class="opsi"><input type="radio" name="pg8" value="c"> c. Mengalir satu arah dan akhirnya hilang sebagai panas</label>
+          <label class="opsi"><input type="radio" name="pg8" value="d"> d. Tidak berasal dari matahari</label></div>
+        <div class="soal"><p class="tanya">9. Dalam rantai makanan "Fitoplankton → Zooplankton → Ikan Kecil → Ikan Besar → Hiu", hiu menempati tingkat trofik...</p>
+          <label class="opsi"><input type="radio" name="pg9" value="a"> a. Trofik III</label>
+          <label class="opsi"><input type="radio" name="pg9" value="b"> b. Trofik IV</label>
+          <label class="opsi"><input type="radio" name="pg9" value="c"> c. Trofik V</label>
+          <label class="opsi"><input type="radio" name="pg9" value="d"> d. Trofik II</label></div>
+        <div class="soal"><p class="tanya">10. QS. Al-An'am [6]: 165 yang menyebutkan "Dia yang meninggikan sebagian kamu atas sebagian (yang lain) beberapa derajat" selaras dengan konsep ekologi...</p>
+          <label class="opsi"><input type="radio" name="pg10" value="a"> a. Jaring-jaring makanan</label>
+          <label class="opsi"><input type="radio" name="pg10" value="b"> b. Tingkat trofik dan hierarki energi</label>
+          <label class="opsi"><input type="radio" name="pg10" value="c"> c. Daur biogeokimia</label>
+          <label class="opsi"><input type="radio" name="pg10" value="d"> d. Simbiosis mutualisme</label></div>
+      </div>
+
+      <!-- BAGIAN B -->
+      <div class="fieldset">
+        <legend>✍️ Bagian B – Essay (Skor 20/soal)</legend>
+        <div class="soal"><p class="tanya">1. Jelaskan perbedaan rantai makanan dan jaring-jaring makanan! Berikan contoh rantai makanan perumput dan detritus dari lingkungan sekitarmu, serta analisis mengapa jaring-jaring makanan lebih mencerminkan kondisi alam nyata!</p>
+          <textarea name="essay1" id="e1" placeholder="Tulis jawabanmu di sini (minimal 2 kalimat)..."></textarea></div>
+        <div class="soal"><p class="tanya">2. Analisis aliran energi dalam ekosistem menggunakan Hukum 10% Lindeman! Jika produsen menangkap 100.000 kkal energi, hitung energi yang sampai ke konsumen III! Jelaskan mengapa 90% energi hilang dan ke mana energi itu pergi!</p>
+          <textarea name="essay2" id="e2" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">3. Bandingkan piramida jumlah, biomassa, dan energi! Mengapa piramida energi selalu tegak, sedangkan piramida jumlah dan biomassa dapat terbalik? Berikan contoh ekosistem di mana piramida biomassa terbalik!</p>
+          <textarea name="essay3" id="e3" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">4. Jelaskan fenomena biomagnifikasi dengan contoh kasus DDT dan elang botak! Mengapa predator puncak paling rentan terhadap biomagnifikasi? Apa dampaknya bagi manusia sebagai konsumen puncak?</p>
+          <textarea name="essay4" id="e4" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">5. Kaitkan QS. Al-Baqarah [2]: 164 dan QS. Ar-Rahman [55]: 7–8 dengan konsep aliran energi dan biomagnifikasi! Tuliskan 3 aksi nyata yang dapat kamu lakukan sebagai pelajar untuk mencegah pencemaran yang menyebabkan biomagnifikasi!</p>
+          <textarea name="essay5" id="e5" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+      </div>
+
+      <!-- HASIL -->
+      <div class="hasil" id="hasil">
+        <div class="angka" id="skorTotal">0</div>
+        <div class="rincian" id="rincian"></div>
+        <div class="predikat" id="predikat"></div>
+        <div class="feedback" id="feedback"></div>
+      </div>
+      <div class="status-kirim" id="statusKirim"></div>
+
+      <!-- TOMBOL AKSI -->
+      <div class="aksi">
+        <button type="button" class="btn btn-kirim" onclick="kirimDanLihatHasil()">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+        <button type="button" class="btn btn-hijau" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+        <button type="button" class="btn btn-hijau" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+        <button type="button" class="btn btn-kecil" style="background:#fff;border:2px solid var(--hijau-gelap);color:var(--hijau-gelap)" onclick="kirimEmailDosen()">✉️ KIRIM EMAIL DOSEN</button>
+        <button type="reset" class="btn btn-merah" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="footnav">
+    <a href="5.html">← Pertemuan 5: Predasi, Kompetisi, dan Netralisme</a> |
+    <a href="#top">↑ Ke Atas</a> |
+    <a href="7.html">Pertemuan 7: Daur Biogeokimia dan Keseimbangan Ekosistem →</a>
+  </div>
+
+</div>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <p>© 2026 Monika Eka Putri, S.Pd. — SMA IT ABI CENTER | 📧 <a href="mailto:monikaekaputri23@gmail.com">monikaekaputri23@gmail.com</a><br>
+    Buku BIOLOGI • Bab 1 – Pertemuan 6 dari 18</p>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   UJI FORMATIF — PENILAIAN OTOMATIS + PENGIRIMAN FORMSUBMIT.CO
+   Email tujuan: monikaekaputri23@gmail.com
+   CATATAN AKTIVASI: Saat pertama kali digunakan, FormSubmit akan
+   mengirim email aktivasi ke monikaekaputri23@gmail.com. Klik
+   tombol "Activate" pada email tersebut satu kali. Setelah aktif,
+   semua hasil uji otomatis masuk sebagai email baru terformat tabel.
+   ============================================================ */
+
+const KUNCI_PG = { pg1:'b', pg2:'c', pg3:'a', pg4:'b', pg5:'c', pg6:'b', pg7:'c', pg8:'c', pg9:'c', pg10:'b' };
+
+const KATA_KUNCI = {
+  e1: ['rantai','jaring','makanan','perumput','detritus','produsen','konsumen','linier','kompleks','terkait','contoh','lingkungan'],
+  e2: ['aliran','energi','hukum 10%','lindeman','trofik','respirasi','panas','hilang','100.000','10.000','1.000','100','kkal','perhitungan'],
+  e3: ['piramida','jumlah','biomassa','energi','tegak','terbalik','akurat','individu','berat','perairan','fitoplankton','zooplankton'],
+  e4: ['biomagnifikasi','ddt','racun','menumpuk','puncak','elang','botak','predator','konsentrasi','lemak','non-biodegradable','dampak','manusia'],
+  e5: ['al-baqarah','ar-rahman','neraca','mizan','aliran energi','biomagnifikasi','aksi','pencemaran','plastik','pestisida','hemat','lestari','khalifah','tadabbur']
+};
+
+function hitungSkor(){
+  let benar = 0, detailPG = [];
+  for (const [q,kunci] of Object.entries(KUNCI_PG)){
+    const sel = document.querySelector(`input[name="${q}"]:checked`);
+    const jawab = sel ? sel.value : '(kosong)';
+    const ok = jawab === kunci;
+    if (ok) benar++;
+    detailPG.push(`${q.replace('pg','Soal ')}: ${ok ? '✔️ benar' : '✘ salah (kunci: '+kunci+')'}`);
+  }
+  const skorA = benar * 10;
+
+  let skorB = 0, detailEssay = [];
+  for (const [id,kw] of Object.entries(KATA_KUNCI)){
+    const teks = (document.getElementById(id).value || '').toLowerCase();
+    const cocok = kw.filter(k => teks.includes(k));
+    const s = Math.min(20, Math.round(20 * cocok.length / Math.max(kw.length,1)));
+    skorB += s;
+    detailEssay.push(`${id.toUpperCase().replace('E','Essay ')}: ${s}/20 — kata kunci terdeteksi: ${cocok.length}/${kw.length}`);
+  }
+
+  const total = Math.round((skorA + skorB) / 2);
+  let predikat;
+  if (total >= 90) predikat = 'A — Sangat Kompeten 🌟';
+  else if (total >= 80) predikat = 'B — Kompeten ✅';
+  else if (total >= 70) predikat = 'C — Cukup (perlu penguatan) 📖';
+  else predikat = 'D — Perlu Remedial 🔁';
+
+  return { skorA, skorB, total, predikat, benar, detailPG, detailEssay };
+}
+
+function validasi(){
+  const peringatan = document.getElementById('peringatan');
+  const pesan = [];
+  const nama = document.getElementById('nama').value.trim();
+  const nis = document.getElementById('nis').value.trim();
+  const kelas = document.getElementById('kelas').value;
+  const tanggal = document.getElementById('tanggal').value;
+  if (!nama) pesan.push('Nama Lengkap belum diisi.');
+  if (!nis) pesan.push('NIS/NISN belum diisi.');
+  if (!kelas) pesan.push('Kelas belum dipilih.');
+  if (!tanggal) pesan.push('Tanggal Ujian belum diisi.');
+  for (let i=1;i<=10;i++){ if(!document.querySelector(`input[name="pg${i}"]:checked`)) pesan.push(`Soal PG ${i} belum dijawab.`); }
+  for (let i=1;i<=5;i++){ if((document.getElementById('e'+i).value||'').trim().length < 15) pesan.push(`Essay ${i} belum dijawab (minimal 15 karakter).`); }
+
+  if (pesan.length){
+    peringatan.style.display = 'block';
+    peringatan.innerHTML = '⚠️ Mohon lengkapi data dan jawaban terlebih dahulu!<br>' + pesan.map(p=>'• '+p).join('<br>');
+    peringatan.scrollIntoView({behavior:'smooth', block:'center'});
+    return false;
+  }
+  peringatan.style.display = 'none';
+  return true;
+}
+
+function tampilkanHasil(h){
+  const box = document.getElementById('hasil');
+  box.style.display = 'block';
+  document.getElementById('skorTotal').textContent = h.total;
+  document.getElementById('rincian').innerHTML =
+    `Bagian A (PG): <strong>${h.benar}/10 benar → ${h.skorA}/100</strong> &nbsp;|&nbsp; Bagian B (Essay): <strong>${h.skorB}/100</strong> &nbsp;|&nbsp; Skor Total: <strong>${h.total}/100</strong>`;
+  document.getElementById('predikat').textContent = h.predikat;
+  document.getElementById('feedback').innerHTML =
+    '<strong>📌 Rincian Penilaian:</strong><br>' +
+    h.detailPG.join('<br>') + '<br><br>' + h.detailEssay.join('<br>') +
+    '<br><em>Catatan: skor essay berbasis kata kunci; guru akan memverifikasi ulang jawaban Anda.</em>';
+  box.scrollIntoView({behavior:'smooth', block:'center'});
+}
+
+function siapkanDataTersembunyi(h){
+  document.getElementById('skorAHidden').value = h.skorA;
+  document.getElementById('skorBHidden').value = h.skorB;
+  document.getElementById('skorTotalHidden').value = h.total;
+  document.getElementById('predikatHidden').value = h.predikat;
+  document.getElementById('subjekEmail').value =
+    `Hasil Uji Formatif 6 — ${document.getElementById('nama').value} (${document.getElementById('kelas').value}) — Skor ${h.total}/100`;
+}
+
+function status(msg, ok){
+  const s = document.getElementById('statusKirim');
+  s.style.display = 'block';
+  s.className = 'status-kirim ' + (ok ? 'sukses' : 'gagal');
+  s.innerHTML = msg;
+}
+
+async function kirimDanLihatHasil(){
+  if (!validasi()) return;
+  const h = hitungSkor();
+  tampilkanHasil(h);
+  siapkanDataTersembunyi(h);
+
+  const form = document.getElementById('formUji');
+  const fd = new FormData(form);
+  status('⏳ Mengirim jawaban ke email guru…', true);
+  try {
+    const res = await fetch('https://formsubmit.co/ajax/monikaekaputri23@gmail.com', {
+      method: 'POST', body: fd
+    });
+    const data = await res.json();
+    if (data.success === 'true' || data.success === true) {
+      status('✅ Jawaban berhasil dikirim ke <strong>monikaekaputri23@gmail.com</strong>. Skor Anda telah tersimpan di atas.', true);
+    } else {
+      throw new Error(data.message || 'Gagal');
+    }
+  } catch (err) {
+    status('⚠️ Pengiriman otomatis gagal ('+err.message+'). Skor tetap tampil di layar. Silakan gunakan tombol <strong>KIRIM EMAIL DOSEN</strong> sebagai alternatif.', false);
+  }
+}
+
+function kirimEmailDosen(){
+  if (!validasi()) return;
+  const h = hitungSkor();
+  tampilkanHasil(h);
+  siapkanDataTersembunyi(h);
+  document.getElementById('formUji').submit();
+}
+
+function unduhPDF(){
+  if (!validasi()) return;
+  const h = hitungSkor(); tampilkanHasil(h);
+  setTimeout(() => window.print(), 300);
+}
+
+function unduhSkor(){
+  if (!validasi()) return;
+  const h = hitungSkor(); tampilkanHasil(h);
+  const w = window.open('', '_blank');
+  w.document.write(`<!DOCTYPE html><html><head><title>Skor Uji Formatif 6</title>
+    <style>body{font-family:Segoe UI,Arial;padding:40px;color:#1f2937}
+    .box{border:2px solid #16a34a;border-radius:12px;padding:28px;max-width:640px;margin:auto}
+    h1{color:#14532d;font-size:1.3rem} .skor{font-size:2.6rem;font-weight:800;color:#14532d}
+    table{width:100%;border-collapse:collapse;margin-top:14px} td,th{border:1px solid #d1d5db;padding:8px;font-size:.9rem;text-align:left}</style>
+    </head><body><div class="box">
+    <h1>📊 Skor Uji Formatif — Pertemuan 6: Rantai Makanan, Aliran Energi, dan Piramida Ekologi</h1>
+    <p>Buku BIOLOGI — Monika Eka Putri, S.Pd. | SMA IT ABI CENTER</p>
+    <table>
+      <tr><th>Nama</th><td>${document.getElementById('nama').value}</td></tr>
+      <tr><th>NIS/NISN</th><td>${document.getElementById('nis').value}</td></tr>
+      <tr><th>Kelas</th><td>${document.getElementById('kelas').value}</td></tr>
+      <tr><th>Tanggal</th><td>${document.getElementById('tanggal').value}</td></tr>
+      <tr><th>Bagian A (PG)</th><td>${h.skorA}/100</td></tr>
+      <tr><th>Bagian B (Essay)</th><td>${h.skorB}/100</td></tr>
+      <tr><th>Skor Total</th><td class="skor">${h.total}/100</td></tr>
+      <tr><th>Predikat</th><td>${h.predikat}</td></tr>
+    </table>
+    <p style="margin-top:18px;font-size:.8rem;color:#6b7280">Dokumen ini dihasilkan otomatis oleh sistem uji formatif e-book BIOLOGI. Simpan sebagai PDF melalui menu cetak browser (Ctrl/Cmd + P).</p>
+    </div><script>window.print()</script></body></html>`);
+  w.document.close();
+}
+
+function mulaiUlang(){
+  document.getElementById('hasil').style.display = 'none';
+  document.getElementById('statusKirim').style.display = 'none';
+  document.getElementById('peringatan').style.display = 'none';
+  document.querySelectorAll('.opsi.terpilih').forEach(o=>o.classList.remove('terpilih'));
+}
+
+document.querySelectorAll('.opsi input[type=radio]').forEach(r=>{
+  r.addEventListener('change', ()=>{
+    r.closest('.soal').querySelectorAll('.opsi').forEach(o=>o.classList.remove('terpilih'));
+    r.closest('.opsi').classList.add('terpilih');
+  });
+});
+</script>
+
+</body>
+</html>

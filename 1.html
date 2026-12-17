@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 1: Pengertian Ekosistem dan Komponen Penyusun Ekosistem — BIOLOGI</title>
+<meta name="description" content="Materi Pertemuan 1 Buku BIOLOGI: Pengertian ekosistem, sejarah istilah, komponen biotik & abiotik, tipe ekosistem, perspektif Islam, serta uji formatif interaktif.">
+<style>
+  :root{
+    --hijau-gelap:#14532d; --hijau:#16a34a; --hijau-muda:#dcfce7; --krem:#f0fdf4;
+    --teks:#1f2937; --abu:#6b7280; --kuning:#fef3c7; --coklat:#92400e;
+    --biru:#e0f2fe; --biru-tks:#075985; --ungu:#f3e8ff; --ungu-tks:#6b21a8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}
+  html{scroll-behavior:smooth}
+  body{color:var(--teks);background:var(--krem);line-height:1.7}
+  a{text-decoration:none}
+  .container{width:min(980px,94%);margin:0 auto}
+
+  /* NAVBAR */
+  nav{position:sticky;top:0;z-index:50;background:rgba(20,83,45,.97);backdrop-filter:blur(6px)}
+  nav .container{display:flex;justify-content:space-between;align-items:center;padding:13px 0;flex-wrap:wrap;gap:8px}
+  .logo{color:#fff;font-weight:800;font-size:1.05rem}
+  .logo span{color:#86efac}
+  nav ul{display:flex;gap:18px;list-style:none;flex-wrap:wrap}
+  nav ul a{color:#d1fae5;font-size:.88rem;font-weight:600;transition:.2s}
+  nav ul a:hover{color:#fff}
+
+  /* HEADER BAB */
+  header.bab{background:linear-gradient(135deg,#14532d,#166534 60%,#15803d);color:#fff;padding:64px 0 56px;text-align:center}
+  header.bab .label{display:inline-block;background:rgba(134,239,172,.2);border:1px solid rgba(134,239,172,.6);color:#bbf7d0;padding:5px 18px;border-radius:999px;font-weight:700;font-size:.85rem;margin-bottom:16px}
+  header.bab h1{font-size:clamp(1.6rem,4vw,2.5rem);margin-bottom:12px;line-height:1.25}
+  header.bab p{color:#dcfce7;max-width:680px;margin:0 auto 26px}
+  .btn{display:inline-block;padding:12px 24px;border-radius:10px;font-weight:700;transition:.25s;margin:5px}
+  .btn-primary{background:#86efac;color:#14532d}
+  .btn-primary:hover{background:#bbf7d0;transform:translateY(-2px)}
+  .btn-outline{border:2px solid #86efac;color:#86efac}
+  .btn-outline:hover{background:#86efac;color:#14532d}
+  .btn-kecil{padding:9px 18px;font-size:.85rem}
+
+  /* KONTEN */
+  main{padding:48px 0}
+  .section{background:#fff;border-radius:14px;padding:34px;margin-bottom:30px;box-shadow:0 6px 20px rgba(20,83,45,.07)}
+  .section h2{color:var(--hijau-gelap);font-size:1.5rem;margin-bottom:16px;padding-bottom:10px;border-bottom:3px solid var(--hijau)}
+  .section h3{color:var(--hijau);font-size:1.15rem;margin:22px 0 10px}
+  .section h4{color:var(--hijau-gelap);font-size:1.02rem;margin:18px 0 8px}
+  .section p{margin-bottom:12px;text-align:justify}
+  .section ul,.section ol{margin:0 0 14px 26px}
+  .section li{margin-bottom:6px}
+  .section strong{color:var(--hijau-gelap)}
+
+  /* BOX */
+  .box{border-radius:12px;padding:20px 22px;margin:18px 0;border-left:6px solid}
+  .box .judul{font-weight:800;margin-bottom:8px}
+  .box-konsep{background:var(--hijau-muda);border-color:var(--hijau)}
+  .box-kasus{background:var(--biru);border-color:var(--biru-tks)}
+  .box-kasus .judul{color:var(--biru-tks)}
+  .box-refleksi{background:var(--ungu);border-color:var(--ungu-tks)}
+  .box-refleksi .judul{color:var(--ungu-tks)}
+  .box-dalil{background:#ecfdf5;border-color:#059669;border:1px solid #059669;border-left:6px solid #059669}
+  .box-dalil .judul{color:#047857}
+  .box-dalil .arab{font-size:1.35rem;text-align:right;direction:rtl;font-family:'Traditional Arabic','Scheherazade New',serif;line-height:2;margin:8px 0;color:#065f46}
+  .box-dalil .terjemah{font-style:italic;color:#374151}
+  .box-dalil .sumber{font-size:.85rem;color:var(--abu);margin-top:6px}
+  .box-tips{background:#fefce8;border-color:#eab308}
+  .box-tips .judul{color:#a16207}
+  .box-waspada{background:#fef2f2;border-color:#dc2626}
+  .box-waspada .judul{color:#b91c1c}
+  .box-video{background:#111827;color:#e5e7eb;text-align:center;padding:26px}
+  .box-video .judul{color:#fbbf24}
+  .box-video small{color:#9ca3af}
+
+  /* TABEL */
+  .tabel-wrap{overflow-x:auto;margin:16px 0}
+  table{width:100%;border-collapse:collapse;font-size:.92rem;background:#fff}
+  th{background:var(--hijau-gelap);color:#fff;padding:11px 12px;text-align:left}
+  td{padding:10px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top}
+  tr:nth-child(even) td{background:#f8fafc}
+  table.kunci td:first-child{font-weight:700;color:var(--hijau-gelap)}
+
+  /* UJI FORMATIF */
+  .uji{background:#fff;border-radius:14px;padding:34px;box-shadow:0 6px 20px rgba(20,83,45,.1);border-top:6px solid var(--hijau-gelap)}
+  .uji h2{color:var(--hijau-gelap);text-align:center;font-size:1.5rem;margin-bottom:6px}
+  .uji .sub{text-align:center;color:var(--abu);font-size:.9rem;margin-bottom:22px}
+  .fieldset{border:2px solid var(--hijau-muda);border-radius:12px;padding:20px;margin-bottom:22px}
+  .fieldset legend{font-weight:800;color:var(--hijau-gelap);padding:0 10px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font-weight:600;font-size:.9rem;margin-bottom:5px;color:#374151}
+  input[type=text],input[type=date],select,textarea{width:100%;padding:11px 13px;border:1.5px solid #d1d5db;border-radius:8px;font-size:.95rem;font-family:inherit;background:#fff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--hijau);box-shadow:0 0 0 3px rgba(22,163,74,.15)}
+  textarea{min-height:90px;resize:vertical}
+  .soal{margin-bottom:20px;padding-bottom:14px;border-bottom:1px dashed #e5e7eb}
+  .soal p.tanya{font-weight:600;margin-bottom:10px}
+  .opsi{display:block;margin-bottom:7px;padding:9px 13px;border:1.5px solid #e5e7eb;border-radius:8px;cursor:pointer;transition:.15s;font-size:.93rem}
+  .opsi:hover{border-color:var(--hijau);background:var(--krem)}
+  .opsi input{margin-right:10px;accent-color:var(--hijau)}
+  .opsi.terpilih{border-color:var(--hijau);background:var(--hijau-muda)}
+  .wajib{color:#dc2626}
+  .peringatan{display:none;background:#fef2f2;border:1.5px solid #fca5a5;color:#b91c1c;padding:14px 18px;border-radius:10px;margin-bottom:18px;font-weight:600}
+  .hasil{display:none;background:var(--hijau-muda);border:2px solid var(--hijau);border-radius:12px;padding:24px;margin:20px 0;text-align:center}
+  .hasil .angka{font-size:3rem;font-weight:800;color:var(--hijau-gelap)}
+  .hasil .rincian{color:#374151;margin:8px 0}
+  .hasil .predikat{display:inline-block;background:var(--hijau-gelap);color:#fff;padding:6px 20px;border-radius:999px;font-weight:700;margin-top:8px}
+  .hasil .feedback{text-align:left;margin-top:16px;font-size:.9rem;background:#fff;border-radius:10px;padding:16px}
+  .aksi{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
+  .aksi .btn{margin:0;font-size:.9rem}
+  .btn-kirim{background:var(--hijau-gelap);color:#fff}
+  .btn-kirim:hover{background:#166534}
+  .btn-hijau{background:var(--hijau);color:#fff}
+  .btn-hijau:hover{background:#15803d}
+  .btn-abu{background:#e5e7eb;color:#374151}
+  .btn-merah{background:#fff;border:2px solid #dc2626;color:#dc2626}
+  .btn-merah:hover{background:#dc2626;color:#fff}
+  .status-kirim{display:none;margin-top:14px;padding:12px 16px;border-radius:10px;font-weight:600;text-align:center}
+  .sukses{background:#dcfce7;color:#166534;border:1.5px solid #86efac}
+  .gagal{background:#fef2f2;color:#b91c1c;border:1.5px solid #fca5a5}
+
+  /* FOOTER NAV */
+  .footnav{text-align:center;margin:34px 0;font-size:.95rem}
+  .footnav a{color:var(--hijau-gelap);font-weight:700}
+  .footnav a:hover{text-decoration:underline}
+
+  footer.site{background:#0f2e1c;color:#9ca3af;text-align:center;padding:28px 0;font-size:.85rem}
+  footer.site a{color:#86efac}
+
+  @media(max-width:700px){.grid2{grid-template-columns:1fr}}
+  @media print{
+    nav,.btn,header.bab .aksi-top,.footnav,.aksi,.status-kirim,.peringatan{display:none!important}
+    .section,.uji{box-shadow:none;border:1px solid #ddd}
+    body{background:#fff}
+  }
+</style>
+</head>
+<body id="top">
+
+<nav>
+  <div class="container">
+    <div class="logo">🌿 BIOLOGI <span>— SMA IT ABI CENTER</span></div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+      <li><a href="respon-pembaca.html" target="_blank">Respon Pembaca</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="bab">
+  <div class="container">
+    <span class="label">📘 BAB 1 • Pertemuan 1 dari 18</span>
+    <h1>Pengertian Ekosistem dan Komponen Penyusun Ekosistem</h1>
+    <p>Memahami makna ekosistem, sejarah konsepnya, serta komponen biotik dan abiotik yang saling menjalin kehidupan — dilengkapi perspektif Al-Qur'an dan Hadits tentang keseimbangan alam.</p>
+    <div class="aksi-top">
+      <a class="btn btn-outline btn-kecil" href="index.html">← Kembali ke Daftar Bab</a>
+      <a class="btn btn-primary btn-kecil" href="#sub1">📖 Mulai Membaca</a>
+      <a class="btn btn-outline btn-kecil" href="2.html">Pertemuan 2 →</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="container">
+
+  <!-- PENDAHULUAN -->
+  <div class="section">
+    <h2>Pendahuluan</h2>
+    <p>Pernahkah Anda duduk sejenak di tepi taman sekolah, lalu memperhatikan seekor lebah hinggap di bunga, cacing mengungkit tanah, sinar matahari menembus daun, dan embun menempel di rerumputan? Tanpa disadari, Anda sedang mengamati sebuah <strong>ekosistem</strong> — jaringan kehidupan yang saling terhubung, tempat setiap makhluk dan setiap benda tak bernyawa memainkan perannya masing-masing.</p>
+    <p>Istilah <em>ekosistem</em> pertama kali diperkenalkan oleh ahli botani Inggris <strong>Arthur George Tansley</strong> pada tahun 1935 untuk menggambarkan satuan fungsional alam yang terdiri atas makhluk hidup dan lingkungannya yang saling berinteraksi. Sebelumnya, Ernst Haeckel (1866) telah memperkenalkan istilah <em>ekologi</em> dari bahasa Yunani <em>oikos</em> (rumah/tempat tinggal) dan <em>logos</em> (ilmu) — sehingga ekologi dapat dimaknai sebagai "ilmu tentang rumah bersama seluruh makhluk hidup".</p>
+    <p>Sebagai buku pertama dari dua bab dalam buku ini, pertemuan 1 menjadi fondasi seluruh pembelajaran berikutnya: komponen biotik dan abiotik (Pertemuan 2), tingkatan organisasi kehidupan (Pertemuan 3), interaksi antarkomponen (Pertemuan 4–5), aliran energi (Pertemuan 6), hingga daur biogeokimia (Pertemuan 7). Memahami ekosistem berarti memahami "rumah" yang Allah titipkan kepada manusia untuk dipelihara, bukan dirusak.</p>
+
+    <div class="box box-video">
+      <div class="judul">🎬 Video: Apa Itu Ekosistem? Perjalanan Menjelajah "Rumah" Kehidupan</div>
+      <p>Simak video pengantar berikut untuk memvisualisasikan bagaimana komponen hidup dan tak hidup saling berinteraksi dalam satu kesatuan ekosistem.</p>
+      <small>Sumber: Youtube / Kanal Pendidikan Biologi</small>
+    </div>
+
+    <div class="box box-konsep">
+      <div class="judul">🔑 Konsep Kunci</div>
+      <p><strong>Ekosistem:</strong> satuan fungsional antara makhluk hidup (komponen biotik) dengan lingkungannya (komponen abiotik) yang saling berinteraksi dalam suatu wilayah tertentu.</p>
+      <p><strong>Komponen Biotik:</strong> seluruh makhluk hidup dalam ekosistem — produsen, konsumen, dan dekomposer.</p>
+      <p><strong>Komponen Abiotik:</strong> faktor tak hidup — cahaya, air, suhu, tanah, udara, kelembapan, salinitas, dan pH.</p>
+      <p><strong>Interaksi:</strong> hubungan timbal balik antar komponen yang menentukan keseimbangan ekosistem.</p>
+    </div>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 1: Rantai yang Putus Akibat Berburu Katak</div>
+      <p>Di sebuah desa persawahan di Jawa Barat, warga beramai-ramai menangkap katak untuk diperjualbelikan. Dua musim berikutnya, populasi wereng dan tikus melonjak tajam sehingga hasil panen anjlok hingga 40%. Petani kemudian melakukan restorasi dengan melindungi populasi katak dan burung hantu.</p>
+      <p><strong>Pembelajaran:</strong> hilangnya satu komponen biotik (katak sebagai konsumen pemakan serangga) mengguncang seluruh ekosistem sawah. Ekosistem adalah satu kesatuan — menarik satu "batu bata" dapat meruntuhkan "bangunan" secara keseluruhan.</p>
+    </div>
+
+    <div class="box box-refleksi">
+      <div class="judul">💭 Refleksi & Tadabbur: Alam sebagai Buku Terbuka</div>
+      <p>Al-Qur'an berulang kali mengajak manusia mengamati alam. Allah berfirman dalam <strong>QS. Ali Imran [3]: 190–191</strong> bahwa dalam penciptaan langit dan bumi serta pergantian siang-malam terdapat tanda-tanda bagi <em>ulil albab</em> — orang-orang yang menggunakan akalnya. Mempelajari ekosistem, dengan demikian, bukan hanya tugas sains, tetapi juga ibadah berupa <em>tadabbur alam</em>: mengenali keteraturan ciptaan Allah dan menemukan posisi kita di dalamnya.</p>
+    </div>
+  </div>
+
+  <!-- 1.1 -->
+  <div class="section" id="sub1">
+    <h2>1.1 Landasan Teoretis: Definisi, Sejarah, dan Perspektif Islam</h2>
+
+    <h3>1.1.1 Definisi Ekosistem Menurut Para Ahli</h3>
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Ahli</th><th>Tahun</th><th>Definisi Ekosistem</th></tr>
+        <tr><td>A.G. Tansley</td><td>1935</td><td>Sistem fisik yang mencakup organisme dan lingkungan fisiknya yang saling memengaruhi sebagai satu kesatuan tak terpisahkan.</td></tr>
+        <tr><td>Eugene P. Odum</td><td>1971</td><td>Satuan dasar ekologi yang mencakup semua organisme (komunitas) pada suatu tempat yang berinteraksi dengan lingkungan fisik sehingga aliran energi menghasilkan struktur trofik, keanekaragaman biotik, dan siklus materi.</td></tr>
+        <tr><td>Lawton & May</td><td>1989</td><td>Kumpulan organisme yang saling berinteraksi plus semua organisme yang berinteraksi dengannya dalam suatu habitat.</td></tr>
+        <tr><td>Irwan (2008)</td><td>2008</td><td>Jalinan hubungan antara komponen-komponen (biotik dan abiotik) di dalam suatu lingkungan yang membentuk suatu sistem.</td></tr>
+        <tr><td>Campbell et al.</td><td>2020</td><td>Interaksi antara organisme dengan lingkungannya sehingga terjadi aliran energi dan daur materi.</td></tr>
+      </table>
+    </div>
+    <p>Dari berbagai definisi di atas dapat disimpulkan tiga unsur wajib ekosistem: <strong>(1)</strong> adanya makhluk hidup, <strong>(2)</strong> adanya lingkungan tak hidup, dan <strong>(3)</strong> adanya <strong>interaksi</strong> di antara keduanya yang menghasilkan aliran energi dan daur materi.</p>
+
+    <h3>1.1.2 Perkembangan Konsep: dari Haeckel hingga Ekologi Modern</h3>
+    <ul>
+      <li><strong>1866</strong> — Ernst Haeckel mencetuskan istilah <em>ekologi</em>.</li>
+      <li><strong>1895</strong> — Eugen Warming menulis <em>Plantesamfund</em>, studi komunitas tumbuhan dan lingkungannya.</li>
+      <li><strong>1935</strong> — Tansley memperkenalkan istilah <em>ecosystem</em>.</li>
+      <li><strong>1942</strong> — Raymond Lindeman memperkenalkan konsep <em>aliran energi</em> pada danau (dasar materi Pertemuan 6).</li>
+      <li><strong>1960-an</strong> — Eugene & Howard Odum menyempurnakan teori ekosistem dalam <em>Fundamentals of Ecology</em>.</li>
+      <li><strong>1970-an–kini</strong> — Ekosistem dipelajari dalam skala global: <em>biosfer</em> (dasar materi Pertemuan 3).</li>
+    </ul>
+
+    <h3>1.1.3 Perspektif Islam: Ekosistem adalah Ayat Kauniyah</h3>
+    <p>Islam memandang alam sebagai <em>ayat kauniyah</em> (tanda kebesaran Allah) yang keteraturannya tidak kebetulan. Allah menegaskan bahwa setiap makhluk adalah "komunitas" yang memiliki peran, dan manusia dilarang berbuat kerusakan di bumi.</p>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 1 — Setiap Makhluk Hidup adalah "Umat" (Komunitas) yang Berperan</div>
+      <div class="arab">وَمَا مِنْ دَابَّةٍ فِي الْأَرْضِ وَلَا طَائِرٍ يَطِيرُ بِجَنَاحَيْهِ إِلَّا أُمَمٌ أَمْثَالُكُمْ</div>
+      <p class="terjemah">"Dan tidak ada suatu binatang melata pun di bumi melainkan Allah-lah yang memberi rezkinya, dan burung-burung yang terbang dengan sayapnya, melainkan mereka adalah umat-umat (komunitas) seperti kamu." (QS. Al-An'am [6]: 38)</p>
+      <p class="sumber">Ayat ini sejalan dengan konsep <em>komunitas</em> dalam ekologi: setiap spesies menempati peran (relung/nisia) masing-masing dalam ekosistem.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 2 — Larangan Merusak Keseimbangan</div>
+      <div class="arab">ظَهَرَ الْفَسَادُ فِي الْبَرِّ وَالْبَحْرِ بِمَا كَسَبَتْ أَيْدِي النَّاسِ لِيُذِيقَهُمْ بَعْضَ الَّذِي عَمِلُوا لَعَلَّهُمْ يَرْجِعُونَ</div>
+      <p class="terjemah">"Telah tampak kerusakan di darat dan di laut disebabkan perbuatan tangan manusia, supaya Allah merasakan kepada mereka sebagian dari (akibat) perbuatan mereka, agar mereka kembali (ke jalan yang benar)." (QS. Ar-Rum [30]: 41)</p>
+      <p class="sumber">Kerusakan ekosistem (pencemaran, deforestasi, pemanasan global) mayoritas dipicu aktivitas manusia — materi ini dibahas mendalam pada Bab 2.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 3 — Manusia sebagai Khalifah Penjaga Alam</div>
+      <div class="arab">وَإِذْ قَالَ رَبُّكَ لِلْمَلَائِكَةِ إِنِّي جَاعِلٌ فِي الْأَرْضِ خَلِيفَةً</div>
+      <p class="terjemah">"Dan (ingatlah) ketika Tuhanmu berfirman kepada para malaikat, 'Sesungguhnya Aku hendak menjadikan khalifah di muka bumi.'" (QS. Al-Baqarah [2]: 30)</p>
+      <p class="sumber">Khalifah berarti pemimpin sekaligus pemelihara (<em>ri'ayah</em>). Rasulullah ﷺ bersabda: <em>"Jika hari kiamat tegak sementara di tangan salah seorang kalian ada bibit kurma, maka jika ia mampu menanamnya sebelum berdiri, hendaklah ia menanamnya."</em> (HR. Ahmad) — perintah menjaga keberlangsungan ekosistem hingga detik terakhir.</p>
+    </div>
+  </div>
+
+  <!-- 1.2 -->
+  <div class="section">
+    <h2>1.2 Komponen Biotik: Makhluk Hidup dalam Ekosistem</h2>
+    <p>Komponen biotik adalah seluruh organisme yang menghuni ekosistem. Berdasarkan cara memperoleh makanan dan perannya, komponen biotik dibagi menjadi tiga kelompok besar.</p>
+
+    <h3>1.2.1 Produsen (Organisme Autotrof)</h3>
+    <p><strong>Produsen</strong> adalah organisme yang mampu menghasilkan bahan organik sendiri dari bahan anorganik melalui <strong>fotosintesis</strong> (menggunakan cahaya) atau <strong>kemosintesis</strong> (menggunakan reaksi kimia). Contoh: tumbuhan hijau, fitoplankton, ganggang, lumut, dan bakteri kemoautotrof di dasar laut. Produsen adalah "pintu masuk" energi ke dalam ekosistem.</p>
+
+    <h3>1.2.2 Konsumen (Organisme Heterotrof)</h3>
+    <p><strong>Konsumen</strong> tidak dapat membuat makanan sendiri dan memperoleh energi dengan memakan organisme lain. Berdasarkan tingkatannya: konsumen I (herbivora), konsumen II (karnivora pemakan herbivora), konsumen III (karnivora puncak), dan konsumen puncak (apex predator) seperti elang, harimau, dan hiu putih.</p>
+
+    <h3>1.2.3 Dekomposer dan Detritivor</h3>
+    <p><strong>Dekomposer (pengurai)</strong> — bakteri dan jamur — menguraikan sisa organisme menjadi zat anorganik agar dapat digunakan kembali oleh produsen. <strong>Detritivor</strong> — cacing tanah, rayap, kutu kayu — memfragmen serasah menjadi partikel kecil agar dekomposer bekerja lebih cepat. Tanpa pengurai, dunia akan tertimbun bangkai dan hara tanah akan habis.</p>
+
+    <div class="tabel-wrap">
+      <table class="kunci">
+        <tr><th>Peran</th><th>Cara Hidup</th><th>Contoh Konkret</th><th>Posisi pada Rantai Makanan</th></tr>
+        <tr><td>Produsen</td><td>Autotrof (fotosintesis/kemosintesis)</td><td>Padi, pohon mangga, fitoplankton</td><td>Trofik I</td></tr>
+        <tr><td>Konsumen I</td><td>Heterotrof (herbivora)</td><td>Belalang, ulat, zooplankton, sapi</td><td>Trofik II</td></tr>
+        <tr><td>Konsumen II</td><td>Heterotrof (karnivora/omnivora)</td><td>Katak, ikan kecil, ayam</td><td>Trofik III</td></tr>
+        <tr><td>Konsumen III</td><td>Heterotrof (karnivora)</td><td>Ular, elang, burung hantu</td><td>Trofik IV</td></tr>
+        <tr><td>Dekomposer</td><td>Saprofit (menguraikan)</td><td>Jamur <em>Auricularia</em>, <em>E. coli</em>, <em>Saccharomyces</em></td><td>Pengurai semua tingkat</td></tr>
+        <tr><td>Detritivor</td><td>Memakan serasah</td><td>Cacing tanah, rayap, lipan</td><td>Pemecah bahan organik</td></tr>
+      </table>
+    </div>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 2: Ketika Jamur dan Bakteri "Bekerja"</div>
+      <p>Dua kelompok siswa SMA IT ABI CENTER mengubur sisa makanan di dua lubang. Lubang A ditumbuhi jamur dan dihuni cacing tanah; Lubang B disemprot fungisida (pembunuh jamur). Setelah 14 hari, sampah di Lubang A menyusut 70% dan tanahnya gembur, sedangkan Lubang B tetap bau dan utuh. <strong>Kesimpulan:</strong> dekomposer adalah "pasukan kebersihan" ekosistem; mematikan mikroba tanah berarti menghentikan daur materi.</p>
+    </div>
+
+    <div class="box box-tips">
+      <div class="judul">💡 Tips Praktis Mengamati Komponen Biotik</div>
+      <ul>
+        <li>Gunakan metode <strong>transek</strong>: buat garis 2 m di taman sekolah, catat semua organisme yang menyentuh garis.</li>
+        <li>Hisung dengan lup, kamera ponsel, dan buku gambar — dokumentasikan, jangan memetik/melukai.</li>
+        <li>Klasifikasikan temuan ke tabel produsen–konsumen–dekomposer.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 1.3 -->
+  <div class="section">
+    <h2>1.3 Komponen Abiotik: Faktor Tak Hidup Penentu Kehidupan</h2>
+    <p>Komponen abiotik adalah faktor fisika-kimia lingkungan yang menentukan <em>siapa</em> dan <em>berapa banyak</em> organisme yang dapat hidup di suatu tempat. Hukum toleransi Shelford (1913) menyatakan: setiap organisme memiliki batas minimum–optimum–maksimum terhadap setiap faktor abiotik; di luar rentang itu, organisme tidak dapat bertahan.</p>
+
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Faktor Abiotik</th><th>Peran dalam Ekosistem</th><th>Contoh Konkret</th></tr>
+        <tr><td>Cahaya matahari</td><td>Sumber energi utama fotosintesis; mengatur ritme sirkadian</td><td>Tanaman <em>heliofit</em> (jagung) butuh sinar penuh; <em>skiiofit</em> (anggrek hutan) cukup naungan</td></tr>
+        <tr><td>Air</td><td>Pelarut, medium reaksi, pengatur suhu</td><td>Kaktus (xerofit) hemat air; teratai (hidrofit) daun lebar</td></tr>
+        <tr><td>Suhu</td><td>Memengaruhi laju metabolisme & enzim</td><td>Bunga bangkai mekar di suhu hangat; penguin berlemak tebal di Antartika</td></tr>
+        <tr><td>Tanah (edafik)</td><td>Media tumbuh, penyedia hara & air</td><td>Tanah vulkanik subur untuk hortikultura; tanah gambut asam untuk anggrek</td></tr>
+        <tr><td>Udara (O₂, CO₂, N₂)</td><td>Respirasi, fotosintesis, pelindung UV</td><td>Di puncak Himalaya hanya organisme tahan hipoksia</td></tr>
+        <tr><td>Kelembapan</td><td>Laju penguapan & pertumbuhan mikroba</td><td>Cacing tanah aktif hanya saat tanah lembap</td></tr>
+        <tr><td>pH</td><td>Ketersediaan hara & aktivitas enzim</td><td>Hydrangea biru pada tanah asam, merah pada basa</td></tr>
+        <tr><td>Salinitas</td><td>Keseimbangan osmotik</td><td>Ikan air tawar vs ikan laut memiliki mekanisme osmoregulasi berbeda</td></tr>
+      </table>
+    </div>
+
+    <h3>Perbandingan Komponen Biotik dan Abiotik</h3>
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Aspek</th><th>Komponen Biotik</th><th>Komponen Abiotik</th></tr>
+        <tr><td>Definisi</td><td>Seluruh makhluk hidup</td><td>Benda/energi tak hidup</td></tr>
+        <tr><td>Ciri utama</td><td>Bernapas, tumbuh, bereproduksi, peka rangsang</td><td>Tidak memiliki ciri kehidupan</td></tr>
+        <tr><td>Contoh</td><td>Tumbuhan, hewan, jamur, bakteri</td><td>Cahaya, air, suhu, tanah, udara</td></tr>
+        <tr><td>Peran</td><td>Pelaku aliran energi & daur materi</td><td>Penyedia medium, sumber energi, pembatas kehidupan</td></tr>
+        <tr><td>Hubungan</td><td>Memengaruhi abiotik (cacing menggemburkan tanah, hutan mengatur iklim mikro)</td><td>Menentukan distribusi biotik (hukum toleransi Shelford)</td></tr>
+      </table>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 4 — Keteraturan Penciptaan Tanpa Kecacatan</div>
+      <div class="arab">الَّذِي خَلَقَ سَبْعَ سَمَاوَاتٍ طِبَاقًا ۖ مَا تَرَىٰ فِي خَلْقِ الرَّحْمَٰنِ مِنْ تَفَاوُتٍ ۖ فَارْجِعِ الْبَصَرَ هَلْ تَرَىٰ مِنْ فُطُورٍ</div>
+      <p class="terjemah">"(Allah) yang menciptakan tujuh langit berlapis-lapis. Tidak akan kamu lihat sesuatu yang tidak seimbang dalam ciptaan Yang Maha Pengasih. Maka lihatlah sekali lagi, adakah kamu lihat sesuatu yang cacat?" (QS. Al-Mulk [67]: 3–4)</p>
+      <p class="sumber">Keseimbangan faktor abiotik (kemiringan sumbu bumi, jarak ke matahari, komposisi atmosfer) adalah bentuk <em>mizan</em> (keseimbangan) yang Allah tetapkan (bdk. QS. Ar-Rahman [55]: 7–9).</p>
+    </div>
+  </div>
+
+  <!-- 1.4 -->
+  <div class="section">
+    <h2>1.4 Jenis-Jenis Ekosistem dan Contoh Kongkretnya</h2>
+    <p>Ekosistem dibedakan berdasarkan <strong>asal kejadiannya</strong> (alami vs buatan) dan <strong>habitatnya</strong> (terestrial vs akuatik).</p>
+
+    <h3>1.4.1 Ekosistem Alami vs Ekosistem Buatan</h3>
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Aspek</th><th>Ekosistem Alami</th><th>Ekosistem Buatan</th></tr>
+        <tr><td>Pembentukan</td><td>Proses alam, butuh waktu sangat lama (suksesi)</td><td>Intervensi manusia, dibuat cepat</td></tr>
+        <tr><td>Keanekaragaman hayati</td><td>Tinggi</td><td>Rendah (monokultur)</td></tr>
+      <tr><td>Tingkat kestabilan</td><td>Tinggi, swa-regulasi kuat</td><td>Rendah, bergantung perawatan manusia</td></tr>
+        <tr><td>Contoh</td><td>Hutan hujan tropis, danau, terumbu karang, padang rumput</td><td>Sawah, kolam ikan, waduk, taman sekolah, agroforestri</td></tr>
+        <tr><td>Rantai makanan</td><td>Panjang & kompleks (jaring-jaring)</td><td>Pendek & sederhana</td></tr>
+      </table>
+    </div>
+
+    <h3>1.4.2 Ekosistem Terestrial vs Akuatik</h3>
+    <ul>
+      <li><strong>Terestrial (darat):</strong> hutan hujan tropis (Indonesia!), sabana, gurun, taiga, tundra. Faktor pembatas utama: curah hujan dan suhu.</li>
+      <li><strong>Akuatik (perairan):</strong> air tawar (danau Maninjau, sungai Batang Agam), air payau (mangrove), air laut (terumbu karang Raja Ampat). Faktor pembatas utama: cahaya, salinitas, dan oksigen terlarut.</li>
+    </ul>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 3: Ledakan Eceng Gondok di Danau</div>
+      <p>Luapan pupuk dari sawah (limbah fosfat) masuk ke sebuah danau, memicu <em>eutrofikasi</em>: eceng gondok meledak, cahaya matahari terhalang, fitoplankton mati, oksigen terlarut turun, dan ikan pun mati massal. <strong>Analisis:</strong> perubahan satu faktor abiotik (nutrien & cahaya) menjalar ke seluruh komponen biotik — membuktikan keterkaitan total dalam ekosistem.</p>
+    </div>
+
+    <div class="box box-waspada">
+      <div class="judul">⚠️ Miskonsepsi yang Sering Terjadi</div>
+      <ul>
+        <li>❌ "Tumbuhan hanya berfotosintesis, tidak bernapas." → Benar: tumbuhan bernapas (respirasi) siang <em>dan</em> malam.</li>
+        <li>❌ "Ekosistem besar selalu lebih stabil karena banyak spesies." → Benar: stabilitas bergantung pada <em>keterhubungan</em> antar komponen, bukan sekadar ukuran.</li>
+        <li>❌ "Populasi = komunitas." → Populasi = satu spesies di satu area; komunitas = semua populasi (dibahas lengkap Pertemuan 3).</li>
+        <li>❌ "Jamur = tumbuhan." → Jamur bukan produsen; ia dekomposer (Kingdom Fungi).</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 1.5 -->
+  <div class="section">
+    <h2>1.5 Aktivitas: Memetakan Ekosistem Sekitar Kita</h2>
+    <p><strong>Judul:</strong> "Ekosistem di Halaman Sekolahku" &nbsp;|&nbsp; <strong>Waktu:</strong> 2 JP &nbsp;|&nbsp; <strong>Alat:</strong> lup, termometer, pH meter/kertas lakmus, alat tulis, kamera.</p>
+    <ol>
+      <li>Bentuk kelompok 4–5 orang. Pilih dua lokasi: taman sekolah (ekosistem buatan) dan tepi sungai/hutan sekolah (ekosistem alami/semi-alami).</li>
+      <li>Ukur faktor abiotik: suhu, cahaya (terbuka/naungan), kelembapan tanah, pH, keberadaan air.</li>
+      <li>Daftar semua organisme yang terlihat, klasifikasikan ke tabel produsen–konsumen–dekomposer.</li>
+      <li>Hitung <em>indeks keanekaragaman sederhana</em> (jumlah jenis organisme) tiap lokasi.</li>
+      <li>Susun laporan: tabel komponen + diagram interaksi + satu rekomendasi pelestarian.</li>
+      <li>Presentasikan; tutup dengan refleksi: <em>"Apa yang terjadi jika satu komponen di lokasi ini hilang?"</em></li>
+    </ol>
+    <div class="box box-tips">
+      <div class="judul">💡 Indikator Keberhasilan Pertemuan 1</div>
+      <p>Setelah mempelajari pertemuan ini, peserta didik mampu: (1) menjelaskan pengertian ekosistem menurut para ahli; (2) mengidentifikasi minimal 10 komponen biotik dan 8 komponen abiotik di lingkungan sekolah; (3) membedakan ekosistem alami dan buatan; serta (4) menyajikan minimal satu dalil tentang pelestarian ekosistem.</p>
+    </div>
+  </div>
+
+  <!-- KESIMPULAN -->
+  <div class="section">
+    <h2>Kesimpulan</h2>
+    <p>Ekosistem adalah satu kesatuan fungsional antara makhluk hidup (biotik) dan lingkungannya (abiotik) yang saling berinteraksi melalui aliran energi dan daur materi. Konsep ini berakar dari karya Haeckel (ekologi, 1866) dan Tansley (ekosistem, 1935), disempurnakan Odum hingga ekologi modern.</p>
+    <p>Komponen biotik (produsen, konsumen, dekomposer) dan abiotik (cahaya, air, suhu, tanah, udara, pH, salinitas) saling menentukan melalui hukum toleransi Shelford. Ekosistem alami umumnya lebih stabil daripada ekosistem buatan karena keanekaragamannya lebih tinggi.</p>
+    <p>Bagi seorang muslim, memahami ekosistem adalah bagian dari <em>tadabbur alam</em>: QS. Al-An'am: 38 menegaskan setiap makhluk adalah "umat" yang berperan, QS. Ar-Rum: 41 memperingatkan kerusakan akibat tangan manusia, dan QS. Al-Baqarah: 30 menetapkan manusia sebagai khalifah pemelihara bumi. Pertemuan berikutnya (Pertemuan 2) akan membedah lebih dalam peran tiap komponen biotik dan abiotik dalam menjaga kehidupan.</p>
+  </div>
+
+  <!-- DAFTAR PUSTAKA -->
+  <div class="section">
+    <h2>📚 Daftar Pustaka</h2>
+    <ol>
+      <li>Campbell, N. A., Urey, L., & Cain, M. L. (2020). <em>Biology: Concepts & Connections</em> (9th ed.). Pearson.</li>
+      <li>Haeckel, E. (1866). <em>Generelle Morphologie der Organismen</em>. Berlin: Reimer.</li>
+      <li>Irwan, Z. D. (2008). <em>Ekologi Hewan</em>. Jakarta: Bumi Aksara.</li>
+      <li>Odum, E. P., & Barrett, G. W. (2006). <em>Fundamentals of Ecology</em> (5th ed.). Thomson Brooks/Cole.</li>
+      <li>Resosardjono, S. (2004). <em>Ekologi: Lingkungan, Keanekaragaman Hayati, dan Pembangunan</em>. Jakarta: Kompas.</li>
+      <li>Smith, T. M., & Smith, R. L. (2015). <em>Elements of Ecology</em> (9th ed.). Pearson.</li>
+      <li>Tansley, A. G. (1935). The use and abuse of vegetational concepts and terms. <em>Ecology</em>, 16(3), 284–307.</li>
+      <li>Kementerian Pendidikan Dasar dan Menengah RI. (2025). <em>Buku Teks Biologi SMA/MA Kelas X</em>. Jakarta: Kemendikdasmen.</li>
+      <li>Putri, M. E. (2026). <em>Biologi: Ekosistem dan Interaksinya — Perubahan dan Pelestarian Lingkungan Hidup</em>. Bukittinggi: SMA IT ABI CENTER.</li>
+      <li>Al-Qur'an al-Karim: QS. Al-Baqarah [2]: 30; QS. Al-An'am [6]: 38; QS. Ar-Rum [30]: 41; QS. Al-Mulk [67]: 3–4. HR. Ahmad (tentang menanam bibit).</li>
+    </ol>
+  </div>
+
+  <!-- UJI FORMATIF -->
+  <div class="uji" id="uji">
+    <h2>📋 Uji Formatif Pertemuan 1</h2>
+    <p class="sub">📝 Bagian A: Pilihan Ganda (10 soal × 10 poin) &nbsp;|&nbsp; ✍️ Bagian B: Essay (5 soal × 20 poin) &nbsp;|&nbsp; 📚 Materi: Pengertian ekosistem, komponen biotik & abiotik, tipe ekosistem, perspektif Islam</p>
+
+    <form id="formUji" action="https://formsubmit.co/monikaekaputri23@gmail.com" method="POST" target="_blank">
+      <!-- Konfigurasi FormSubmit: hasil terkirim sebagai email baru terformat tabel -->
+      <input type="hidden" name="_subject" id="subjekEmail" value="Hasil Uji Formatif 1 - BIOLOGI">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_honey" style="display:none">
+      <input type="hidden" name="Skor_Bagian_A" id="skorAHidden" value="">
+      <input type="hidden" name="Skor_Bagian_B" id="skorBHidden" value="">
+      <input type="hidden" name="Skor_Total" id="skorTotalHidden" value="">
+      <input type="hidden" name="Predikat" id="predikatHidden" value="">
+
+      <div class="peringatan" id="peringatan"></div>
+
+      <!-- DATA PESERTA -->
+      <div class="fieldset">
+        <legend>📋 Data Peserta Didik</legend>
+        <div class="grid2">
+          <div><label>* Nama Lengkap <span class="wajib">*</span></label><input type="text" name="Nama_Lengkap" id="nama" placeholder="Nama lengkap"></div>
+          <div><label>* NIS / NISN <span class="wajib">*</span></label><input type="text" name="NIS_NISN" id="nis" placeholder="Nomor induk siswa"></div>
+          <div><label>* Kelas <span class="wajib">*</span></label>
+            <select name="Kelas" id="kelas">
+              <option value="">— Pilih Kelas —</option>
+              <option>X IPA</option><option>XI IPA</option><option>XII IPA</option>
+              <option>X IPS</option><option>XI IPS</option><option>XII IPS</option>
+            </select>
+          </div>
+          <div><label>📅 Tanggal Ujian <span class="wajib">*</span></label><input type="date" name="Tanggal_Ujian" id="tanggal"></div>
+          <div><label>Asrama / Non-Asrama</label>
+            <select name="Asrama"><option value="">— Opsional —</option><option>Asrama</option><option>Non-Asrama</option></select>
+          </div>
+          <div><label>Wali Kelas</label><input type="text" name="Wali_Kelas" placeholder="Opsional"></div>
+        </div>
+      </div>
+
+      <!-- BAGIAN A -->
+      <div class="fieldset">
+        <legend>📋 Bagian A – Pilihan Ganda (Skor 10/soal)</legend>
+        <div class="soal"><p class="tanya">1. Istilah "ekosistem" pertama kali diperkenalkan oleh...</p>
+          <label class="opsi"><input type="radio" name="pg1" value="a"> a. Ernst Haeckel (1866)</label>
+          <label class="opsi"><input type="radio" name="pg1" value="b"> b. A.G. Tansley (1935)</label>
+          <label class="opsi"><input type="radio" name="pg1" value="c"> c. Charles Darwin (1859)</label>
+          <label class="opsi"><input type="radio" name="pg1" value="d"> d. Eugene Odum (1971)</label></div>
+        <div class="soal"><p class="tanya">2. Kata "ekologi" berasal dari bahasa Yunani "oikos" yang berarti...</p>
+          <label class="opsi"><input type="radio" name="pg2" value="a"> a. Rumah / tempat tinggal</label>
+          <label class="opsi"><input type="radio" name="pg2" value="b"> b. Ilmu pengetahuan</label>
+          <label class="opsi"><input type="radio" name="pg2" value="c"> c. Lingkungan</label>
+          <label class="opsi"><input type="radio" name="pg2" value="d"> d. Rantai makanan</label></div>
+        <div class="soal"><p class="tanya">3. Berikut yang termasuk komponen abiotik adalah...</p>
+          <label class="opsi"><input type="radio" name="pg3" value="a"> a. Jamur dan bakteri</label>
+          <label class="opsi"><input type="radio" name="pg3" value="b"> b. Cacing tanah dan rayap</label>
+          <label class="opsi"><input type="radio" name="pg3" value="c"> c. Suhu, cahaya, dan pH air</label>
+          <label class="opsi"><input type="radio" name="pg3" value="d"> d. Fitoplankton dan zooplankton</label></div>
+        <div class="soal"><p class="tanya">4. Sekumpulan pohon mangga dari satu spesies yang hidup di halaman sekolah disebut...</p>
+          <label class="opsi"><input type="radio" name="pg4" value="a"> a. Komunitas</label>
+          <label class="opsi"><input type="radio" name="pg4" value="b"> b. Populasi</label>
+          <label class="opsi"><input type="radio" name="pg4" value="c"> c. Ekosistem</label>
+          <label class="opsi"><input type="radio" name="pg4" value="d"> d. Biosfer</label></div>
+        <div class="soal"><p class="tanya">5. Peran utama dekomposer dalam ekosistem adalah...</p>
+          <label class="opsi"><input type="radio" name="pg5" value="a"> a. Menghasilkan makanan melalui fotosintesis</label>
+          <label class="opsi"><input type="radio" name="pg5" value="b"> b. Memangsa organisme tingkat trofik di bawahnya</label>
+          <label class="opsi"><input type="radio" name="pg5" value="c"> c. Menguraikan bahan organik menjadi zat anorganik</label>
+          <label class="opsi"><input type="radio" name="pg5" value="d"> d. Menjadi konsumen puncak rantai makanan</label></div>
+        <div class="soal"><p class="tanya">6. Organisme autotrof yang menjadi "pintu masuk" energi ke dalam ekosistem disebut...</p>
+          <label class="opsi"><input type="radio" name="pg6" value="a"> a. Produsen</label>
+          <label class="opsi"><input type="radio" name="pg6" value="b"> b. Konsumen I</label>
+          <label class="opsi"><input type="radio" name="pg6" value="c"> c. Detritivor</label>
+          <label class="opsi"><input type="radio" name="pg6" value="d"> d. Predator</label></div>
+        <div class="soal"><p class="tanya">7. Berdasarkan QS. Al-An'am [6]: 38, setiap hewan di bumi dan burung yang terbang disebut...</p>
+          <label class="opsi"><input type="radio" name="pg7" value="a"> a. Hamba tanpa peran</label>
+          <label class="opsi"><input type="radio" name="pg7" value="b"> b. Umat (komunitas) yang serupa dengan manusia</label>
+          <label class="opsi"><input type="radio" name="pg7" value="c"> c. Makhluk yang tidak diberi rezeki</label>
+          <label class="opsi"><input type="radio" name="pg7" value="d"> d. Makhluk yang hidup tanpa keteraturan</label></div>
+        <div class="soal"><p class="tanya">8. Contoh ekosistem buatan adalah...</p>
+          <label class="opsi"><input type="radio" name="pg8" value="a"> a. Hutan hujan tropis Amazon</label>
+          <label class="opsi"><input type="radio" name="pg8" value="b"> b. Terumbu karang Raja Ampat</label>
+          <label class="opsi"><input type="radio" name="pg8" value="c"> c. Sawah dan kolam ikan</label>
+          <label class="opsi"><input type="radio" name="pg8" value="d"> d. Danau Toba</label></div>
+        <div class="soal"><p class="tanya">9. Hukum toleransi Shelford menyatakan bahwa...</p>
+          <label class="opsi"><input type="radio" name="pg9" value="a"> a. Setiap organisme memiliki batas toleransi minimum–optimum–maksimum terhadap faktor abiotik</label>
+          <label class="opsi"><input type="radio" name="pg9" value="b"> b. Semua organisme dapat hidup di semua ekosistem</label>
+          <label class="opsi"><input type="radio" name="pg9" value="c"> c. Komponen abiotik tidak memengaruhi biotik</label>
+          <label class="opsi"><input type="radio" name="pg9" value="d"> d. Ekosistem buatan selalu lebih stabil daripada alami</label></div>
+        <div class="soal"><p class="tanya">10. Menurut QS. Ar-Rum [30]: 41, kerusakan di darat dan laut sebagian besar disebabkan oleh...</p>
+          <label class="opsi"><input type="radio" name="pg10" value="a"> a. Bencana alam semata</label>
+          <label class="opsi"><input type="radio" name="pg10" value="b"> b. Perbuatan tangan manusia</label>
+          <label class="opsi"><input type="radio" name="pg10" value="c"> c. Siklus matahari</label>
+          <label class="opsi"><input type="radio" name="pg10" value="d"> d. Letusan gunung berapi</label></div>
+      </div>
+
+      <!-- BAGIAN B -->
+      <div class="fieldset">
+        <legend>✍️ Bagian B – Essay (Skor 20/soal)</legend>
+        <div class="soal"><p class="tanya">1. Jelaskan pengertian ekosistem menurut Tansley dan Odum, lalu berikan satu contoh ekosistem konkret di lingkungan sekolah/rumahmu beserta komponen-komponennya!</p>
+          <textarea name="essay1" id="e1" placeholder="Tulis jawabanmu di sini (minimal 2 kalimat)..."></textarea></div>
+        <div class="soal"><p class="tanya">2. Bedakan komponen biotik dan abiotik! Berikan masing-masing 3 contoh dan jelaskan bagaimana keduanya saling memengaruhi!</p>
+          <textarea name="essay2" id="e2" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">3. Jelaskan peran produsen, konsumen, dan dekomposer! Apa yang akan terjadi pada suatu ekosistem jika seluruh dekomposer hilang?</p>
+          <textarea name="essay3" id="e3" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">4. Bandingkan ekosistem alami dan ekosistem buatan dari aspek keanekaragaman hayati, kestabilan, dan ketergantungan pada manusia!</p>
+          <textarea name="essay4" id="e4" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">5. Kaitkan QS. Ar-Rum [30]: 41 dengan kondisi lingkungan di sekitarmu! Tuliskan 3 aksi nyata yang dapat kamu lakukan sebagai pelajar untuk menjaga keseimbangan ekosistem.</p>
+          <textarea name="essay5" id="e5" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+      </div>
+
+      <!-- HASIL -->
+      <div class="hasil" id="hasil">
+        <div class="angka" id="skorTotal">0</div>
+        <div class="rincian" id="rincian"></div>
+        <div class="predikat" id="predikat"></div>
+        <div class="feedback" id="feedback"></div>
+      </div>
+      <div class="status-kirim" id="statusKirim"></div>
+
+      <!-- TOMBOL AKSI -->
+      <div class="aksi">
+        <button type="button" class="btn btn-kirim" onclick="kirimDanLihatHasil()">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+        <button type="button" class="btn btn-hijau" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+        <button type="button" class="btn btn-hijau" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+        <button type="button" class="btn btn-kecil" style="background:#fff;border:2px solid var(--hijau-gelap);color:var(--hijau-gelap)" onclick="kirimEmailDosen()">✉️ KIRIM EMAIL DOSEN</button>
+        <button type="reset" class="btn btn-merah" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="footnav">
+    <a href="index.html">← Kembali ke Daftar Bab</a> |
+    <a href="#top">↑ Ke Atas</a> |
+    <a href="2.html">Pertemuan 2: Komponen Biotik dan Abiotik serta Perannya →</a>
+  </div>
+
+</div>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <p>© 2026 Monika Eka Putri, S.Pd. — SMA IT ABI CENTER | 📧 <a href="mailto:monikaekaputri23@gmail.com">monikaekaputri23@gmail.com</a><br>
+    Buku BIOLOGI • Bab 1 – Pertemuan 1 dari 18</p>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   UJI FORMATIF — PENILAIAN OTOMATIS + PENGIRIMAN FORMSUBMIT.CO
+   Email tujuan: monikaekaputri23@gmail.com
+   CATATAN AKTIVASI: Saat pertama kali digunakan, FormSubmit akan
+   mengirim email aktivasi ke monikaekaputri23@gmail.com. Klik
+   tombol "Activate" pada email tersebut satu kali. Setelah aktif,
+   semua hasil uji otomatis masuk sebagai email baru terformat tabel.
+   ============================================================ */
+
+const KUNCI_PG = { pg1:'b', pg2:'a', pg3:'c', pg4:'b', pg5:'c', pg6:'a', pg7:'b', pg8:'c', pg9:'a', pg10:'b' };
+
+const KATA_KUNCI = {
+  e1: ['ekosistem','tansley','odum','interaksi','biotik','abiotik','satu kesatuan','lingkungan','komponen','contoh'],
+  e2: ['biotik','abiotik','hidup','makhluk','cahaya','air','suhu','tanah','produsen','konsumen','dekomposer','pengaruh','menentukan'],
+  e3: ['produsen','fotosintesis','konsumen','dekomposer','mengurai','organik','anorganik','hara','menumpuk','mati','siklus'],
+  e4: ['alami','buatan','keanekaragaman','stabil','intervensi','manusia','sawah','kolam','hutan','danau','produktivitas','rentan'],
+  e5: ['ar-rum','kerusakan','manusia','tangan','aksi','menanam','sampah','hemat','3r','menghemat','pelestarian','khalifah','menjaga','mengurangi']
+};
+
+function hitungSkor(){
+  // Bagian A
+  let benar = 0, detailPG = [];
+  for (const [q,kunci] of Object.entries(KUNCI_PG)){
+    const sel = document.querySelector(`input[name="${q}"]:checked`);
+    const jawab = sel ? sel.value : '(kosong)';
+    const ok = jawab === kunci;
+    if (ok) benar++;
+    detailPG.push(`${q.replace('pg','Soal ')}: ${ok ? '✔️ benar' : '✘ salah (kunci: '+kunci+')'}`);
+  }
+  const skorA = benar * 10;
+
+  // Bagian B (penilaian berbasis kata kunci)
+  let skorB = 0, detailEssay = [];
+  for (const [id,kw] of Object.entries(KATA_KUNCI)){
+    const teks = (document.getElementById(id).value || '').toLowerCase();
+    const cocok = kw.filter(k => teks.includes(k));
+    const s = Math.min(20, Math.round(20 * cocok.length / Math.max(kw.length,1)));
+    skorB += s;
+    detailEssay.push(`${id.toUpperCase().replace('E','Essay ')}: ${s}/20 — kata kunci terdeteksi: ${cocok.length}/${kw.length}`);
+  }
+
+  const total = Math.round((skorA + skorB) / 2);
+  let predikat;
+  if (total >= 90) predikat = 'A — Sangat Kompeten 🌟';
+  else if (total >= 80) predikat = 'B — Kompeten ✅';
+  else if (total >= 70) predikat = 'C — Cukup (perlu penguatan) 📖';
+  else predikat = 'D — Perlu Remedial 🔁';
+
+  return { skorA, skorB, total, predikat, benar, detailPG, detailEssay };
+}
+
+function validasi(){
+  const peringatan = document.getElementById('peringatan');
+  const pesan = [];
+  const nama = document.getElementById('nama').value.trim();
+  const nis = document.getElementById('nis').value.trim();
+  const kelas = document.getElementById('kelas').value;
+  const tanggal = document.getElementById('tanggal').value;
+  if (!nama) pesan.push('Nama Lengkap belum diisi.');
+  if (!nis) pesan.push('NIS/NISN belum diisi.');
+  if (!kelas) pesan.push('Kelas belum dipilih.');
+  if (!tanggal) pesan.push('Tanggal Ujian belum diisi.');
+  for (let i=1;i<=10;i++){ if(!document.querySelector(`input[name="pg${i}"]:checked`)) pesan.push(`Soal PG ${i} belum dijawab.`); }
+  for (let i=1;i<=5;i++){ if((document.getElementById('e'+i).value||'').trim().length < 15) pesan.push(`Essay ${i} belum dijawab (minimal 15 karakter).`); }
+
+  if (pesan.length){
+    peringatan.style.display = 'block';
+    peringatan.innerHTML = '⚠️ Mohon lengkapi data dan jawaban terlebih dahulu!<br>' + pesan.map(p=>'• '+p).join('<br>');
+    peringatan.scrollIntoView({behavior:'smooth', block:'center'});
+    return false;
+  }
+  peringatan.style.display = 'none';
+  return true;
+}
+
+function tampilkanHasil(h){
+  const box = document.getElementById('hasil');
+  box.style.display = 'block';
+  document.getElementById('skorTotal').textContent = h.total;
+  document.getElementById('rincian').innerHTML =
+    `Bagian A (PG): <strong>${h.benar}/10 benar → ${h.skorA}/100</strong> &nbsp;|&nbsp; Bagian B (Essay): <strong>${h.skorB}/100</strong> &nbsp;|&nbsp; Skor Total: <strong>${h.total}/100</strong>`;
+  document.getElementById('predikat').textContent = h.predikat;
+  document.getElementById('feedback').innerHTML =
+    '<strong>📌 Rincian Penilaian:</strong><br>' +
+    h.detailPG.join('<br>') + '<br><br>' + h.detailEssay.join('<br>') +
+    '<br><em>Catatan: skor essay berbasis kata kunci; guru akan memverifikasi ulang jawaban Anda.</em>';
+  box.scrollIntoView({behavior:'smooth', block:'center'});
+}
+
+function siapkanDataTersembunyi(h){
+  document.getElementById('skorAHidden').value = h.skorA;
+  document.getElementById('skorBHidden').value = h.skorB;
+  document.getElementById('skorTotalHidden').value = h.total;
+  document.getElementById('predikatHidden').value = h.predikat;
+  document.getElementById('subjekEmail').value =
+    `Hasil Uji Formatif 1 — ${document.getElementById('nama').value} (${document.getElementById('kelas').value}) — Skor ${h.total}/100`;
+}
+
+function status(msg, ok){
+  const s = document.getElementById('statusKirim');
+  s.style.display = 'block';
+  s.className = 'status-kirim ' + (ok ? 'sukses' : 'gagal');
+  s.innerHTML = msg;
+}
+
+async function kirimDanLihatHasil(){
+  if (!validasi()) return;
+  const h = hitungSkor();
+  tampilkanHasil(h);
+  siapkanDataTersembunyi(h);
+
+  const form = document.getElementById('formUji');
+  const fd = new FormData(form);
+  status('⏳ Mengirim jawaban ke email guru…', true);
+  try {
+    const res = await fetch('https://formsubmit.co/ajax/monikaekaputri23@gmail.com', {
+      method: 'POST', body: fd
+    });
+    const data = await res.json();
+    if (data.success === 'true' || data.success === true) {
+      status('✅ Jawaban berhasil dikirim ke <strong>monikaekaputri23@gmail.com</strong>. Skor Anda telah tersimpan di atas.', true);
+    } else {
+      throw new Error(data.message || 'Gagal');
+    }
+  } catch (err) {
+    status('⚠️ Pengiriman otomatis gagal ('+err.message+'). Skor tetap tampil di layar. Silakan gunakan tombol <strong>KIRIM EMAIL DOSEN</strong> sebagai alternatif.', false);
+  }
+}
+
+function kirimEmailDosen(){
+  if (!validasi()) return;
+  const h = hitungSkor();
+  tampilkanHasil(h);
+  siapkanDataTersembunyi(h);
+  // Submit normal (buka tab baru) → FormSubmit mengirim email + halaman ucapan terima kasih
+  document.getElementById('formUji').submit();
+}
+
+function unduhPDF(){
+  if (!validasi()) return;
+  const h = hitungSkor(); tampilkanHasil(h);
+  // Cetak halaman → "Save as PDF"
+  setTimeout(() => window.print(), 300);
+}
+
+function unduhSkor(){
+  if (!validasi()) return;
+  const h = hitungSkor(); tampilkanHasil(h);
+  const w = window.open('', '_blank');
+  w.document.write(`<!DOCTYPE html><html><head><title>Skor Uji Formatif 1</title>
+    <style>body{font-family:Segoe UI,Arial;padding:40px;color:#1f2937}
+    .box{border:2px solid #16a34a;border-radius:12px;padding:28px;max-width:640px;margin:auto}
+    h1{color:#14532d;font-size:1.3rem} .skor{font-size:2.6rem;font-weight:800;color:#14532d}
+    table{width:100%;border-collapse:collapse;margin-top:14px} td,th{border:1px solid #d1d5db;padding:8px;font-size:.9rem;text-align:left}</style>
+    </head><body><div class="box">
+    <h1>📊 Skor Uji Formatif — Pertemuan 1: Pengertian Ekosistem dan Komponen Penyusun Ekosistem</h1>
+    <p>Buku BIOLOGI — Monika Eka Putri, S.Pd. | SMA IT ABI CENTER</p>
+    <table>
+      <tr><th>Nama</th><td>${document.getElementById('nama').value}</td></tr>
+      <tr><th>NIS/NISN</th><td>${document.getElementById('nis').value}</td></tr>
+      <tr><th>Kelas</th><td>${document.getElementById('kelas').value}</td></tr>
+      <tr><th>Tanggal</th><td>${document.getElementById('tanggal').value}</td></tr>
+      <tr><th>Bagian A (PG)</th><td>${h.skorA}/100</td></tr>
+      <tr><th>Bagian B (Essay)</th><td>${h.skorB}/100</td></tr>
+      <tr><th>Skor Total</th><td class="skor">${h.total}/100</td></tr>
+      <tr><th>Predikat</th><td>${h.predikat}</td></tr>
+    </table>
+    <p style="margin-top:18px;font-size:.8rem;color:#6b7280">Dokumen ini dihasilkan otomatis oleh sistem uji formatif e-book BIOLOGI. Simpan sebagai PDF melalui menu cetak browser (Ctrl/Cmd + P).</p>
+    </div><script>window.print()</script></body></html>`);
+  w.document.close();
+}
+
+function mulaiUlang(){
+  document.getElementById('hasil').style.display = 'none';
+  document.getElementById('statusKirim').style.display = 'none';
+  document.getElementById('peringatan').style.display = 'none';
+  document.querySelectorAll('.opsi.terpilih').forEach(o=>o.classList.remove('terpilih'));
+}
+
+// highlight opsi terpilih
+document.querySelectorAll('.opsi input[type=radio]').forEach(r=>{
+  r.addEventListener('change', ()=>{
+    r.closest('.soal').querySelectorAll('.opsi').forEach(o=>o.classList.remove('terpilih'));
+    r.closest('.opsi').classList.add('terpilih');
+  });
+});
+</script>
+
+</body>
+</html>

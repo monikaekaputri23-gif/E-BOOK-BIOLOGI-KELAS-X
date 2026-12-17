@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 11: Pencemaran Lingkungan - Air, Udara, dan Tanah — BIOLOGI</title>
+<meta name="description" content="Materi Pertemuan 11 Buku BIOLOGI: Pencemaran lingkungan (air, udara, tanah), parameter pencemaran, sumber polutan, dampak terhadap ekosistem dan kesehatan, bioremediasi, serta perspektif Islam tentang pelestarian lingkungan.">
+<style>
+  :root{
+    --hijau-gelap:#14532d; --hijau:#16a34a; --hijau-muda:#dcfce7; --krem:#f0fdf4;
+    --teks:#1f2937; --abu:#6b7280; --biru:#e0f2fe; --biru-tks:#075985;
+    --ungu:#f3e8ff; --ungu-tks:#6b21a8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}
+  html{scroll-behavior:smooth}
+  body{color:var(--teks);background:var(--krem);line-height:1.7}
+  a{text-decoration:none}
+  .container{width:min(980px,94%);margin:0 auto}
+
+  nav{position:sticky;top:0;z-index:50;background:rgba(20,83,45,.97);backdrop-filter:blur(6px)}
+  nav .container{display:flex;justify-content:space-between;align-items:center;padding:13px 0;flex-wrap:wrap;gap:8px}
+  .logo{color:#fff;font-weight:800;font-size:1.05rem}
+  .logo span{color:#86efac}
+  nav ul{display:flex;gap:18px;list-style:none;flex-wrap:wrap}
+  nav ul a{color:#d1fae5;font-size:.88rem;font-weight:600;transition:.2s}
+  nav ul a:hover{color:#fff}
+
+  header.bab{background:linear-gradient(135deg,#14532d,#166534 60%,#15803d);color:#fff;padding:64px 0 56px;text-align:center}
+  header.bab .label{display:inline-block;background:rgba(134,239,172,.2);border:1px solid rgba(134,239,172,.6);color:#bbf7d0;padding:5px 18px;border-radius:999px;font-weight:700;font-size:.85rem;margin-bottom:16px}
+  header.bab h1{font-size:clamp(1.6rem,4vw,2.5rem);margin-bottom:12px;line-height:1.25}
+  header.bab p{color:#dcfce7;max-width:680px;margin:0 auto 26px}
+  .btn{display:inline-block;padding:12px 24px;border-radius:10px;font-weight:700;transition:.25s;margin:5px}
+  .btn-primary{background:#86efac;color:#14532d}
+  .btn-primary:hover{background:#bbf7d0;transform:translateY(-2px)}
+  .btn-outline{border:2px solid #86efac;color:#86efac}
+  .btn-outline:hover{background:#86efac;color:#14532d}
+  .btn-kecil{padding:9px 18px;font-size:.85rem}
+
+  main{padding:48px 0}
+  .section{background:#fff;border-radius:14px;padding:34px;margin-bottom:30px;box-shadow:0 6px 20px rgba(20,83,45,.07)}
+  .section h2{color:var(--hijau-gelap);font-size:1.5rem;margin-bottom:16px;padding-bottom:10px;border-bottom:3px solid var(--hijau)}
+  .section h3{color:var(--hijau);font-size:1.15rem;margin:22px 0 10px}
+  .section h4{color:var(--hijau-gelap);font-size:1.02rem;margin:18px 0 8px}
+  .section p{margin-bottom:12px;text-align:justify}
+  .section ul,.section ol{margin:0 0 14px 26px}
+  .section li{margin-bottom:6px}
+  .section strong{color:var(--hijau-gelap)}
+
+  .box{border-radius:12px;padding:20px 22px;margin:18px 0;border-left:6px solid}
+  .box .judul{font-weight:800;margin-bottom:8px}
+  .box-konsep{background:var(--hijau-muda);border-color:var(--hijau)}
+  .box-kasus{background:var(--biru);border-color:var(--biru-tks)}
+  .box-kasus .judul{color:var(--biru-tks)}
+  .box-refleksi{background:var(--ungu);border-color:var(--ungu-tks)}
+  .box-refleksi .judul{color:var(--ungu-tks)}
+  .box-dalil{background:#ecfdf5;border:1px solid #059669;border-left:6px solid #059669}
+  .box-dalil .judul{color:#047857}
+  .box-dalil .arab{font-size:1.35rem;text-align:right;direction:rtl;font-family:'Traditional Arabic','Scheherazade New',serif;line-height:2;margin:8px 0;color:#065f46}
+  .box-dalil .terjemah{font-style:italic;color:#374151}
+  .box-dalil .sumber{font-size:.85rem;color:var(--abu);margin-top:6px}
+  .box-tips{background:#fefce8;border-color:#eab308}
+  .box-tips .judul{color:#a16207}
+  .box-waspada{background:#fef2f2;border-color:#dc2626}
+  .box-waspada .judul{color:#b91c1c}
+  .box-video{background:#111827;color:#e5e7eb;text-align:center;padding:26px}
+  .box-video .judul{color:#fbbf24}
+  .box-video small{color:#9ca3af}
+
+  .tabel-wrap{overflow-x:auto;margin:16px 0}
+  table{width:100%;border-collapse:collapse;font-size:.92rem;background:#fff}
+  th{background:var(--hijau-gelap);color:#fff;padding:11px 12px;text-align:left}
+  td{padding:10px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top}
+  tr:nth-child(even) td{background:#f8fafc}
+  table.kunci td:first-child{font-weight:700;color:var(--hijau-gelap)}
+
+  .uji{background:#fff;border-radius:14px;padding:34px;box-shadow:0 6px 20px rgba(20,83,45,.1);border-top:6px solid var(--hijau-gelap)}
+  .uji h2{color:var(--hijau-gelap);text-align:center;font-size:1.5rem;margin-bottom:6px}
+  .uji .sub{text-align:center;color:var(--abu);font-size:.9rem;margin-bottom:22px}
+  .fieldset{border:2px solid var(--hijau-muda);border-radius:12px;padding:20px;margin-bottom:22px}
+  .fieldset legend{font-weight:800;color:var(--hijau-gelap);padding:0 10px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font-weight:600;font-size:.9rem;margin-bottom:5px;color:#374151}
+  input[type=text],input[type=date],select,textarea{width:100%;padding:11px 13px;border:1.5px solid #d1d5db;border-radius:8px;font-size:.95rem;font-family:inherit;background:#fff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--hijau);box-shadow:0 0 0 3px rgba(22,163,74,.15)}
+  textarea{min-height:90px;resize:vertical}
+  .soal{margin-bottom:20px;padding-bottom:14px;border-bottom:1px dashed #e5e7eb}
+  .soal p.tanya{font-weight:600;margin-bottom:10px}
+  .opsi{display:block;margin-bottom:7px;padding:9px 13px;border:1.5px solid #e5e7eb;border-radius:8px;cursor:pointer;transition:.15s;font-size:.93rem}
+  .opsi:hover{border-color:var(--hijau);background:var(--krem)}
+  .opsi input{margin-right:10px;accent-color:var(--hijau)}
+  .opsi.terpilih{border-color:var(--hijau);background:var(--hijau-muda)}
+  .wajib{color:#dc2626}
+  .peringatan{display:none;background:#fef2f2;border:1.5px solid #fca5a5;color:#b91c1c;padding:14px 18px;border-radius:10px;margin-bottom:18px;font-weight:600}
+  .hasil{display:none;background:var(--hijau-muda);border:2px solid var(--hijau);border-radius:12px;padding:24px;margin:20px 0;text-align:center}
+  .hasil .angka{font-size:3rem;font-weight:800;color:var(--hijau-gelap)}
+  .hasil .rincian{color:#374151;margin:8px 0}
+  .hasil .predikat{display:inline-block;background:var(--hijau-gelap);color:#fff;padding:6px 20px;border-radius:999px;font-weight:700;margin-top:8px}
+  .hasil .feedback{text-align:left;margin-top:16px;font-size:.9rem;background:#fff;border-radius:10px;padding:16px}
+  .aksi{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
+  .aksi .btn{margin:0;font-size:.9rem}
+  .btn-kirim{background:var(--hijau-gelap);color:#fff}
+  .btn-kirim:hover{background:#166534}
+  .btn-hijau{background:var(--hijau);color:#fff}
+  .btn-hijau:hover{background:#15803d}
+  .btn-merah{background:#fff;border:2px solid #dc2626;color:#dc2626}
+  .btn-merah:hover{background:#dc2626;color:#fff}
+  .status-kirim{display:none;margin-top:14px;padding:12px 16px;border-radius:10px;font-weight:600;text-align:center}
+  .sukses{background:#dcfce7;color:#166534;border:1.5px solid #86efac}
+  .gagal{background:#fef2f2;color:#b91c1c;border:1.5px solid #fca5a5}
+
+  .footnav{text-align:center;margin:34px 0;font-size:.95rem}
+  .footnav a{color:var(--hijau-gelap);font-weight:700}
+  .footnav a:hover{text-decoration:underline}
+
+  footer.site{background:#0f2e1c;color:#9ca3af;text-align:center;padding:28px 0;font-size:.85rem}
+  footer.site a{color:#86efac}
+
+  @media(max-width:700px){.grid2{grid-template-columns:1fr}}
+  @media print{
+    nav,.btn,header.bab .aksi-top,.footnav,.aksi,.status-kirim,.peringatan{display:none!important}
+    .section,.uji{box-shadow:none;border:1px solid #ddd}
+    body{background:#fff}
+  }
+</style>
+</head>
+<body id="top">
+
+<nav>
+  <div class="container">
+    <div class="logo">🌿 BIOLOGI <span>— SMA IT ABI CENTER</span></div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+      <li><a href="respon-pembaca.html" target="_blank">Respon Pembaca</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="bab">
+  <div class="container">
+    <span class="label">📗 BAB 2 • Pertemuan 11 dari 18</span>
+    <h1>Pencemaran Lingkungan: Pencemaran Air, Udara, dan Tanah</h1>
+    <p>Menganalisis tiga bentuk utama pencemaran lingkungan — air, udara, dan tanah — beserta sumber polutan, parameter pengukuran, dampak terhadap ekosistem dan kesehatan manusia, serta teknologi remediasi (bioremediasi, fitoremediasi) — dilengkapi studi kasus Indonesia dan perspektif Islam tentang larangan merusak alam.</p>
+    <div class="aksi-top">
+      <a class="btn btn-outline btn-kecil" href="10.html">← Pertemuan 10</a>
+      <a class="btn btn-primary btn-kecil" href="#sub1">📖 Mulai Membaca</a>
+      <a class="btn btn-outline btn-kecil" href="12.html">Pertemuan 12 →</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="container">
+
+  <!-- PENDAHULUAN -->
+  <div class="section">
+    <h2>Pendahuluan</h2>
+    <p>Pada Pertemuan 9 dan 10, kita telah memahami pengertian lingkungan hidup dan faktor-faktor penyebab perubahannya. Salah satu bentuk perubahan lingkungan yang paling merugikan adalah <strong>pencemaran (polusi)</strong> — masuknya zat, energi, atau komponen lain ke dalam lingkungan yang menyebabkan penurunan kualitas lingkungan dan membahayakan kehidupan.</p>
+    <p>Pencemaran dapat terjadi pada tiga media utama: <strong>air</strong> (sungai, danau, laut, air tanah), <strong>udara</strong> (atmosfer), dan <strong>tanah</strong> (litosfer). Setiap jenis pencemaran memiliki sumber, polutan, parameter pengukuran, dan dampak yang berbeda. Namun, ketiganya saling berkaitan — pencemaran udara dapat menyebabkan hujan asam yang mencemari air dan tanah; pencemaran air dapat merembes ke tanah; dan pencemaran tanah dapat mencemari air tanah.</p>
+    <p>Pertemuan ini akan membahas ketiga jenis pencemaran secara mendalam, dilengkapi parameter pengukuran kualitas lingkungan, teknologi remediasi, studi kasus nyata dari Indonesia, serta perspektif Islam tentang larangan merusak alam. Pemahaman ini menjadi fondasi untuk materi selanjutnya: jenis limbah dan sumber pencemaran (Pertemuan 12), pemanasan global (Pertemuan 13), dan upaya pelestarian (Pertemuan 15-17).</p>
+
+    <div class="box box-video">
+      <div class="judul">🎬 Video: Pencemaran Lingkungan — Air, Udara, dan Tanah</div>
+      <p>Saksikan bagaimana pencemaran terjadi dan dampaknya terhadap ekosistem serta kesehatan manusia.</p>
+      <small>Sumber: Youtube / Kanal Pendidikan Biologi</small>
+    </div>
+
+    <div class="box box-konsep">
+      <div class="judul">🔑 Konsep Kunci</div>
+      <p><strong>Pencemaran (Polusi):</strong> Masuknya zat, energi, atau komponen lain ke dalam lingkungan yang menyebabkan penurunan kualitas dan membahayakan kehidupan.</p>
+      <p><strong>Polutan:</strong> Zat atau bahan yang menyebabkan pencemaran (bahan kimia, logam berat, partikel, suara, panas).</p>
+      <p><strong>BOD (Biochemical Oxygen Demand):</strong> Jumlah oksigen terlarut yang dibutuhkan mikroorganisme untuk menguraikan bahan organik dalam air.</p>
+      <p><strong>COD (Chemical Oxygen Demand):</strong> Jumlah oksigen yang dibutuhkan untuk mengoksidasi bahan organik secara kimiawi.</p>
+      <p><strong>DO (Dissolved Oxygen):</strong> Jumlah oksigen terlarut dalam air — indikator kesehatan perairan.</p>
+      <p><strong>Bioremediasi:</strong> Penggunaan mikroorganisme untuk menguraikan polutan.</p>
+      <p><strong>Fitoremediasi:</strong> Penggunaan tumbuhan untuk menyerap dan mendetoksifikasi polutan.</p>
+    </div>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 1: Tragedi Minamata — Pencemaran Merkuri di Jepang</div>
+      <p>Pada 1950-an, pabrik kimia Chisso di Minamata, Jepang, membuang limbah mengandung <strong>merkuri (Hg)</strong> ke teluk. Merkuri terakumulasi dalam ikan dan kerang yang dikonsumsi warga. Akibatnya, lebih dari 2.000 orang mengalami <strong>penyakit Minamata</strong>: kerusakan saraf, kelumpuhan, kebutaan, cacat lahir, dan kematian. Kasus ini menjadi simbol bahaya pencemaran logam berat dan biomagnifikasi dalam rantai makanan.</p>
+      <p><strong>Pembelajaran:</strong> Pencemaran tidak hanya merusak lingkungan, tetapi juga mengancam kesehatan manusia secara langsung. Dampaknya dapat berlangsung lintas generasi.</p>
+    </div>
+
+    <div class="box box-refleksi">
+      <div class="judul">💭 Refleksi & Tadabbur: Air sebagai Sumber Kehidupan yang Harus Dijaga</div>
+      <p>Allah SWT berfirman dalam QS. Al-Furqan [25]: 48-49: <em>"Dan Dialah yang meniupkan angin sebagai pembawa berita gembira sebelum kedatangan rahmat-Nya (hujan); dan Kami turunkan dari langit air yang amat bersih, agar Kami menghidupkan dengan air itu negeri (tanah) yang mati..."</em> Air yang "amat bersih" (thahuran) adalah anugerah Allah yang harus dijaga kemurniannya. Mencemari air adalah bentuk pengkhianatan terhadap anugerah ini.</p>
+    </div>
+  </div>
+
+  <!-- 1.1 -->
+  <div class="section" id="sub1">
+    <h2>1.1 Landasan Teoretis: Pengertian dan Klasifikasi Pencemaran</h2>
+
+    <h3>1.1.1 Definisi Pencemaran</h3>
+    <p>Menurut <strong>UU No. 32 Tahun 2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup</strong>, pencemaran lingkungan hidup adalah masuk atau dimasukkannya makhluk hidup, zat, energi, dan/atau komponen lain ke dalam lingkungan hidup oleh kegiatan manusia sehingga melampaui baku mutu lingkungan hidup yang telah ditetapkan.</p>
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Sumber</th><th>Definisi Pencemaran</th></tr>
+        <tr><td>UU No. 32 Tahun 2009</td><td>Masuknya zat/energi/komponen lain ke lingkungan oleh kegiatan manusia sehingga melampaui baku mutu.</td></tr>
+        <tr><td>WHO (1971)</td><td>Perubahan lingkungan yang tidak menguntungkan akibat masuknya zat asing atau meningkatnya zat tertentu.</td></tr>
+        <tr><td>Odum (1971)</td><td>Perubahan fisik, kimia, atau biologi yang tidak diinginkan dalam lingkungan.</td></tr>
+        <tr><td>Emil Salim (1990)</td><td>Masuknya makhluk hidup, zat, energi, atau komponen lain ke lingkungan sehingga kualitasnya turun.</td></tr>
+      </table>
+    </div>
+
+    <h3>1.1.2 Klasifikasi Pencemaran</h3>
+    <p>Pencemaran dapat diklasifikasikan berdasarkan:</p>
+    <ul>
+      <li><strong>Berdasarkan media:</strong> Pencemaran air, udara, tanah, suara, cahaya, panas, radioaktif.</li>
+      <li><strong>Berdasarkan sumber:</strong> Pencemaran alami (gunung meletus, kebakaran hutan alami) dan antropogenik (aktivitas manusia).</li>
+      <li><strong>Berdasarkan sifat polutan:</strong> Biodegradable (dapat terurai, seperti sampah organik) dan non-biodegradable (tidak dapat terurai, seperti plastik, logam berat).</li>
+      <li><strong>Berdasarkan tingkat:</strong> Pencemaran primer (langsung dari sumber) dan sekunder (hasil reaksi polutan di lingkungan, seperti hujan asam).</li>
+    </ul>
+
+    <h3>1.1.3 Sejarah Kesadaran tentang Pencemaran</h3>
+    <ul>
+      <li><strong>1952:</strong> Great Smog of London — kabut asap membunuh 12.000 orang, memicu Clean Air Act 1956.</li>
+      <li><strong>1956:</strong> Tragedi Minamata (Jepang) — pencemaran merkuri.</li>
+      <li><strong>1962:</strong> Rachel Carson mempublikasikan <em>Silent Spring</em> tentang bahaya DDT.</li>
+      <li><strong>1969:</strong> Tumpahan minyak Santa Barbara (AS) memicu gerakan lingkungan modern.</li>
+      <li><strong>1972:</strong> Konferensi Stockholm — pertemuan global pertama tentang lingkungan.</li>
+      <li><strong>1984:</strong> Tragedi Bhopal (India) — kebocoran gas metil isosianat, 8.000+ meninggal.</li>
+      <li><strong>1986:</strong> Bencana Chernobyl (Ukraina) — kebocoran nuklir.</li>
+      <li><strong>2010:</strong> Tumpahan minyak Deepwater Horizon (Teluk Meksiko).</li>
+    </ul>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 1 — Larangan Merusak Lingkungan</div>
+      <div class="arab">وَلَا تُفْسِدُوا فِي الْأَرْضِ بَعْدَ إِصْلَاحِهَا</div>
+      <p class="terjemah">"Dan janganlah kamu membuat kerusakan di muka bumi, sesudah (Allah) memperbaikinya." (QS. Al-A'raf [7]: 56)</p>
+      <p class="sumber">Ayat ini adalah larangan eksplisit terhadap pencemaran lingkungan. Allah telah menciptakan bumi dalam keseimbangan sempurna; mencemari air, udara, dan tanah adalah bentuk <em>fasad</em> (kerusakan) yang dilarang.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 2 — Kerusakan Akibat Perbuatan Manusia</div>
+      <div class="arab">ظَهَرَ الْفَسَادُ فِي الْبَرِّ وَالْبَحْرِ بِمَا كَسَبَتْ أَيْدِي النَّاسِ</div>
+      <p class="terjemah">"Telah tampak kerusakan di darat dan di laut disebabkan karena perbuatan tangan manusia..." (QS. Ar-Rum [30]: 41)</p>
+      <p class="sumber">"Laut" (al-bahr) dalam ayat ini dapat merujuk pada pencemaran air, sementara "darat" (al-barr) merujuk pada pencemaran tanah dan udara. Ayat ini secara eksplisit mengaitkan pencemaran dengan perbuatan manusia.</p>
+    </div>
+  </div>
+
+  <!-- 1.2 -->
+  <div class="section">
+    <h2>1.2 Pencemaran Air</h2>
+    <p><strong>Pencemaran air</strong> adalah masuknya zat, energi, atau komponen lain ke dalam perairan (sungai, danau, laut, air tanah) yang menyebabkan penurunan kualitas air dan membahayakan kehidupan akuatik serta manusia.</p>
+
+    <h3>1.2.1 Sumber Pencemaran Air</h3>
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Jenis Sumber</th><th>Contoh Polutan</th><th>Sumber Spesifik</th></tr>
+        <tr><td>Domestik</td><td>Sampah organik, deterjen, tinja, mikroplastik</td><td>Limbah rumah tangga, pemukiman</td></tr>
+        <tr><td>Industri</td><td>Logam berat (Hg, Pb, Cd), bahan kimia beracun, pewarna</td><td>Pabrik tekstil, pertambangan, kimia</td></tr>
+        <tr><td>Pertanian</td><td>Pupuk (nitrat, fosfat), pestisida, herbisida</td><td>Lahan pertanian, perkebunan</td></tr>
+        <tr><td>Pertambangan</td><td>Merkuri, sianida, asam tambang</td><td>Tambang emas, batubara</td></tr>
+        <tr><td>Tumpahan Minyak</td><td>Minyak mentah, produk petroleum</td><td>Kecelakaan tanker, kebocoran pipa</td></tr>
+        <tr><td>Alami</td><td>Sedimen, mineral, abu vulkanik</td><td>Erosi, letusan gunung berapi</td></tr>
+      </table>
+    </div>
+
+    <h3>1.2.2 Parameter Pencemaran Air</h3>
+    <p>Kualitas air diukur melalui tiga kelompok parameter:</p>
+    <ul>
+      <li><strong>Parameter Fisika:</strong> Suhu, kekeruhan, warna, bau, rasa, TDS (Total Dissolved Solids).</li>
+      <li><strong>Parameter Kimia:</strong> pH, DO (Dissolved Oxygen), BOD (Biochemical Oxygen Demand), COD (Chemical Oxygen Demand), nitrat, fosfat, logam berat.</li>
+      <li><strong>Parameter Biologi:</strong> Keberadaan bakteri <em>E. coli</em>, coliform, fitoplankton, makroinvertebrata.</li>
+    </ul>
+
+    <div class="tabel-wrap">
+      <table class="kunci">
+        <tr><th>Parameter</th><th>Definisi</th><th>Nilai Ideal</th><th>Indikasi</th></tr>
+        <tr><td>DO</td><td>Oksigen terlarut dalam air</td><td>>6 mg/L</td><td>DO rendah = air tercemar bahan organik</td></tr>
+        <tr><td>BOD</td><td>Oksigen yang dibutuhkan mikroba menguraikan bahan organik (5 hari, 20°C)</td><td><3 mg/L</td><td>BOD tinggi = banyak bahan organik</td></tr>
+        <tr><td>COD</td><td>Oksigen yang dibutuhkan untuk mengoksidasi bahan organik secara kimiawi</td><td><10 mg/L</td><td>COD tinggi = banyak polutan organik & anorganik</td></tr>
+        <tr><td>pH</td><td>Tingkat keasaman air</td><td>6.5-8.5</td><td>pH ekstrem membahayakan organisme air</td></tr>
+        <tr><td>E. coli</td><td>Bakteri indikator pencemaran tinja</td><td>0/100 mL</td><td>Ada E. coli = air tercemar tinja</td></tr>
+      </table>
+    </div>
+
+    <h3>1.2.3 Dampak Pencemaran Air</h3>
+    <ul>
+      <li><strong>Eutrofikasi:</strong> Kelebihan nutrisi (N, P) → ledakan alga → oksigen habis → ikan mati.</li>
+      <li><strong>Biomagnifikasi:</strong> Akumulasi polutan (merkuri, DDT) dalam rantai makanan → berbahaya bagi predator puncak.</li>
+      <li><strong>Kematian Biota Air:</strong> DO rendah, racun kimia → ikan, terumbu karang mati.</li>
+      <li><strong>Penyakit pada Manusia:</strong> Kolera, tipus, disentri, hepatitis A dari air tercemar.</li>
+      <li><strong>Krisis Air Bersih:</strong> Air tanah tercemar → kekurangan air minum.</li>
+    </ul>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 2: Pencemaran Sungai Citarum</div>
+      <p>Sungai Citarum di Jawa Barat, sepanjang 295 km, pernah dinobatkan sebagai "sungai paling tercemar di dunia" (Blacksmith Institute, 2008). Penyebab: <strong>(1)</strong> 2.000+ pabrik tekstil membuang limbah tanpa pengolahan; <strong>(2)</strong> Ribuan ton sampah domestik; <strong>(3)</strong> Tambang emas ilegal menggunakan merkuri; <strong>(4)</strong> Pertanian dengan pestisida berlebihan. Dampak: air tidak layak minum, ikan mati, warga terkena penyakit kulit, irigasi tercemar.</p>
+      <p><strong>Upaya Restorasi:</strong> Program Citarum Harum (2018-sekarang) dengan melibatkan TNI. Beberapa pabrik ditutup, IPAL dibangun, kampanye pengurangan sampah. Hasil: kualitas air membaik, tetapi pemulihan penuh membutuhkan dekade.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 3 — Air yang Suci dan Menyucikan</div>
+      <div class="arab">وَهُوَ الَّذِي أَرْسَلَ الرِّيَاحَ بُشْرًا بَيْنَ يَدَيْ رَحْمَتِهِ ۚ وَأَنْزَلْنَا مِنَ السَّمَاءِ مَاءً طَهُورًا</div>
+      <p class="terjemah">"Dan Dialah yang meniupkan angin sebagai pembawa berita gembira sebelum kedatangan rahmat-Nya (hujan); dan Kami turunkan dari langit air yang amat bersih." (QS. Al-Furqan [25]: 48)</p>
+      <p class="sumber">Kata <em>thahuran</em> berarti suci dan menyucikan. Air yang Allah turunkan adalah air bersih yang memberikan kehidupan. Mencemari air adalah bentuk pengkhianatan terhadap anugerah Allah.</p>
+    </div>
+  </div>
+
+  <!-- 1.3 -->
+  <div class="section">
+    <h2>1.3 Pencemaran Udara</h2>
+    <p><strong>Pencemaran udara</strong> adalah masuknya zat, energi, atau komponen lain ke dalam atmosfer yang menyebabkan penurunan kualitas udara dan membahayakan kesehatan manusia, hewan, tumbuhan, serta ekosistem.</p>
+
+    <h3>1.3.1 Sumber Pencemaran Udara</h3>
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Jenis Sumber</th><th>Polutan Utama</th><th>Sumber Spesifik</th></tr>
+        <tr><td>Transportasi</td><td>CO, NOx, HC, partikulat (PM2.5, PM10)</td><td>Kendaraan bermotor, pesawat, kapal</td></tr>
+        <tr><td>Industri</td><td>SO₂, NOx, CO₂, partikulat, VOC</td><td>Pembangkit listrik batubara, pabrik semen, kimia</td></tr>
+        <tr><td>Pertanian</td><td>Metana (CH₄), amonia (NH₃), partikulat</td><td>Peternakan, pembakaran lahan, pupuk</td></tr>
+        <tr><td>Rumah Tangga</td><td>CO, partikulat, VOC</td><td>Memasak dengan kayu, rokok, cat</td></tr>
+        <tr><td>Alami</td><td>Abu vulkanik, debu, pollen, radon</td><td>Gunung berapi, badai debu, kebakaran hutan alami</td></tr>
+      </table>
+    </div>
+
+    <h3>1.3.2 Polutan Udara Utama dan Dampaknya</h3>
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Polutan</th><th>Sumber</th><th>Dampak terhadap Kesehatan</th><th>Dampak terhadap Lingkungan</th></tr>
+        <tr><td>CO₂ (Karbon Dioksida)</td><td>Pembakaran bahan bakar fosil, deforestasi</td><td>Tidak langsung beracun, tetapi memicu perubahan iklim</td><td>Efek rumah kaca, pemanasan global</td></tr>
+        <tr><td>CO (Karbon Monoksida)</td><td>Kendaraan, pembakaran tidak sempurna</td><td>Mengikat hemoglobin → keracunan, kematian</td><td>—</td></tr>
+        <tr><td>SO₂ (Sulfur Dioksida)</td><td>Pembangkit batubara, industri</td><td>ISPA, asma, bronkitis</td><td>Hujan asam, kerusakan vegetasi</td></tr>
+        <tr><td>NOx (Nitrogen Oksida)</td><td>Kendaraan, industri</td><td>ISPA, iritasi mata</td><td>Hujan asam, smog fotokimia</td></tr>
+        <tr><td>PM2.5/PM10</td><td>Kendaraan, industri, kebakaran</td><td>Penyakit paru, jantung, kanker</td><td>Menurunkan visibilitas, fotosintesis</td></tr>
+        <tr><td>CFC (Chlorofluorocarbon)</td><td>AC, kulkas, aerosol</td><td>—</td><td>Merusak lapisan ozon</td></tr>
+        <tr><td>Timbal (Pb)</td><td>Bensin bertimbal (sudah dilarang), industri</td><td>Kerusakan saraf, IQ turun pada anak</td><td>Akumulasi dalam tanah dan air</td></tr>
+      </table>
+    </div>
+
+    <h3>1.3.3 Dampak Pencemaran Udara Skala Global</h3>
+    <ul>
+      <li><strong>Efek Rumah Kaca:</strong> Gas rumah kaca (CO₂, CH₄, N₂O) memerangkap panas → pemanasan global.</li>
+      <li><strong>Penipisan Lapisan Ozon:</strong> CFC merusak ozon (O₃) di stratosfer → sinar UV-B meningkat → kanker kulit, katarak, kerusakan fitoplankton.</li>
+      <li><strong>Hujan Asam:</strong> SO₂ dan NOx bereaksi dengan air hujan → pH turun → merusak bangunan, vegetasi, perairan.</li>
+      <li><strong>Smog:</strong> Campuran asap dan kabut (London smog, Los Angeles smog) → masalah pernapasan.</li>
+    </ul>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 3: Kabut Asap Karhutla 2015</div>
+      <p>Pada 2015, kebakaran hutan dan lahan (karhutla) di Sumatra dan Kalimantan menghasilkan kabut asap yang melanda Indonesia, Singapura, dan Malaysia. Penyebab: <strong>(1)</strong> El Niño kuat (faktor alam); <strong>(2)</strong> Pembakaran lahan untuk perkebunan sawit (faktor manusia). Dampak: 100.000+ titik api, 2,6 juta hektar terbakar, 100.000+ orang meninggal akibat ISPA, emisi CO₂ melebihi emisi harian AS, penerbangan dibatalkan, sekolah diliburkan.</p>
+      <p><strong>Pembelajaran:</strong> Pencemaran udara tidak mengenal batas negara. Kerjasama regional (ASEAN Agreement on Transboundary Haze Pollution) diperlukan untuk mengatasinya.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 4 — Udara sebagai Rahmat Allah</div>
+      <div class="arab">وَأَرْسَلْنَا الرِّيَاحَ لَوَاقِحَ فَأَنْزَلْنَا مِنَ السَّمَاءِ مَاءً فَأَسْقَيْنَاكُمُوهُ</div>
+      <p class="terjemah">"Dan Kami telah meniupkan angin untuk mengawinkan (tumbuh-tumbuhan) dan Kami turunkan hujan dari langit lalu Kami beri minum kamu dengan air itu." (QS. Al-Hijr [15]: 22)</p>
+      <p class="sumber">Angin (udara) adalah rahmat Allah yang mengawinkan tumbuhan dan membawa hujan. Mencemari udara berarti mengganggu rahmat Allah ini.</p>
+    </div>
+  </div>
+
+  <!-- 1.4 -->
+  <div class="section">
+    <h2>1.4 Pencemaran Tanah</h2>
+    <p><strong>Pencemaran tanah</strong> adalah masuknya zat, energi, atau komponen lain ke dalam tanah yang menyebabkan penurunan kualitas tanah dan membahayakan kehidupan organisme tanah, tumbuhan, serta manusia.</p>
+
+    <h3>1.4.1 Sumber Pencemaran Tanah</h3>
+    <ul>
+      <li><strong>Limbah Padat:</strong> Sampah plastik, logam, kaca, karet yang sulit terurai.</li>
+      <li><strong>Bahan Kimia Pertanian:</strong> Pestisida, herbisida, pupuk kimia berlebihan.</li>
+      <li><strong>Limbah Industri:</strong> Logam berat (Pb, Hg, Cd, As), bahan kimia beracun.</li>
+      <li><strong>Limbah B3:</strong> Bahan Berbahaya dan Beracun dari industri, rumah sakit.</li>
+      <li><strong>Tumpahan Minyak:</strong> Dari kecelakaan transportasi, kebocoran pipa.</li>
+      <li><strong>Air Limbah:</strong> Rembesan dari tempat pembuangan akhir (TPA) yang tidakproper.</li>
+    </ul>
+
+    <h3>1.4.2 Polutan Tanah Utama</h3>
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Polutan</th><th>Sumber</th><th>Dampak</th></tr>
+        <tr><td>Logam Berat (Pb, Hg, Cd, As)</td><td>Pertambangan, industri, baterai</td><td>Kerusakan saraf, ginjal, kanker; akumulasi dalam rantai makanan</td></tr>
+        <tr><td>Pestisida Organoklorin (DDT)</td><td>Pertanian</td><td>Persisten, biomagnifikasi, gangguan hormon</td></tr>
+        <tr><td>Plastik & Mikroplastik</td><td>Sampah domestik, industri</td><td>Tidak terurai ratusan tahun, masuk rantai makanan</td></tr>
+        <tr><td>Minyak & Produk Petroleum</td><td>Tumpahan, kebocoran</td><td>Membunuh organisme tanah, mencemari air tanah</td></tr>
+        <tr><td>Limbah Radioaktif</td><td>PLTN, medis, industri</td><td>Merusak DNA, kanker, mutasi genetik</td></tr>
+      </table>
+    </div>
+
+    <h3>1.4.3 Dampak Pencemaran Tanah</h3>
+    <ul>
+      <li><strong>Penurunan Kesuburan:</strong> Tanah tidak dapat mendukung pertumbuhan tanaman.</li>
+      <li><strong>Kematian Organisme Tanah:</strong> Cacing tanah, mikroba, fungi mati → daur nutrisi terganggu.</li>
+      <li><strong>Kontaminasi Air Tanah:</strong> Polutan meresap ke air tanah → air minum tercemar.</li>
+      <li><strong>Biomagnifikasi:</strong> Polutan masuk rantai makanan → berbahaya bagi manusia.</li>
+      <li><strong>Penyakit:</strong> Kanker, kerusakan organ, gangguan perkembangan anak.</li>
+    </ul>
+
+    <h3>1.4.4 Teknologi Remediasi Tanah</h3>
+    <div class="tabel-wrap">
+      <table class="kunci">
+        <tr><th>Teknologi</th><th>Prinsip Kerja</th><th>Contoh Aplikasi</th><th>Kelebihan</th><th>Kekurangan</th></tr>
+        <tr><td>Bioremediasi</td><td>Menggunakan mikroorganisme (bakteri, jamur) untuk menguraikan polutan</td><td>Bakteri <em>Pseudomonas</em> menguraikan tumpahan minyak</td><td>Ramah lingkungan, biaya rendah</td><td>Lambat, hanya untuk polutan tertentu</td></tr>
+        <tr><td>Fitoremediasi</td><td>Menggunakan tumbuhan untuk menyerap, mengakumulasi, atau mendetoksifikasi polutan</td><td>Bunga matahari menyerap logam berat; eceng gondok menyerap logam dari air</td><td>Ramah lingkungan, estetis</td><td>Lambat, terbatas kedalaman akar</td></tr>
+        <tr><td>Ekstraksi Kimia</td><td>Menggunakan bahan kimia untuk melarutkan dan menghilangkan polutan</td><td>Pencucian tanah tercemar logam berat</td><td>Cepat, efektif</td><td>Bisa merusak struktur tanah</td></tr>
+        <tr><td>Insinerasi</td><td>Pembakaran tanah tercemar pada suhu tinggi</td><td>Pengolahan tanah tercemar limbah B3</td><td>Menghancurkan polutan organik</td><td>Emisi udara, biaya tinggi</td></tr>
+        <tr><td>Landfilling</td><td>Mengisolasi tanah tercemar dengan lapisan kedap</td><td>TPA modern dengan liner</td><td>Mencegah penyebaran</td><td>Tidak menghilangkan polutan</td></tr>
+      </table>
+    </div>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 4: Fitoremediasi di Lahan Bekas Tambang</div>
+      <p>Di lahan bekas tambang emas di Kalimantan, tanah tercemar merkuri (Hg) dari proses amalgamasi. Peneliti menggunakan <strong>fitoremediasi</strong> dengan menanam <strong>bunga matahari (<em>Helianthus annuus</em>)</strong> dan <strong>bayam (<em>Amaranthus</em>)</strong> yang mampu menyerap dan mengakumulasi merkuri di jaringan mereka. Setelah beberapa siklus tanam, kadar merkuri dalam tanah turun signifikan. Tanaman yang telah menyerap merkuri kemudian dipanen dan dibakar sebagai limbah B3.</p>
+      <p><strong>Pembelajaran:</strong> Fitoremediasi adalah solusi ramah lingkungan dan biaya rendah untuk remediasi tanah tercemar logam berat.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 5 — Tanah yang Dihadirkan untuk Makhluk</div>
+      <div class="arab">وَالْأَرْضَ وَضَعَهَا لِلْأَنَامِ</div>
+      <p class="terjemah">"Dan Allah telah meratakan bumi untuk makhluk(-Nya)." (QS. Ar-Rahman [55]: 10)</p>
+      <p class="sumber">Bumi (tanah) "diletakkan" (<em>wadha'aha</em>) untuk seluruh makhluk. Mencemari tanah berarti merampas hak makhluk lain untuk hidup di bumi yang Allah sediakan.</p>
+    </div>
+  </div>
+
+  <!-- 1.5 -->
+  <div class="section">
+    <h2>1.5 Perbandingan Pencemaran Air, Udara, dan Tanah</h2>
+
+    <div class="tabel-wrap">
+      <table class="kunci">
+        <tr><th>Aspek</th><th>Pencemaran Air</th><th>Pencemaran Udara</th><th>Pencemaran Tanah</th></tr>
+        <tr><td>Media</td><td>Perairan (sungai, danau, laut, air tanah)</td><td>Atmosfer</td><td>Litosfer (tanah)</td></tr>
+        <tr><td>Polutan Utama</td><td>Bahan organik, logam berat, nutrien, mikroplastik</td><td>CO₂, CO, SO₂, NOx, PM, CFC</td><td>Logam berat, pestisida, plastik, limbah B3</td></tr>
+        <tr><td>Parameter</td><td>DO, BOD, COD, pH, E. coli</td><td>ISI (Indeks Standar Pencemar Udara), konsentrasi polutan</td><td>Kadar logam berat, pH tanah, residu pestisida</td></tr>
+        <tr><td>Dampak Kesehatan</td><td>Kolera, tipus, keracunan logam</td><td>ISPA, asma, kanker paru</td><td>Kanker, kerusakan saraf, gangguan perkembangan</td></tr>
+        <tr><td>Dampak Ekologis</td><td>Eutrofikasi, kematian biota air</td><td>Hujan asam, penipisan ozon, pemanasan global</td><td>Kematian organisme tanah, penurunan kesuburan</td></tr>
+        <tr><td>Kecepatan Penyebaran</td><td>Cepat (mengalir)</td><td>Sangat cepat (angin)</td><td>Lambat (meresap)</td></tr>
+        <tr><td>Remediasi</td><td>IPAL, bioremediasi, fitoremediasi</td><td>Filter, pengurangan emisi, reboisasi</td><td>Bioremediasi, fitoremediasi, ekstraksi kimia</td></tr>
+      </table>
+    </div>
+
+    <h3>1.5.1 Interkoneksi Ketiga Jenis Pencemaran</h3>
+    <p>Ketiga jenis pencemaran saling berkaitan:</p>
+    <ul>
+      <li><strong>Pencemaran udara → hujan asam → pencemaran air & tanah:</strong> SO₂ dan NOx di udara bereaksi dengan air hujan → pH turun → merusak perairan dan tanah.</li>
+      <li><strong>Pencemaran tanah → air tanah:</strong> Polutan di tanah meresap ke air tanah → mencemari sumber air minum.</li>
+      <li><strong>Pencemaran air → tanah:</strong> Air tercemar mengairi lahan → polutan terakumulasi di tanah.</li>
+      <li><strong>Pencemaran tanah → udara:</strong> Polutan volatil (seperti merkuri) menguap dari tanah ke udara.</li>
+    </ul>
+
+    <div class="box box-waspada">
+      <div class="judul">⚠️ Data Pencemaran di Indonesia</div>
+      <ul>
+        <li><strong>40% sungai di Jawa</strong> tercemar berat (KLHK, 2019).</li>
+        <li>Jakarta, Bandung, Surabaya masuk <strong>10 kota dengan polusi udara terburuk</strong> dunia (IQAir, 2023).</li>
+        <li>Indonesia menghasilkan <strong>6,8 juta ton sampah plastik</strong> per tahun, 3,2 juta ton masuk ke laut.</li>
+        <li><strong>100+ TPA</strong> di Indonesia tidak memenuhi standar lingkungan.</li>
+        <li>Karhutla 2015 menghasilkan <strong>1,75 miliar ton CO₂</strong> — lebih dari emisi harian AS.</li>
+      </ul>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 6 — Perintah untuk Memperbaiki Kerusakan</div>
+      <div class="arab">إِنَّ اللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا مَا بِأَنْفُسِهِمْ</div>
+      <p class="terjemah">"Sesungguhnya Allah tidak akan mengubah keadaan suatu kaum sehingga mereka mengubah keadaan yang ada pada diri mereka sendiri." (QS. Ar-Ra'd [13]: 11)</p>
+      <p class="sumber">Ayat ini mengajarkan bahwa perubahan (termasuk perbaikan lingkungan) harus dimulai dari diri sendiri. Setiap individu bertanggung jawab untuk mengurangi pencemaran yang ia hasilkan.</p>
+    </div>
+  </div>
+
+  <!-- 1.6 -->
+  <div class="section">
+    <h2>1.6 Aktivitas: Uji Kualitas Air di Lingkungan Sekitar</h2>
+    <p><strong>Judul:</strong> "Detektif Polusi: Menguji Kualitas Air di Sekitar Sekolah" &nbsp;|&nbsp; <strong>Waktu:</strong> 2 JP &nbsp;|&nbsp; <strong>Alat:</strong> Kit uji kualitas air (pH, DO, kekeruhan), termometer, botol sampel, label, alat tulis, kamera.</p>
+    <ol>
+      <li>Bentuk kelompok 4-5 orang. Identifikasi 3 sumber air di sekitar sekolah (sungai, kolam, air sumur, air hujan).</li>
+      <li><strong>Pengambilan Sampel:</strong> Ambil 500 mL air dari tiap sumber. Beri label (tanggal, lokasi, waktu). Gunakan botol bersih.</li>
+      <li><strong>Pengujian Parameter Fisika:</strong> Ukur suhu, kekeruhan (visual), warna, bau.</li>
+      <li><strong>Pengujian Parameter Kimia:</strong> Ukur pH dengan kertas lakmus/pH meter. Jika ada kit DO/BOD, ukur juga.</li>
+      <li><strong>Pengamatan Biologi:</strong> Amati keberadaan organisme (jika ada): ikan, keong, cacing, alga. Organisme tertentu adalah bioindikator (cacing <em>Tubifex</em> = air tercemar organik; larva capung = air bersih).</li>
+      <li><strong>Analisis:</strong> Bandingkan hasil dengan baku mutu air (PP No. 22 Tahun 2021). Sumber air mana yang paling tercemar? Apa kemungkinan sumber pencemarannya?</li>
+      <li><strong>Laporan:</strong> Buat laporan dengan tabel data, foto, analisis, dan rekomendasi. Presentasikan di kelas.</li>
+      <li><strong>Refleksi:</strong> Tuliskan 1 paragraf: "Apa yang dapat kamu lakukan sebagai pelajar untuk mengurangi pencemaran air di lingkungan sekitarmu?"</li>
+    </ol>
+    <div class="box box-tips">
+      <div class="judul">💡 Indikator Keberhasilan Pertemuan 11</div>
+      <p>Setelah mempelajari pertemuan ini, peserta didik mampu: (1) menjelaskan pengertian dan klasifikasi pencemaran; (2) mengidentifikasi sumber dan polutan utama pencemaran air, udara, dan tanah; (3) menjelaskan parameter pengukuran kualitas lingkungan (DO, BOD, COD, pH); (4) menganalisis dampak pencemaran terhadap ekosistem dan kesehatan; (5) menjelaskan teknologi remediasi (bioremediasi, fitoremediasi); serta (6) menyajikan minimal 4 dalil tentang larangan mencemari lingkungan.</p>
+    </div>
+  </div>
+
+  <!-- KESIMPULAN -->
+  <div class="section">
+    <h2>Kesimpulan</h2>
+    <p><strong>Pencemaran lingkungan</strong> adalah masuknya zat, energi, atau komponen lain ke dalam lingkungan yang menyebabkan penurunan kualitas dan membahayakan kehidupan. Pencemaran terjadi pada tiga media utama: <strong>air</strong> (sungai, danau, laut, air tanah), <strong>udara</strong> (atmosfer), dan <strong>tanah</strong> (litosfer). Setiap jenis pencemaran memiliki sumber, polutan, parameter pengukuran, dan dampak yang berbeda, namun ketiganya saling berkaitan.</p>
+    <p><strong>Pencemaran air</strong> disebabkan oleh limbah domestik, industri, pertanian, pertambangan, dan tumpahan minyak. Parameter pengukurannya meliputi DO, BOD, COD, pH, dan <em>E. coli</em>. Dampaknya termasuk eutrofikasi, biomagnifikasi, kematian biota air, dan penyakit pada manusia. <strong>Pencemaran udara</strong> disebabkan oleh transportasi, industri, pertanian, dan rumah tangga. Polutan utamanya meliputi CO₂, CO, SO₂, NOx, PM, dan CFC. Dampak globalnya meliputi efek rumah kaca, penipisan ozon, hujan asam, dan smog. <strong>Pencemaran tanah</strong> disebabkan oleh limbah padat, bahan kimia pertanian, limbah industri, dan limbah B3. Polutan utamanya adalah logam berat, pestisida, plastik, dan minyak. Teknologi remediasi meliputi bioremediasi (mikroorganisme) dan fitoremediasi (tumbuhan).</p>
+    <p>Perspektif Islam menegaskan larangan mencemari lingkungan: QS. Al-A'raf [7]: 56 melarang kerusakan di muka bumi; QS. Ar-Rum [30]: 41 mengaitkan kerusakan dengan perbuatan manusia; QS. Al-Furqan [25]: 48 menyebut air sebagai anugerah suci yang harus dijaga; QS. Al-Hijr [15]: 22 menyebut angin sebagai rahmat Allah; QS. Ar-Rahman [55]: 10 menyatakan bumi disediakan untuk seluruh makhluk; dan QS. Ar-Ra'd [13]: 11 mengajarkan perubahan dimulai dari diri sendiri. Pertemuan berikutnya (Pertemuan 12) akan membahas jenis limbah, sumber pencemaran, dan dampaknya terhadap ekosistem.</p>
+  </div>
+
+  <!-- DAFTAR PUSTAKA -->
+  <div class="section">
+    <h2>📚 Daftar Pustaka</h2>
+    <ol>
+      <li>Carson, R. (1962). <em>Silent Spring</em>. Boston: Houghton Mifflin.</li>
+      <li>Emil Salim. (1990). <em>Manusia dan Lingkungan</em>. Jakarta: Aksara Baru.</li>
+      <li>Kementerian Lingkungan Hidup dan Kehutanan RI. (2019). <em>Status Lingkungan Hidup Indonesia 2019</em>. Jakarta: KLHK.</li>
+      <li>Odum, E. P., & Barrett, G. W. (2006). <em>Fundamentals of Ecology</em> (5th ed.). Thomson Brooks/Cole.</li>
+      <li>Resosardjono, S. (2004). <em>Ekologi: Lingkungan, Keanekaragaman Hayati, dan Pembangunan</em>. Jakarta: Kompas.</li>
+      <li>Schwarzenbach, R. P., et al. (2010). The challenge of micropollutants in aquatic systems. <em>Science</em>, 313(5790), 1072-1077.</li>
+      <li>Smith, T. M., & Smith, R. L. (2015). <em>Elements of Ecology</em> (9th ed.). Pearson.</li>
+      <li>WHO. (2021). <em>Ambient (outdoor) air pollution</em>. Geneva: World Health Organization.</li>
+      <li>Kementerian Pendidikan Dasar dan Menengah RI. (2025). <em>Buku Teks Biologi SMA/MA Kelas X</em>. Jakarta: Kemendikdasmen.</li>
+      <li>Putri, M. E. (2026). <em>Biologi: Ekosistem dan Interaksinya — Perubahan dan Pelestarian Lingkungan Hidup</em>. Bukittinggi: SMA IT ABI CENTER.</li>
+      <li>Al-Qur'an al-Karim: QS. Al-A'raf [7]: 56; QS. Al-Furqan [25]: 48; QS. Al-Hijr [15]: 22; QS. Ar-Ra'd [13]: 11; QS. Ar-Rahman [55]: 10; QS. Ar-Rum [30]: 41.</li>
+    </ol>
+  </div>
+
+  <!-- UJI FORMATIF -->
+  <div class="uji" id="uji">
+    <h2>📋 Uji Formatif Pertemuan 11</h2>
+    <p class="sub">📝 Bagian A: Pilihan Ganda (10 soal × 10 poin) &nbsp;|&nbsp; ✍️ Bagian B: Essay (5 soal × 20 poin) &nbsp;|&nbsp; 📚 Materi: Pencemaran air, udara, tanah, parameter, dampak, remediasi</p>
+
+    <form id="formUji" action="https://formsubmit.co/monikaekaputri23@gmail.com" method="POST" target="_blank">
+      <input type="hidden" name="_subject" id="subjekEmail" value="Hasil Uji Formatif 11 - BIOLOGI">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_honey" style="display:none">
+      <input type="hidden" name="Skor_Bagian_A" id="skorAHidden" value="">
+      <input type="hidden" name="Skor_Bagian_B" id="skorBHidden" value="">
+      <input type="hidden" name="Skor_Total" id="skorTotalHidden" value="">
+      <input type="hidden" name="Predikat" id="predikatHidden" value="">
+
+      <div class="peringatan" id="peringatan"></div>
+
+      <!-- DATA PESERTA -->
+      <div class="fieldset">
+        <legend>📋 Data Peserta Didik</legend>
+        <div class="grid2">
+          <div><label>* Nama Lengkap <span class="wajib">*</span></label><input type="text" name="Nama_Lengkap" id="nama" placeholder="Nama lengkap"></div>
+          <div><label>* NIS / NISN <span class="wajib">*</span></label><input type="text" name="NIS_NISN" id="nis" placeholder="Nomor induk siswa"></div>
+          <div><label>* Kelas <span class="wajib">*</span></label>
+            <select name="Kelas" id="kelas">
+              <option value="">— Pilih Kelas —</option>
+              <option>X IPA</option><option>XI IPA</option><option>XII IPA</option>
+              <option>X IPS</option><option>XI IPS</option><option>XII IPS</option>
+            </select>
+          </div>
+          <div><label>📅 Tanggal Ujian <span class="wajib">*</span></label><input type="date" name="Tanggal_Ujian" id="tanggal"></div>
+          <div><label>Asrama / Non-Asrama</label>
+            <select name="Asrama"><option value="">— Opsional —</option><option>Asrama</option><option>Non-Asrama</option></select>
+          </div>
+          <div><label>Wali Kelas</label><input type="text" name="Wali_Kelas" placeholder="Opsional"></div>
+        </div>
+      </div>
+
+      <!-- BAGIAN A -->
+      <div class="fieldset">
+        <legend>📋 Bagian A – Pilihan Ganda (Skor 10/soal)</legend>
+        <div class="soal"><p class="tanya">1. Menurut UU No. 32 Tahun 2009, pencemaran lingkungan hidup adalah...</p>
+          <label class="opsi"><input type="radio" name="pg1" value="a"> a. Perubahan alami lingkungan tanpa campur tangan manusia</label>
+          <label class="opsi"><input type="radio" name="pg1" value="b"> b. Masuknya zat/energi/komponen lain ke lingkungan oleh kegiatan manusia sehingga melampaui baku mutu</label>
+          <label class="opsi"><input type="radio" name="pg1" value="c"> c. Bencana alam yang merusak lingkungan</label>
+          <label class="opsi"><input type="radio" name="pg1" value="d"> d. Proses suksesi ekologi alami</label></div>
+        <div class="soal"><p class="tanya">2. Parameter yang mengukur jumlah oksigen terlarut yang dibutuhkan mikroorganisme untuk menguraikan bahan organik dalam air disebut...</p>
+          <label class="opsi"><input type="radio" name="pg2" value="a"> a. COD (Chemical Oxygen Demand)</label>
+          <label class="opsi"><input type="radio" name="pg2" value="b"> b. DO (Dissolved Oxygen)</label>
+          <label class="opsi"><input type="radio" name="pg2" value="c"> c. BOD (Biochemical Oxygen Demand)</label>
+          <label class="opsi"><input type="radio" name="pg2" value="d"> d. pH</label></div>
+        <div class="soal"><p class="tanya">3. Gas rumah kaca utama yang menyebabkan pemanasan global adalah...</p>
+          <label class="opsi"><input type="radio" name="pg3" value="a"> a. Oksigen (O₂)</label>
+          <label class="opsi"><input type="radio" name="pg3" value="b"> b. Nitrogen (N₂)</label>
+          <label class="opsi"><input type="radio" name="pg3" value="c"> c. Karbon Dioksida (CO₂)</label>
+          <label class="opsi"><input type="radio" name="pg3" value="d"> d. Helium (He)</label></div>
+        <div class="soal"><p class="tanya">4. CFC (Chlorofluorocarbon) yang digunakan dalam AC dan kulkas menyebabkan...</p>
+          <label class="opsi"><input type="radio" name="pg4" value="a"> a. Penipisan lapisan ozon</label>
+          <label class="opsi"><input type="radio" name="pg4" value="b"> b. Hujan asam</label>
+          <label class="opsi"><input type="radio" name="pg4" value="c"> c. Eutrofikasi</label>
+          <label class="opsi"><input type="radio" name="pg4" value="d"> d. Biomagnifikasi</label></div>
+        <div class="soal"><p class="tanya">5. Penggunaan mikroorganisme untuk menguraikan polutan dalam tanah disebut...</p>
+          <label class="opsi"><input type="radio" name="pg5" value="a"> a. Fitoremediasi</label>
+          <label class="opsi"><input type="radio" name="pg5" value="b"> b. Insinerasi</label>
+          <label class="opsi"><input type="radio" name="pg5" value="c"> c. Bioremediasi</label>
+          <label class="opsi"><input type="radio" name="pg5" value="d"> d. Landfilling</label></div>
+        <div class="soal"><p class="tanya">6. Logam berat yang menyebabkan penyakit Minamata di Jepang adalah...</p>
+          <label class="opsi"><input type="radio" name="pg6" value="a"> a. Timbal (Pb)</label>
+          <label class="opsi"><input type="radio" name="pg6" value="b"> b. Merkuri (Hg)</label>
+          <label class="opsi"><input type="radio" name="pg6" value="c"> c. Kadmium (Cd)</label>
+          <label class="opsi"><input type="radio" name="pg6" value="d"> d. Arsenik (As)</label></div>
+        <div class="soal"><p class="tanya">7. Fenomena di mana kelebihan nutrisi (N, P) menyebabkan ledakan alga dan kematian ikan di perairan disebut...</p>
+          <label class="opsi"><input type="radio" name="pg7" value="a"> a. Biomagnifikasi</label>
+          <label class="opsi"><input type="radio" name="pg7" value="b"> b. Bioakumulasi</label>
+          <label class="opsi"><input type="radio" name="pg7" value="c"> c. Eutrofikasi</label>
+          <label class="opsi"><input type="radio" name="pg7" value="d"> d. Denitrifikasi</label></div>
+        <div class="soal"><p class="tanya">8. Hujan asam disebabkan oleh emisi gas...</p>
+          <label class="opsi"><input type="radio" name="pg8" value="a"> a. CO₂ dan CH₄</label>
+          <label class="opsi"><input type="radio" name="pg8" value="b"> b. SO₂ dan NOx</label>
+          <label class="opsi"><input type="radio" name="pg8" value="c"> c. O₂ dan N₂</label>
+          <label class="opsi"><input type="radio" name="pg8" value="d"> d. CFC dan H₂O</label></div>
+        <div class="soal"><p class="tanya">9. Penggunaan tumbuhan untuk menyerap dan mendetoksifikasi polutan dari tanah disebut...</p>
+          <label class="opsi"><input type="radio" name="pg9" value="a"> a. Bioremediasi</label>
+          <label class="opsi"><input type="radio" name="pg9" value="b"> b. Insinerasi</label>
+          <label class="opsi"><input type="radio" name="pg9" value="c"> c. Fitoremediasi</label>
+          <label class="opsi"><input type="radio" name="pg9" value="d"> d. Ekstraksi kimia</label></div>
+        <div class="soal"><p class="tanya">10. QS. Ar-Rum [30]: 41 yang menyebutkan "Telah tampak kerusakan di darat dan di laut disebabkan karena perbuatan tangan manusia" selaras dengan konsep...</p>
+          <label class="opsi"><input type="radio" name="pg10" value="a"> a. Pencemaran alami oleh gunung berapi</label>
+          <label class="opsi"><input type="radio" name="pg10" value="b"> b. Pencemaran antropogenik (akibat aktivitas manusia)</label>
+          <label class="opsi"><input type="radio" name="pg10" value="c"> c. Suksesi ekologi alami</label>
+          <label class="opsi"><input type="radio" name="pg10" value="d"> d. Daur biogeokimia alami</label></div>
+      </div>
+
+      <!-- BAGIAN B -->
+      <div class="fieldset">
+        <legend>✍️ Bagian B – Essay (Skor 20/soal)</legend>
+        <div class="soal"><p class="tanya">1. Jelaskan pengertian pencemaran lingkungan menurut UU No. 32 Tahun 2009 dan bandingkan dengan definisi WHO! Klasifikasikan pencemaran berdasarkan media, sumber, sifat polutan, dan tingkat!</p>
+          <textarea name="essay1" id="e1" placeholder="Tulis jawabanmu di sini (minimal 2 kalimat)..."></textarea></div>
+        <div class="soal"><p class="tanya">2. Analisis parameter pencemaran air (DO, BOD, COD, pH, E. coli)! Jelaskan makna masing-masing parameter dan bagaimana interpretasi nilai tinggi/rendahnya terhadap kualitas air!</p>
+          <textarea name="essay2" id="e2" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">3. Jelaskan dampak global pencemaran udara: efek rumah kaca, penipisan lapisan ozon, hujan asam, dan smog! Berikan contoh nyata dari Indonesia untuk masing-masing dampak!</p>
+          <textarea name="essay3" id="e3" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">4. Bandingkan bioremediasi dan fitoremediasi dari segi prinsip kerja, contoh aplikasi, kelebihan, dan kekurangan! Berikan contoh nyata penggunaan fitoremediasi di lahan bekas tambang di Indonesia!</p>
+          <textarea name="essay4" id="e4" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">5. Kaitkan QS. Al-A'raf [7]: 56 dan QS. Ar-Rum [30]: 41 dengan pencemaran lingkungan! Tuliskan 3 aksi nyata yang dapat kamu lakukan sebagai pelajar untuk mengurangi pencemaran air, udara, dan tanah di lingkungan sekitarmu!</p>
+          <textarea name="essay5" id="e5" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+      </div>
+
+      <!-- HASIL -->
+      <div class="hasil" id="hasil">
+        <div class="angka" id="skorTotal">0</div>
+        <div class="rincian" id="rincian"></div>
+        <div class="predikat" id="predikat"></div>
+        <div class="feedback" id="feedback"></div>
+      </div>
+      <div class="status-kirim" id="statusKirim"></div>
+
+      <!-- TOMBOL AKSI -->
+      <div class="aksi">
+        <button type="button" class="btn btn-kirim" onclick="kirimDanLihatHasil()">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+        <button type="button" class="btn btn-hijau" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+        <button type="button" class="btn btn-hijau" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+        <button type="button" class="btn btn-kecil" style="background:#fff;border:2px solid var(--hijau-gelap);color:var(--hijau-gelap)" onclick="kirimEmailDosen()">✉️ KIRIM EMAIL DOSEN</button>
+        <button type="reset" class="btn btn-merah" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="footnav">
+    <a href="10.html">← Pertemuan 10: Faktor Penyebab Perubahan Lingkungan</a> |
+    <a href="#top">↑ Ke Atas</a> |
+    <a href="12.html">Pertemuan 12: Jenis Limbah dan Sumber Pencemaran →</a>
+  </div>
+
+</div>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <p>© 2026 Monika Eka Putri, S.Pd. — SMA IT ABI CENTER | 📧 <a href="mailto:monikaekaputri23@gmail.com">monikaekaputri23@gmail.com</a><br>
+    Buku BIOLOGI • Bab 2 – Pertemuan 11 dari 18</p>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   UJI FORMATIF — PENILAIAN OTOMATIS + PENGIRIMAN FORMSUBMIT.CO
+   Email tujuan: monikaekaputri23@gmail.com
+   ============================================================ */
+
+const KUNCI_PG = { pg1:'b', pg2:'c', pg3:'c', pg4:'a', pg5:'c', pg6:'b', pg7:'c', pg8:'b', pg9:'c', pg10:'b' };
+
+const KATA_KUNCI = {
+  e1: ['pencemaran','polusi','uu 32','who','definisi','klasifikasi','media','sumber','polutan','tingkat','biodegradable','non-biodegradable'],
+  e2: ['do','bod','cod','ph','e. coli','oksigen','terlarut','bakteri','parameter','kualitas air','interpretasi','tinggi','rendah','indikasi'],
+  e3: ['efek rumah kaca','ozon','hujan asam','smog','co2','cfc','so2','nox','pemanasan global','indonesia','karhutla','jakarta','dampak'],
+  e4: ['bioremediasi','fitoremediasi','mikroorganisme','tumbuhan','prinsip','aplikasi','kelebihan','kekurangan','merkuri','tambang','kalimantan','ramah lingkungan'],
+  e5: ['al-araf','ar-rum','fasad','kerusakan','pencemaran','aksi','pelajar','mengurangi','daur ulang','hemat energi','kurangi sampah','transportasi umum','khalifah','tadabbur']
+};
+
+function hitungSkor(){
+  let benar = 0, detailPG = [];
+  for (const [q,kunci] of Object.entries(KUNCI_PG)){
+    const sel = document.querySelector(`input[name="${q}"]:checked`);
+    const jawab = sel ? sel.value : '(kosong)';
+    const ok = jawab === kunci;
+    if (ok) benar++;
+    detailPG.push(`${q.replace('pg','Soal ')}: ${ok ? '✔️ benar' : '✘ salah (kunci: '+kunci+')'}`);
+  }
+  const skorA = benar * 10;
+
+  let skorB = 0, detailEssay = [];
+  for (const [id,kw] of Object.entries(KATA_KUNCI)){
+    const teks = (document.getElementById(id).value || '').toLowerCase();
+    const cocok = kw.filter(k => teks.includes(k));
+    const s = Math.min(20, Math.round(20 * cocok.length / Math.max(kw.length,1)));
+    skorB += s;
+    detailEssay.push(`${id.toUpperCase().replace('E','Essay ')}: ${s}/20 — kata kunci terdeteksi: ${cocok.length}/${kw.length}`);
+  }
+
+  const total = Math.round((skorA + skorB) / 2);
+  let predikat;
+  if (total >= 90) predikat = 'A — Sangat Kompeten 🌟';
+  else if (total >= 80) predikat = 'B — Kompeten ✅';
+  else if (total >= 70) predikat = 'C — Cukup (perlu penguatan) 📖';
+  else predikat = 'D — Perlu Remedial 🔁';
+
+  return { skorA, skorB, total, predikat, benar, detailPG, detailEssay };
+}
+
+function validasi(){
+  const peringatan = document.getElementById('peringatan');
+  const pesan = [];
+  const nama = document.getElementById('nama').value.trim();
+  const nis = document.getElementById('nis').value.trim();
+  const kelas = document.getElementById('kelas').value;
+  const tanggal = document.getElementById('tanggal').value;
+  if (!nama) pesan.push('Nama Lengkap belum diisi.');
+  if (!nis) pesan.push('NIS/NISN belum diisi.');
+  if (!kelas) pesan.push('Kelas belum dipilih.');
+  if (!tanggal) pesan.push('Tanggal Ujian belum diisi.');
+  for (let i=1;i<=10;i++){ if(!document.querySelector(`input[name="pg${i}"]:checked`)) pesan.push(`Soal PG ${i} belum dijawab.`); }
+  for (let i=1;i<=5;i++){ if((document.getElementById('e'+i).value||'').trim().length < 15) pesan.push(`Essay ${i} belum dijawab (minimal 15 karakter).`); }
+
+  if (pesan.length){
+    peringatan.style.display = 'block';
+    peringatan.innerHTML = '⚠️ Mohon lengkapi data dan jawaban terlebih dahulu!<br>' + pesan.map(p=>'• '+p).join('<br>');
+    peringatan.scrollIntoView({behavior:'smooth', block:'center'});
+    return false;
+  }
+  peringatan.style.display = 'none';
+  return true;
+}
+
+function tampilkanHasil(h){
+  const box = document.getElementById('hasil');
+  box.style.display = 'block';
+  document.getElementById('skorTotal').textContent = h.total;
+  document.getElementById('rincian').innerHTML =
+    `Bagian A (PG): <strong>${h.benar}/10 benar → ${h.skorA}/100</strong> &nbsp;|&nbsp; Bagian B (Essay): <strong>${h.skorB}/100</strong> &nbsp;|&nbsp; Skor Total: <strong>${h.total}/100</strong>`;
+  document.getElementById('predikat').textContent = h.predikat;
+  document.getElementById('feedback').innerHTML =
+    '<strong>📌 Rincian Penilaian:</strong><br>' +
+    h.detailPG.join('<br>') + '<br><br>' + h.detailEssay.join('<br>') +
+    '<br><em>Catatan: skor essay berbasis kata kunci; guru akan memverifikasi ulang jawaban Anda.</em>';
+  box.scrollIntoView({behavior:'smooth', block:'center'});
+}
+
+function siapkanDataTersembunyi(h){
+  document.getElementById('skorAHidden').value = h.skorA;
+  document.getElementById('skorBHidden').value = h.skorB;
+  document.getElementById('skorTotalHidden').value = h.total;
+  document.getElementById('predikatHidden').value = h.predikat;
+  document.getElementById('subjekEmail').value =
+    `Hasil Uji Formatif 11 — ${document.getElementById('nama').value} (${document.getElementById('kelas').value}) — Skor ${h.total}/100`;
+}
+
+function status(msg, ok){
+  const s = document.getElementById('statusKirim');
+  s.style.display = 'block';
+  s.className = 'status-kirim ' + (ok ? 'sukses' : 'gagal');
+  s.innerHTML = msg;
+}
+
+async function kirimDanLihatHasil(){
+  if (!validasi()) return;
+  const h = hitungSkor();
+  tampilkanHasil(h);
+  siapkanDataTersembunyi(h);
+
+  const form = document.getElementById('formUji');
+  const fd = new FormData(form);
+  status('⏳ Mengirim jawaban ke email guru…', true);
+  try {
+    const res = await fetch('https://formsubmit.co/ajax/monikaekaputri23@gmail.com', {
+      method: 'POST', body: fd
+    });
+    const data = await res.json();
+    if (data.success === 'true' || data.success === true) {
+      status('✅ Jawaban berhasil dikirim ke <strong>monikaekaputri23@gmail.com</strong>. Skor Anda telah tersimpan di atas.', true);
+    } else {
+      throw new Error(data.message || 'Gagal');
+    }
+  } catch (err) {
+    status('⚠️ Pengiriman otomatis gagal ('+err.message+'). Skor tetap tampil di layar. Silakan gunakan tombol <strong>KIRIM EMAIL DOSEN</strong> sebagai alternatif.', false);
+  }
+}
+
+function kirimEmailDosen(){
+  if (!validasi()) return;
+  const h = hitungSkor();
+  tampilkanHasil(h);
+  siapkanDataTersembunyi(h);
+  document.getElementById('formUji').submit();
+}
+
+function unduhPDF(){
+  if (!validasi()) return;
+  const h = hitungSkor(); tampilkanHasil(h);
+  setTimeout(() => window.print(), 300);
+}
+
+function unduhSkor(){
+  if (!validasi()) return;
+  const h = hitungSkor(); tampilkanHasil(h);
+  const w = window.open('', '_blank');
+  w.document.write(`<!DOCTYPE html><html><head><title>Skor Uji Formatif 11</title>
+    <style>body{font-family:Segoe UI,Arial;padding:40px;color:#1f2937}
+    .box{border:2px solid #16a34a;border-radius:12px;padding:28px;max-width:640px;margin:auto}
+    h1{color:#14532d;font-size:1.3rem} .skor{font-size:2.6rem;font-weight:800;color:#14532d}
+    table{width:100%;border-collapse:collapse;margin-top:14px} td,th{border:1px solid #d1d5db;padding:8px;font-size:.9rem;text-align:left}</style>
+    </head><body><div class="box">
+    <h1>📊 Skor Uji Formatif — Pertemuan 11: Pencemaran Air, Udara, dan Tanah</h1>
+    <p>Buku BIOLOGI — Monika Eka Putri, S.Pd. | SMA IT ABI CENTER</p>
+    <table>
+      <tr><th>Nama</th><td>${document.getElementById('nama').value}</td></tr>
+      <tr><th>NIS/NISN</th><td>${document.getElementById('nis').value}</td></tr>
+      <tr><th>Kelas</th><td>${document.getElementById('kelas').value}</td></tr>
+      <tr><th>Tanggal</th><td>${document.getElementById('tanggal').value}</td></tr>
+      <tr><th>Bagian A (PG)</th><td>${h.skorA}/100</td></tr>
+      <tr><th>Bagian B (Essay)</th><td>${h.skorB}/100</td></tr>
+      <tr><th>Skor Total</th><td class="skor">${h.total}/100</td></tr>
+      <tr><th>Predikat</th><td>${h.predikat}</td></tr>
+    </table>
+    <p style="margin-top:18px;font-size:.8rem;color:#6b7280">Dokumen ini dihasilkan otomatis oleh sistem uji formatif e-book BIOLOGI. Simpan sebagai PDF melalui menu cetak browser (Ctrl/Cmd + P).</p>
+    </div><script>window.print()</script></body></html>`);
+  w.document.close();
+}
+
+function mulaiUlang(){
+  document.getElementById('hasil').style.display = 'none';
+  document.getElementById('statusKirim').style.display = 'none';
+  document.getElementById('peringatan').style.display = 'none';
+  document.querySelectorAll('.opsi.terpilih').forEach(o=>o.classList.remove('terpilih'));
+}
+
+document.querySelectorAll('.opsi input[type=radio]').forEach(r=>{
+  r.addEventListener('change', ()=>{
+    r.closest('.soal').querySelectorAll('.opsi').forEach(o=>o.classList.remove('terpilih'));
+    r.closest('.opsi').classList.add('terpilih');
+  });
+});
+</script>
+
+</body>
+</html>

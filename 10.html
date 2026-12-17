@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 10: Faktor Penyebab Perubahan Lingkungan — BIOLOGI</title>
+<meta name="description" content="Materi Pertemuan 10 Buku BIOLOGI: Faktor penyebab perubahan lingkungan (faktor alam dan aktivitas manusia), analisis dampak, studi kasus Indonesia, serta perspektif Islam tentang tanggung jawab lingkungan.">
+<style>
+  :root{
+    --hijau-gelap:#14532d; --hijau:#16a34a; --hijau-muda:#dcfce7; --krem:#f0fdf4;
+    --teks:#1f2937; --abu:#6b7280; --biru:#e0f2fe; --biru-tks:#075985;
+    --ungu:#f3e8ff; --ungu-tks:#6b21a8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}
+  html{scroll-behavior:smooth}
+  body{color:var(--teks);background:var(--krem);line-height:1.7}
+  a{text-decoration:none}
+  .container{width:min(980px,94%);margin:0 auto}
+
+  nav{position:sticky;top:0;z-index:50;background:rgba(20,83,45,.97);backdrop-filter:blur(6px)}
+  nav .container{display:flex;justify-content:space-between;align-items:center;padding:13px 0;flex-wrap:wrap;gap:8px}
+  .logo{color:#fff;font-weight:800;font-size:1.05rem}
+  .logo span{color:#86efac}
+  nav ul{display:flex;gap:18px;list-style:none;flex-wrap:wrap}
+  nav ul a{color:#d1fae5;font-size:.88rem;font-weight:600;transition:.2s}
+  nav ul a:hover{color:#fff}
+
+  header.bab{background:linear-gradient(135deg,#14532d,#166534 60%,#15803d);color:#fff;padding:64px 0 56px;text-align:center}
+  header.bab .label{display:inline-block;background:rgba(134,239,172,.2);border:1px solid rgba(134,239,172,.6);color:#bbf7d0;padding:5px 18px;border-radius:999px;font-weight:700;font-size:.85rem;margin-bottom:16px}
+  header.bab h1{font-size:clamp(1.6rem,4vw,2.5rem);margin-bottom:12px;line-height:1.25}
+  header.bab p{color:#dcfce7;max-width:680px;margin:0 auto 26px}
+  .btn{display:inline-block;padding:12px 24px;border-radius:10px;font-weight:700;transition:.25s;margin:5px}
+  .btn-primary{background:#86efac;color:#14532d}
+  .btn-primary:hover{background:#bbf7d0;transform:translateY(-2px)}
+  .btn-outline{border:2px solid #86efac;color:#86efac}
+  .btn-outline:hover{background:#86efac;color:#14532d}
+  .btn-kecil{padding:9px 18px;font-size:.85rem}
+
+  main{padding:48px 0}
+  .section{background:#fff;border-radius:14px;padding:34px;margin-bottom:30px;box-shadow:0 6px 20px rgba(20,83,45,.07)}
+  .section h2{color:var(--hijau-gelap);font-size:1.5rem;margin-bottom:16px;padding-bottom:10px;border-bottom:3px solid var(--hijau)}
+  .section h3{color:var(--hijau);font-size:1.15rem;margin:22px 0 10px}
+  .section h4{color:var(--hijau-gelap);font-size:1.02rem;margin:18px 0 8px}
+  .section p{margin-bottom:12px;text-align:justify}
+  .section ul,.section ol{margin:0 0 14px 26px}
+  .section li{margin-bottom:6px}
+  .section strong{color:var(--hijau-gelap)}
+
+  .box{border-radius:12px;padding:20px 22px;margin:18px 0;border-left:6px solid}
+  .box .judul{font-weight:800;margin-bottom:8px}
+  .box-konsep{background:var(--hijau-muda);border-color:var(--hijau)}
+  .box-kasus{background:var(--biru);border-color:var(--biru-tks)}
+  .box-kasus .judul{color:var(--biru-tks)}
+  .box-refleksi{background:var(--ungu);border-color:var(--ungu-tks)}
+  .box-refleksi .judul{color:var(--ungu-tks)}
+  .box-dalil{background:#ecfdf5;border:1px solid #059669;border-left:6px solid #059669}
+  .box-dalil .judul{color:#047857}
+  .box-dalil .arab{font-size:1.35rem;text-align:right;direction:rtl;font-family:'Traditional Arabic','Scheherazade New',serif;line-height:2;margin:8px 0;color:#065f46}
+  .box-dalil .terjemah{font-style:italic;color:#374151}
+  .box-dalil .sumber{font-size:.85rem;color:var(--abu);margin-top:6px}
+  .box-tips{background:#fefce8;border-color:#eab308}
+  .box-tips .judul{color:#a16207}
+  .box-waspada{background:#fef2f2;border-color:#dc2626}
+  .box-waspada .judul{color:#b91c1c}
+  .box-video{background:#111827;color:#e5e7eb;text-align:center;padding:26px}
+  .box-video .judul{color:#fbbf24}
+  .box-video small{color:#9ca3af}
+
+  .tabel-wrap{overflow-x:auto;margin:16px 0}
+  table{width:100%;border-collapse:collapse;font-size:.92rem;background:#fff}
+  th{background:var(--hijau-gelap);color:#fff;padding:11px 12px;text-align:left}
+  td{padding:10px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top}
+  tr:nth-child(even) td{background:#f8fafc}
+  table.kunci td:first-child{font-weight:700;color:var(--hijau-gelap)}
+
+  .uji{background:#fff;border-radius:14px;padding:34px;box-shadow:0 6px 20px rgba(20,83,45,.1);border-top:6px solid var(--hijau-gelap)}
+  .uji h2{color:var(--hijau-gelap);text-align:center;font-size:1.5rem;margin-bottom:6px}
+  .uji .sub{text-align:center;color:var(--abu);font-size:.9rem;margin-bottom:22px}
+  .fieldset{border:2px solid var(--hijau-muda);border-radius:12px;padding:20px;margin-bottom:22px}
+  .fieldset legend{font-weight:800;color:var(--hijau-gelap);padding:0 10px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font-weight:600;font-size:.9rem;margin-bottom:5px;color:#374151}
+  input[type=text],input[type=date],select,textarea{width:100%;padding:11px 13px;border:1.5px solid #d1d5db;border-radius:8px;font-size:.95rem;font-family:inherit;background:#fff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--hijau);box-shadow:0 0 0 3px rgba(22,163,74,.15)}
+  textarea{min-height:90px;resize:vertical}
+  .soal{margin-bottom:20px;padding-bottom:14px;border-bottom:1px dashed #e5e7eb}
+  .soal p.tanya{font-weight:600;margin-bottom:10px}
+  .opsi{display:block;margin-bottom:7px;padding:9px 13px;border:1.5px solid #e5e7eb;border-radius:8px;cursor:pointer;transition:.15s;font-size:.93rem}
+  .opsi:hover{border-color:var(--hijau);background:var(--krem)}
+  .opsi input{margin-right:10px;accent-color:var(--hijau)}
+  .opsi.terpilih{border-color:var(--hijau);background:var(--hijau-muda)}
+  .wajib{color:#dc2626}
+  .peringatan{display:none;background:#fef2f2;border:1.5px solid #fca5a5;color:#b91c1c;padding:14px 18px;border-radius:10px;margin-bottom:18px;font-weight:600}
+  .hasil{display:none;background:var(--hijau-muda);border:2px solid var(--hijau);border-radius:12px;padding:24px;margin:20px 0;text-align:center}
+  .hasil .angka{font-size:3rem;font-weight:800;color:var(--hijau-gelap)}
+  .hasil .rincian{color:#374151;margin:8px 0}
+  .hasil .predikat{display:inline-block;background:var(--hijau-gelap);color:#fff;padding:6px 20px;border-radius:999px;font-weight:700;margin-top:8px}
+  .hasil .feedback{text-align:left;margin-top:16px;font-size:.9rem;background:#fff;border-radius:10px;padding:16px}
+  .aksi{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
+  .aksi .btn{margin:0;font-size:.9rem}
+  .btn-kirim{background:var(--hijau-gelap);color:#fff}
+  .btn-kirim:hover{background:#166534}
+  .btn-hijau{background:var(--hijau);color:#fff}
+  .btn-hijau:hover{background:#15803d}
+  .btn-merah{background:#fff;border:2px solid #dc2626;color:#dc2626}
+  .btn-merah:hover{background:#dc2626;color:#fff}
+  .status-kirim{display:none;margin-top:14px;padding:12px 16px;border-radius:10px;font-weight:600;text-align:center}
+  .sukses{background:#dcfce7;color:#166534;border:1.5px solid #86efac}
+  .gagal{background:#fef2f2;color:#b91c1c;border:1.5px solid #fca5a5}
+
+  .footnav{text-align:center;margin:34px 0;font-size:.95rem}
+  .footnav a{color:var(--hijau-gelap);font-weight:700}
+  .footnav a:hover{text-decoration:underline}
+
+  footer.site{background:#0f2e1c;color:#9ca3af;text-align:center;padding:28px 0;font-size:.85rem}
+  footer.site a{color:#86efac}
+
+  @media(max-width:700px){.grid2{grid-template-columns:1fr}}
+  @media print{
+    nav,.btn,header.bab .aksi-top,.footnav,.aksi,.status-kirim,.peringatan{display:none!important}
+    .section,.uji{box-shadow:none;border:1px solid #ddd}
+    body{background:#fff}
+  }
+</style>
+</head>
+<body id="top">
+
+<nav>
+  <div class="container">
+    <div class="logo">🌿 BIOLOGI <span>— SMA IT ABI CENTER</span></div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+      <li><a href="respon-pembaca.html" target="_blank">Respon Pembaca</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="bab">
+  <div class="container">
+    <span class="label">📗 BAB 2 • Pertemuan 10 dari 18</span>
+    <h1>Faktor Penyebab Perubahan Lingkungan: Faktor Alam dan Aktivitas Manusia</h1>
+    <p>Menganalisis secara mendalam faktor-faktor penyebab perubahan lingkungan, baik yang berasal dari proses alamiah (bencana alam, perubahan iklim alami, suksesi ekologi) maupun akibat aktivitas manusia (deforestasi, industrialisasi, urbanisasi, polusi) — dilengkapi studi kasus Indonesia dan perspektif Islam tentang tanggung jawab khalifah.</p>
+    <div class="aksi-top">
+      <a class="btn btn-outline btn-kecil" href="9.html">← Pertemuan 9</a>
+      <a class="btn btn-primary btn-kecil" href="#sub1">📖 Mulai Membaca</a>
+      <a class="btn btn-outline btn-kecil" href="11.html">Pertemuan 11 →</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="container">
+
+  <!-- PENDAHULUAN -->
+  <div class="section">
+    <h2>Pendahuluan</h2>
+    <p>Pada Pertemuan 9, kita telah memahami pengertian lingkungan hidup dan mengenal bahwa perubahan lingkungan dapat bersifat alami maupun buatan. Namun, untuk dapat mencegah dan menanggulangi perubahan lingkungan yang merugikan, kita perlu memahami secara mendalam <strong>faktor-faktor penyebabnya</strong>. Mengapa hutan terbakar? Mengapa banjir terjadi setiap tahun? Mengapa spesies tertentu punah? Jawaban atas pertanyaan-pertanyaan ini terletak pada pemahaman tentang faktor-faktor yang mendorong perubahan lingkungan.</p>
+    <p>Perubahan lingkungan tidak terjadi secara tiba-tiba. Ia merupakan hasil akumulasi dari berbagai faktor yang bekerja secara simultan. Faktor-faktor ini dapat dikelompokkan menjadi dua kategori besar: <strong>faktor alam</strong> (yang terjadi tanpa campur tangan manusia) dan <strong>faktor antropogenik</strong> (yang disebabkan oleh aktivitas manusia). Meskipun keduanya dapat menyebabkan perubahan, kecepatan, skala, dan dampaknya seringkali sangat berbeda.</p>
+    <p>Pertemuan ini akan membedah masing-masing faktor secara sistematis, menganalisis dampaknya terhadap ekosistem dan kehidupan manusia, serta mempelajari studi kasus nyata dari Indonesia. Pemahaman ini menjadi fondasi untuk materi selanjutnya: pencemaran lingkungan (Pertemuan 11), jenis limbah (Pertemuan 12), pemanasan global (Pertemuan 13), dan upaya pelestarian (Pertemuan 15-17).</p>
+
+    <div class="box box-video">
+      <div class="judul">🎬 Video: Faktor Penyebab Perubahan Lingkungan</div>
+      <p>Saksikan bagaimana faktor alam dan aktivitas manusia menyebabkan perubahan lingkungan di berbagai belahan dunia.</p>
+      <small>Sumber: Youtube / Kanal Pendidikan Biologi</small>
+    </div>
+
+    <div class="box box-konsep">
+      <div class="judul">🔑 Konsep Kunci</div>
+      <p><strong>Faktor Alam:</strong> Penyebab perubahan lingkungan yang berasal dari proses alamiah tanpa campur tangan manusia (bencana alam, perubahan iklim alami, suksesi ekologi).</p>
+      <p><strong>Faktor Antropogenik:</strong> Penyebab perubahan lingkungan yang berasal dari aktivitas manusia (deforestasi, industrialisasi, urbanisasi, polusi).</p>
+      <p><strong>Bencana Alam:</strong> Peristiwa alam yang menyebabkan kerusakan dan kerugian (gempa, tsunami, gunung meletus, banjir, kekeringan).</p>
+      <p><strong>Deforestasi:</strong> Penggundulan hutan untuk alih fungsi lahan (pertanian, pemukiman, industri).</p>
+      <p><strong>Industrialisasi:</strong> Proses pembangunan industri yang seringkali disertai emisi dan limbah.</p>
+      <p><strong>Urbanisasi:</strong> Perpindahan penduduk dari desa ke kota yang menyebabkan perubahan tata guna lahan.</p>
+      <p><strong>Overeksploitasi:</strong> Pemanfaatan sumber daya alam melebihi kemampuan pemulihannya.</p>
+    </div>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 1: Banjir Jakarta 2020 — Kombinasi Faktor Alam dan Manusia</div>
+      <p>Pada awal 2020, Jakarta mengalami banjir besar yang merendam 40% wilayah kota. Penyebabnya kompleks: <strong>(1) Faktor alam:</strong> curah hujan ekstrem akibat La Niña, penurunan muka tanah alami; <strong>(2) Faktor manusia:</strong> alih fungsi daerah resapan menjadi beton, eksploitasi air tanah berlebihan, sampah menyumbat saluran air, deforestasi di hulu (Bogor, Puncak, Cianjur). Kombinasi kedua faktor ini memperparah dampak banjir.</p>
+      <p><strong>Pembelajaran:</strong> Perubahan lingkungan seringkali merupakan hasil interaksi kompleks antara faktor alam dan manusia. Memahami kedua faktor ini penting untuk merancang solusi yang efektif.</p>
+    </div>
+
+    <div class="box box-refleksi">
+      <div class="judul">💭 Refleksi & Tadabbur: Ujian dan Tanggung Jawab</div>
+      <p>Allah SWT berfirman dalam QS. Al-Baqarah [2]: 155: <em>"Dan sungguh akan Kami berikan cobaan kepadamu, dengan sedikit ketakutan, kelaparan, kekurangan harta, jiwa dan buah-buahan. Dan berikanlah berita gembira kepada orang-orang yang sabar."</em> Bencana alam dapat dipandang sebagai ujian dari Allah. Namun, QS. Ar-Rum [30]: 41 juga mengingatkan bahwa kerusakan akibat perbuatan manusia adalah peringatan agar kita kembali ke jalan yang benar. Memahami faktor penyebab perubahan lingkungan adalah bentuk ikhtiar untuk mengurangi dampak negatif dan memenuhi amanah sebagai khalifah.</p>
+    </div>
+  </div>
+
+  <!-- 1.1 -->
+  <div class="section" id="sub1">
+    <h2>1.1 Landasan Teoretis: Kerangka Analisis Faktor Perubahan Lingkungan</h2>
+
+    <h3>1.1.1 Model DPSIR (Driving Forces, Pressures, State, Impact, Response)</h3>
+    <p>Untuk menganalisis faktor penyebab perubahan lingkungan secara sistematis, para ekolog menggunakan model <strong>DPSIR</strong> yang dikembangkan oleh European Environment Agency (EEA):</p>
+    <ul>
+      <li><strong>Driving Forces (Pendorong):</strong> Faktor sosial-ekonomi yang mendorong perubahan (pertumbuhan populasi, industrialisasi, konsumerisme).</li>
+      <li><strong>Pressures (Tekanan):</strong> Aktivitas yang memberikan tekanan pada lingkungan (emisi, limbah, deforestasi).</li>
+      <li><strong>State (Kondisi):</strong> Kondisi lingkungan akibat tekanan (kualitas air menurun, hutan berkurang).</li>
+      <li><strong>Impact (Dampak):</strong> Dampak pada ekosistem dan manusia (banjir, kepunahan spesies, penyakit).</li>
+      <li><strong>Response (Respons):</strong> Tindakan untuk mengatasi (regulasi, konservasi, teknologi hijau).</li>
+    </ul>
+
+    <h3>1.1.2 Sejarah Pemahaman tentang Faktor Perubahan Lingkungan</h3>
+    <ul>
+      <li><strong>1962:</strong> Rachel Carson mempublikasikan <em>Silent Spring</em>, membuka mata dunia tentang dampak pestisida terhadap lingkungan.</li>
+      <li><strong>1972:</strong> Laporan <em>Limits to Growth</em> oleh Club of Rome memperingatkan tentang batas sumber daya alam.</li>
+      <li><strong>1987:</strong> Laporan Brundtland memperkenalkan konsep pembangunan berkelanjutan.</li>
+      <li><strong>1992:</strong> KTT Bumi di Rio de Janeiro menghasilkan Agenda 21 dan Konvensi Perubahan Iklim.</li>
+      <li><strong>2015:</strong> Persetujuan Paris tentang perubahan iklim, di mana 196 negara berkomitmen mengurangi emisi.</li>
+      <li><strong>2020-an:</strong> Fokus pada ekonomi sirkular, energi terbarukan, dan restorasi ekosistem.</li>
+    </ul>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 1 — Perintah untuk Berpikir dan Menganalisis</div>
+      <div class="arab">أَفَلَا يَتَدَبَّرُونَ الْقُرْآنَ وَلَوْ كَانَ مِنْ عِنْدِ غَيْرِ اللَّهِ لَوَجَدُوا فِيهِ اخْتِلَافًا كَثِيرًا</div>
+      <p class="terjemah">"Maka apakah mereka tidak memperhatikan Al Quran? Kalau kiranya Al Quran itu bukan dari sisi Allah, tentulah mereka mendapat pertentangan yang banyak di dalamnya." (QS. An-Nisa [4]: 82)</p>
+      <p class="sumber">Ayat ini mendorong manusia untuk <em>tadabbur</em> (merenungkan) dan menganalisis. Dalam konteks lingkungan, kita diperintahkan untuk memahami faktor-faktor penyebab perubahan lingkungan agar dapat mengambil tindakan yang tepat.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 2 — Larangan Berbuat Kerusakan</div>
+      <div class="arab">وَلَا تُفْسِدُوا فِي الْأَرْضِ بَعْدَ إِصْلَاحِهَا</div>
+      <p class="terjemah">"Dan janganlah kamu membuat kerusakan di muka bumi, sesudah (Allah) memperbaikinya." (QS. Al-A'raf [7]: 56)</p>
+      <p class="sumber">Ayat ini adalah larangan eksplisit terhadap aktivitas manusia yang menyebabkan kerusakan lingkungan. Faktor antropogenik seperti deforestasi, polusi, dan overeksploitasi adalah bentuk <em>fasad</em> yang dilarang.</p>
+    </div>
+  </div>
+
+  <!-- 1.2 -->
+  <div class="section">
+    <h2>1.2 Faktor Alam Penyebab Perubahan Lingkungan</h2>
+    <p>Faktor alam adalah penyebab perubahan lingkungan yang berasal dari proses alamiah tanpa campur tangan manusia. Meskipun manusia tidak dapat mengontrol faktor ini, pemahaman tentangnya penting untuk mitigasi dan adaptasi.</p>
+
+    <h3>1.2.1 Bencana Alam Geologis</h3>
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Jenis Bencana</th><th>Penyebab</th><th>Dampak terhadap Lingkungan</th><th>Contoh di Indonesia</th></tr>
+        <tr><td>Gempa Bumi</td><td>Pergerakan lempeng tektonik</td><td>Longsor, tsunami, kerusakan infrastruktur, perubahan aliran sungai</td><td>Gempa Aceh 2004, Lombok 2018, Palu 2018</td></tr>
+        <tr><td>Tsunami</td><td>Gempa bawah laut, letusan gunung api bawah laut</td><td>Genangan air laut, kerusakan ekosistem pesisir, intrusi air asin</td><td>Tsunami Aceh 2004, tsunami Selat Sunda 2018</td></tr>
+        <tr><td>Letusan Gunung Berapi</td><td>Aktivitas magma dari dalam bumi</td><td>Abu vulkanik merusak vegetasi, lahar mengubah aliran sungai, emisi gas</td><td>Letusan Merapi 2010, Krakatau 1883, Sinabung 2013-2023</td></tr>
+        <tr><td>Longsor</td><td>Hujan lebat, gempa, erosi</td><td>Kerusakan lahan, sedimentasi sungai, hilangnya habitat</td><td>Longsor Banjarnegara 2014, longsor Sumedang 2021</td></tr>
+      </table>
+    </div>
+
+    <h3>1.2.2 Bencana Alam Klimatologis</h3>
+    <ul>
+      <li><strong>Banjir Alami:</strong> Terjadi akibat curah hujan tinggi yang melampaui kapasitas serap tanah. Banjir alami sebenarnya bermanfaat untuk menyuburkan tanah (seperti banjir Nil di Mesir), tetapi banjir di pemukiman menjadi bencana.</li>
+      <li><strong>Kekeringan:</strong> Periode panjang tanpa hujan yang menyebabkan kekurangan air. Kekeringan alami terjadi akibat fenomena El Niño, perubahan pola hujan.</li>
+      <li><strong>Badai dan Angin Topan:</strong> Angin kencang yang merusak vegetasi dan infrastruktur. Indonesia relatif aman dari topan karena berada di khatulistiwa, tetapi angin puting beliung sering terjadi.</li>
+      <li><strong>Kebakaran Hutan Alami:</strong> Terjadi akibat sambaran petir atau kekeringan ekstrem. Kebakaran alami sebenarnya penting untuk regenerasi ekosistem tertentu (seperti savana).</li>
+    </ul>
+
+    <h3>1.2.3 Perubahan Iklim Alami</h3>
+    <p>Bumi telah mengalami siklus perubahan iklim alami selama miliaran tahun:</p>
+    <ul>
+      <li><strong>Siklus Glasial-Interglasial:</strong> Periode es dan periode hangat yang berulang setiap ~100.000 tahun akibat variasi orbit bumi (siklus Milankovitch).</li>
+      <li><strong>Variasi Aktivitas Matahari:</strong> Perubahan intensitas radiasi matahari mempengaruhi suhu bumi.</li>
+      <li><strong>Letusan Gunung Berapi Besar:</strong> Menyuntikkan aerosol sulfat ke stratosfer yang mendinginkan bumi (seperti letusan Tambora 1815 yang menyebabkan "Tahun Tanpa Musim Panas").</li>
+    </ul>
+
+    <h3>1.2.4 Suksesi Ekologi</h3>
+    <p><strong>Suksesi ekologi</strong> adalah perubahan komunitas organisme secara bertahap di suatu area. Ada dua jenis:</p>
+    <ul>
+      <li><strong>Suksesi Primer:</strong> Terjadi di area yang belum pernah ada kehidupan (batuan gundul, lava vulkanik). Dimulai dari pionir (lumut, liken) hingga komunitas klimaks (hutan).</li>
+      <li><strong>Suksesi Sekunder:</strong> Terjadi di area yang pernah ada kehidupan tetapi mengalami gangguan (kebakaran, banjir). Prosesnya lebih cepat karena tanah sudah ada.</li>
+    </ul>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 2: Suksesi Ekologi di Gunung Krakatau</div>
+      <p>Letusan Gunung Krakatau tahun 1883 menghancurkan seluruh kehidupan di pulau tersebut. Namun, dalam 100 tahun berikutnya, terjadi suksesi ekologi yang menakjubkan: lumut dan paku muncul pertama kali (1883-1900), diikuti semak (1900-1920), pohon kecil (1920-1950), dan akhirnya hutan tropis (1950-sekarang). Proses ini menunjukkan kemampuan alam untuk pulih dari gangguan alami.</p>
+      <p><strong>Pembelajaran:</strong> Perubahan akibat faktor alam seringkali diikuti oleh pemulihan alami (suksesi). Ekosistem memiliki resiliensi untuk pulih, meskipun membutuhkan waktu ratusan hingga ribuan tahun.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 3 — Bencana sebagai Ujian dan Peringatan</div>
+      <div class="arab">وَلَنَبْلُوَنَّكُمْ بِشَيْءٍ مِنَ الْخَوْفِ وَالْجُوعِ وَنَقْصٍ مِنَ الْأَمْوَالِ وَالْأَنْفُسِ وَالثَّمَرَاتِ ۗ وَبَشِّرِ الصَّابِرِينَ</div>
+      <p class="terjemah">"Dan sungguh akan Kami berikan cobaan kepadamu, dengan sedikit ketakutan, kelaparan, kekurangan harta, jiwa dan buah-buahan. Dan berikanlah berita gembira kepada orang-orang yang sabar." (QS. Al-Baqarah [2]: 155)</p>
+      <p class="sumber">Ayat ini mengingatkan bahwa bencana alam (ketakutan, kelaparan, kekurangan) adalah ujian dari Allah. Respons yang tepat adalah sabar dan ikhtiar, bukan putus asa. Dalam konteks lingkungan, kita diperintahkan untuk belajar dari bencana dan mengambil langkah mitigasi.</p>
+    </div>
+  </div>
+
+  <!-- 1.3 -->
+  <div class="section">
+    <h2>1.3 Faktor Antropogenik (Aktivitas Manusia)</h2>
+    <p>Faktor antropogenik adalah penyebab perubahan lingkungan yang berasal dari aktivitas manusia. Faktor ini seringkali lebih cepat dan lebih merusak dibandingkan faktor alam karena skala dan intensitasnya yang tinggi.</p>
+
+    <h3>1.3.1 Deforestasi dan Alih Fungsi Lahan</h3>
+    <p><strong>Deforestasi</strong> adalah penggundulan hutan untuk alih fungsi lahan. Penyebab utama:</p>
+    <ul>
+      <li><strong>Perkebunan:</strong> Kelapa sawit, karet, kopi (Indonesia adalah produsen sawit terbesar dunia).</li>
+      <li><strong>Pertanian:</strong> Perluasan lahan pertanian untuk memenuhi kebutuhan pangan.</li>
+      <li><strong>Pemukiman:</strong> Urbanisasi dan pertumbuhan populasi membutuhkan lahan untuk perumahan.</li>
+      <li><strong>Pertambangan:</strong> Eksploitasi batubara, emas, nikel, timah.</li>
+      <li><strong>Infrastruktur:</strong> Pembangunan jalan, bendungan, pelabuhan.</li>
+    </ul>
+
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Dampak Deforestasi</th><th>Penjelasan</th><th>Contoh di Indonesia</th></tr>
+        <tr><td>Hilangnya Habitat</td><td>Spesies kehilangan tempat hidup dan makanan</td><td>Orangutan Sumatra terancam punah kritis</td></tr>
+        <tr><td>Erosi dan Longsor</td><td>Akar pohon tidak lagi menahan tanah</td><td>Longsor di Banjarnegara, Sumedang</td></tr>
+        <tr><td>Banjir</td><td>Hutan tidak lagi menyerap air hujan</td><td>Banjir Jakarta, Kalimantan Selatan</td></tr>
+        <tr><td>Emisi CO₂</td><td>Pohon yang ditebang melepaskan karbon tersimpan</td><td>Indonesia penyumbang emisi ke-6 dunia</td></tr>
+        <tr><td>Perubahan Iklim Lokal</td><td>Suhu meningkat, curah hujan berubah</td><td>Kekeringan di NTT, Jabar</td></tr>
+      </table>
+    </div>
+
+    <h3>1.3.2 Industrialisasi dan Polusi</h3>
+    <p><strong>Industrialisasi</strong> adalah proses pembangunan industri yang seringkali disertai dampak lingkungan:</p>
+    <ul>
+      <li><strong>Emisi Gas Rumah Kaca:</strong> CO₂, metana, N₂O dari pabrik dan pembangkit listrik.</li>
+      <li><strong>Limbah Cair:</strong> Bahan kimia beracun yang dibuang ke sungai (merkuri, timbal, sianida).</li>
+      <li><strong>Limbah Padat:</strong> Sampah industri yang sulit terurai (plastik, logam berat).</li>
+      <li><strong>Polusi Udara:</strong> Partikulat, SO₂, NOx yang menyebabkan hujan asam dan ISPA.</li>
+    </ul>
+
+    <h3>1.3.3 Urbanisasi dan Perubahan Tata Guna Lahan</h3>
+    <p><strong>Urbanisasi</strong> adalah perpindahan penduduk dari desa ke kota yang menyebabkan:</p>
+    <ul>
+      <li><strong>Alih Fungsi Lahan:</strong> Lahan pertanian dan hijau berubah menjadi beton.</li>
+      <li><strong>Heat Island Effect:</strong> Suhu kota lebih tinggi daripada daerah sekitarnya.</li>
+      <li><strong>Banjir Perkotaan:</strong> Daerah resapan berkurang, drainase tidak memadai.</li>
+      <li><strong>Polusi Kota:</strong> Emisi kendaraan, sampah, limbah domestik.</li>
+      <li><strong>Kemacetan:</strong> Meningkatkan emisi dan menurunkan kualitas hidup.</li>
+    </ul>
+
+    <h3>1.3.4 Pertanian Intensif dan Peternakan</h3>
+    <p><strong>Pertanian intensif</strong> menggunakan input tinggi untuk memaksimalkan produksi:</p>
+    <ul>
+      <li><strong>Pupuk Kimia Berlebihan:</strong> Menyebabkan eutrofikasi perairan.</li>
+      <li><strong>Pestisida:</strong> Membunuh organisme non-target, mencemari air tanah.</li>
+      <li><strong>Monokultur:</strong> Menanam satu jenis tanaman mengurangi keanekaragaman hayati.</li>
+      <li><strong>Irigasi Berlebihan:</strong> Menyebabkan salinisasi tanah dan penurunan muka air tanah.</li>
+      <li><strong>Peternakan Skala Besar:</strong> Emisi metana dari sapi, limbah kotoran yang mencemari air.</li>
+    </ul>
+
+    <h3>1.3.5 Pertambangan dan Eksploitasi Sumber Daya</h3>
+    <ul>
+      <li><strong>Tambang Terbuka:</strong> Menghancurkan landscape, menghasilkan limbah batuan.</li>
+      <li><strong>Tambang Emas Skala Kecil:</strong> Menggunakan merkuri yang mencemari air.</li>
+      <li><strong>Eksploitasi Air Tanah:</strong> Menyebabkan penurunan muka tanah (seperti di Jakarta).</li>
+      <li><strong>Penangkapan Ikan Berlebihan:</strong> Mengurangi stok ikan, merusak terumbu karang.</li>
+    </ul>
+
+    <h3>1.3.6 Perubahan Iklim Antropogenik</h3>
+    <p>Aktivitas manusia telah meningkatkan konsentrasi gas rumah kaca di atmosfer:</p>
+    <ul>
+      <li><strong>CO₂:</strong> Dari pembakaran bahan bakar fosil (batubara, minyak, gas). Meningkat dari 280 ppm (pra-industri) menjadi 420 ppm (2024).</li>
+      <li><strong>Metana (CH₄):</strong> Dari peternakan, sawah, tempat pembuangan sampah.</li>
+      <li><strong>Nitrous Oxide (N₂O):</strong> Dari pupuk kimia, pembakaran biomassa.</li>
+    </ul>
+    <p>Dampaknya: pemanasan global, pencairan es kutub, kenaikan muka laut, cuaca ekstrem, pengasaman laut.</p>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 3: Pencemaran Sungai Citarum</div>
+      <p>Sungai Citarum di Jawa Barat pernah dinobatkan sebagai "sungai paling tercemar di dunia" oleh Blacksmith Institute (2008). Penyebabnya: <strong>(1)</strong> Lebih dari 2.000 pabrik tekstil membuang limbah tanpa pengolahan; <strong>(2)</strong> Ribuan ton sampah domestik dibuang ke sungai; <strong>(3)</strong> Pertambangan emas ilegal menggunakan merkuri; <strong>(4)</strong> Pertanian menggunakan pestisida berlebihan. Dampaknya: air tidak layak minum, ikan mati, warga terkena penyakit kulit, irigasi tercemar.</p>
+      <p><strong>Upaya Restorasi:</strong> Program Citarum Harum (2018-sekarang) dengan melibatkan TNI, pemerintah daerah, dan masyarakat. Beberapa pabrik ditutup, instalasi pengolahan limbah dibangun, kampanye pengurangan sampah.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 4 — Kerusakan Akibat Perbuatan Manusia</div>
+      <div class="arab">ظَهَرَ الْفَسَادُ فِي الْبَرِّ وَالْبَحْرِ بِمَا كَسَبَتْ أَيْدِي النَّاسِ لِيُذِيقَهُمْ بَعْضَ الَّذِي عَمِلُوا لَعَلَّهُمْ يَرْجِعُونَ</div>
+      <p class="terjemah">"Telah tampak kerusakan di darat dan di laut disebabkan karena perbuatan tangan manusia, supaya Allah merasakan kepada mereka sebagian dari (akibat) perbuatan mereka, agar mereka kembali (ke jalan yang benar)." (QS. Ar-Rum [30]: 41)</p>
+      <p class="sumber">Ayat ini secara eksplisit menyatakan bahwa kerusakan lingkungan (darat dan laut) disebabkan oleh perbuatan manusia. Ini adalah peringatan bahwa faktor antropogenik memiliki konsekuensi yang akan dirasakan manusia sendiri. Solusinya adalah "kembali ke jalan yang benar" — yaitu hidup selaras dengan alam.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 5 — Larangan Berlebih-lebihan (Israf)</div>
+      <div class="arab">يَا بَنِي آدَمَ خُذُوا زِينَتَكُمْ عِنْدَ كُلِّ مَسْجِدٍ وَكُلُوا وَاشْرَبُوا وَلَا تُسْرِفُوا ۚ إِنَّهُ لَا يُحِبُّ الْمُسْرِفِينَ</div>
+      <p class="terjemah">"Hai anak Adam, pakailah pakaianmu yang indah di setiap (memasuki) mesjid, makan dan minumlah, dan janganlah berlebih-lebihan. Sesungguhnya Allah tidak menyukai orang-orang yang berlebih-lebihan." (QS. Al-A'raf [7]: 31)</p>
+      <p class="sumber">Konsep <em>israf</em> (berlebih-lebihan) sangat relevan dengan faktor antropogenik. Konsumerisme, eksploitasi berlebihan, produksi limbah — semua ini adalah bentuk israf yang dilarang Islam. Hidup sederhana dan berkelanjutan adalah solusi.</p>
+    </div>
+  </div>
+
+  <!-- 1.4 -->
+  <div class="section">
+    <h2>1.4 Perbandingan Faktor Alam dan Faktor Antropogenik</h2>
+
+    <div class="tabel-wrap">
+      <table class="kunci">
+        <tr><th>Aspek</th><th>Faktor Alam</th><th>Faktor Antropogenik</th></tr>
+        <tr><td>Penyebab</td><td>Proses alamiah (tektonik, iklim, evolusi)</td><td>Aktivitas manusia (industri, pertanian, urbanisasi)</td></tr>
+        <tr><td>Kecepatan Perubahan</td><td>Lambat (ribuan-jutaan tahun), kecuali bencana (cepat)</td><td>Cepat (dekade-abad)</td></tr>
+        <tr><td>Skala</td><td>Lokal hingga global</td><td>Lokal hingga global</td></tr>
+        <tr><td>Kemampuan Pulih</td><td>Ekosistem biasanya pulih (resiliensi tinggi)</td><td>Seringkali permanen (resiliensi rendah)</td></tr>
+        <tr><td>Kontrol Manusia</td><td>Tidak dapat dikontrol, hanya mitigasi</td><td>Dapat dikontrol melalui kebijakan dan teknologi</td></tr>
+        <tr><td>Contoh</td><td>Letusan Krakatau, gempa Aceh, suksesi hutan</td><td>Deforestasi Kalimantan, polusi Citarum, banjir Jakarta</td></tr>
+        <tr><td>Dampak Jangka Panjang</td><td>Seringkali positif (regenerasi, suksesi)</td><td>Seringkali negatif (kerusakan permanen)</td></tr>
+      </table>
+    </div>
+
+    <h3>1.4.1 Interaksi Faktor Alam dan Antropogenik</h3>
+    <p>Dalam banyak kasus, perubahan lingkungan merupakan hasil <strong>interaksi kompleks</strong> antara faktor alam dan antropogenik. Contoh:</p>
+    <ul>
+      <li><strong>Banjir Jakarta:</strong> Curah hujan tinggi (alam) + alih fungsi lahan (manusia) = banjir parah.</li>
+      <li><strong>Longsor:</strong> Hujan lebat (alam) + deforestasi (manusia) = longsor.</li>
+      <li><strong>Perubahan Iklim:</strong> Siklus alami (alam) + emisi CO₂ (manusia) = pemanasan global dipercepat.</li>
+      <li><strong>Kebakaran Hutan:</strong> Musim kemarau (alam) + pembakaran lahan (manusia) = kabut asap.</li>
+    </ul>
+
+    <div class="box box-waspada">
+      <div class="judul">⚠️ Data Mengkhawatirkan: Indonesia dalam Angka</div>
+      <ul>
+        <li>Indonesia kehilangan <strong>6,8 juta hektar hutan</strong> antara 2001-2020 (Global Forest Watch).</li>
+        <li><strong>80% sampah plastik</strong> di laut Asia Tenggara berasal dari 5 negara, termasuk Indonesia.</li>
+        <li>Jakarta tenggelam <strong>1-15 cm per tahun</strong> akibat eksploitasi air tanah.</li>
+        <li><strong>60% terumbu karang Indonesia</strong> dalam kondisi rusak (KKP, 2020).</li>
+        <li>Indonesia adalah <strong>penyumbang emisi ke-6 dunia</strong> (terutama dari deforestasi dan batubara).</li>
+        <li><strong>40% sungai di Jawa</strong> tercemar berat (KLHK, 2019).</li>
+      </ul>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 6 — Perintah untuk Memperbaiki Kerusakan</div>
+      <div class="arab">وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِلْعَالَمِينَ</div>
+      <p class="terjemah">"Dan tiadalah Kami mengutus kamu, melainkan untuk (menjadi) rahmat bagi semesta alam." (QS. Al-Anbiya [21]: 107)</p>
+      <p class="sumber">Rasulullah ﷺ diutus sebagai rahmat bagi seluruh alam, termasuk lingkungan. Ini berarti Islam mengajarkan kasih sayang terhadap semua makhluk, bukan hanya manusia. Menjaga lingkungan dari kerusakan adalah bagian dari misi kenabian.</p>
+    </div>
+  </div>
+
+  <!-- 1.5 -->
+  <div class="section">
+    <h2>1.5 Dampak Kumulatif dan Titik Kritis (Tipping Points)</h2>
+    <p>Perubahan lingkungan seringkali tidak linier. Ada konsep <strong>titik kritis (tipping point)</strong> di mana perubahan kecil dapat memicu perubahan besar yang tidak dapat kembali (irreversible).</p>
+
+    <h3>1.5.1 Contoh Titik Kritis Lingkungan</h3>
+    <ul>
+      <li><strong>Pencairan Es Kutub:</strong> Es memantulkan sinar matahari. Ketika es mencair, laut gelap menyerap lebih banyak panas → lebih banyak es mencair → siklus tak terkendali.</li>
+      <li><strong>Kematian Terumbu Karang:</strong> Karang memutih akibat suhu naik. Jika suhu tidak turun, karang mati → ekosistem laut runtuh.</li>
+      <li><strong>Deforestasi Amazon:</strong> Hutan menghasilkan hujan sendiri. Jika hutan terlalu berkurang, hujan berkurang → hutan mati → berubah menjadi savana.</li>
+      <li><strong>Penurunan Muka Tanah Jakarta:</strong> Air tanah dieksploitasi → tanah ambles → banjir rob → air asin masuk → air tanah tidak bisa dipakai lagi.</li>
+    </ul>
+
+    <h3>1.5.2 Dampak Kumulatif</h3>
+    <p>Dampak dari berbagai faktor seringkali <strong>berakumulasi</strong> dan saling memperkuat:</p>
+    <ul>
+      <li>Deforestasi + perubahan iklim = kebakaran hutan lebih sering.</li>
+      <li>Polusi + overfishing = kematian terumbu karang.</li>
+      <li>Urbanisasi + perubahan iklim = banjir kota lebih parah.</li>
+    </ul>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 4: Kebakaran Hutan dan Lahan (Karhutla) 2015</div>
+      <p>Pada 2015, Indonesia mengalami karhutla terburuk dalam sejarah. Penyebabnya: <strong>(1) Faktor alam:</strong> El Niño kuat menyebabkan kekeringan ekstrem; <strong>(2) Faktor manusia:</strong> Pembakaran lahan untuk perkebunan sawit, drainase gambut yang mengeringkan lahan. Dampaknya: 100.000 titik api, 2,6 juta hektar terbakar, 100.000 orang meninggal akibat ISPA, emisi CO₂ melebihi emisi harian AS, kabut asap melanda Singapura dan Malaysia.</p>
+      <p><strong>Pembelajaran:</strong> Interaksi faktor alam (El Niño) dan manusia (pembakaran lahan) menciptakan bencana yang jauh lebih besar daripada masing-masing faktor sendiri.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 7 — Peringatan tentang Akibat Perbuatan</div>
+      <div class="arab">وَلَا تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَىٰ</div>
+      <p class="terjemah">"Dan seorang yang berdosa tidak akan memikul dosa orang lain." (QS. Al-An'am [6]: 164)</p>
+      <p class="sumber">Ayat ini mengajarkan tanggung jawab individual. Dalam konteks lingkungan, setiap orang bertanggung jawab atas perbuatannya terhadap alam. Generasi sekarang tidak boleh mewariskan kerusakan kepada generasi mendatang.</p>
+    </div>
+  </div>
+
+  <!-- 1.6 -->
+  <div class="section">
+    <h2>1.6 Aktivitas: Analisis Faktor Perubahan Lingkungan di Sekitar Sekolah</h2>
+    <p><strong>Judul:</strong> "Detektif Lingkungan: Mengidentifikasi Faktor Penyebab Perubahan" &nbsp;|&nbsp; <strong>Waktu:</strong> 2 JP &nbsp;|&nbsp; <strong>Alat:</strong> Kamera ponsel, alat tulis, peta area sekolah, kuesioner, data historis (jika ada).</p>
+    <ol>
+      <li>Bentuk kelompok 4-5 orang. Pilih satu area di sekitar sekolah yang telah mengalami perubahan (halaman sekolah, sungai dekat sekolah, lahan kosong, pemukiman, pasar).</li>
+      <li><strong>Observasi Lapangan:</strong> Dokumentasikan kondisi lingkungan saat ini (foto, catatan). Identifikasi komponen biotik, abiotik, dan sosial-budaya.</li>
+      <li><strong>Wawancara:</strong> Wawancarai 2-3 orang yang telah lama tinggal di area tersebut (guru senior, warga, pedagang). Tanyakan: "Apa perubahan yang Anda amati selama 10-20 tahun terakhir?"</li>
+      <li><strong>Identifikasi Faktor:</strong> Klasifikasikan perubahan yang terjadi ke dalam faktor alam dan faktor antropogenik. Mana yang dominan?</li>
+      <li><strong>Analisis Dampak:</strong> Apa dampak perubahan tersebut terhadap ekosistem dan masyarakat? Apakah ada titik kritis yang terlewati?</li>
+      <li><strong>Dokumentasi Historis:</strong> Jika memungkinkan, cari foto lama area tersebut (dari internet, arsip sekolah, atau warga) dan bandingkan dengan kondisi sekarang.</li>
+      <li><strong>Presentasi:</strong> Buat poster "Analisis Faktor Perubahan Lingkungan" yang menunjukkan: (a) kondisi sebelum dan sesudah, (b) faktor penyebab (alam vs manusia), (c) dampak, (d) rekomendasi solusi.</li>
+      <li><strong>Refleksi:</strong> Tuliskan 1 paragraf: "Apa yang dapat kamu lakukan sebagai pelajar untuk mengurangi dampak faktor antropogenik di area ini?"</li>
+    </ol>
+    <div class="box box-tips">
+      <div class="judul">💡 Indikator Keberhasilan Pertemuan 10</div>
+      <p>Setelah mempelajari pertemuan ini, peserta didik mampu: (1) mengidentifikasi faktor alam dan antropogenik penyebab perubahan lingkungan; (2) menganalisis dampak masing-masing faktor terhadap ekosistem; (3) membedakan kecepatan dan skala perubahan alami vs buatan; (4) menjelaskan konsep titik kritis lingkungan; serta (5) menyajikan minimal 4 dalil tentang tanggung jawab manusia terhadap lingkungan.</p>
+    </div>
+  </div>
+
+  <!-- KESIMPULAN -->
+  <div class="section">
+    <h2>Kesimpulan</h2>
+    <p>Perubahan lingkungan disebabkan oleh dua kategori faktor utama: <strong>faktor alam</strong> (bencana alam geologis dan klimatologis, perubahan iklim alami, suksesi ekologi) dan <strong>faktor antropogenik</strong> (deforestasi, industrialisasi, urbanisasi, pertanian intensif, pertambangan, perubahan iklim antropogenik). Meskipun keduanya dapat menyebabkan perubahan, faktor antropogenik seringkali lebih cepat, lebih luas, dan lebih sulit dipulihkan dibandingkan faktor alam.</p>
+    <p>Faktor alam seperti gempa bumi, tsunami, letusan gunung berapi, dan banjir alami adalah bagian dari dinamika bumi yang tidak dapat dikontrol manusia. Namun, ekosistem umumnya memiliki resiliensi untuk pulih melalui suksesi ekologi. Sebaliknya, faktor antropogenik seperti deforestasi, polusi industri, urbanisasi, dan overeksploitasi sumber daya seringkali melampaui kemampuan pulih ekosistem, menyebabkan kerusakan permanen.</p>
+    <p>Dalam banyak kasus, perubahan lingkungan merupakan hasil <strong>interaksi kompleks</strong> antara faktor alam dan antropogenik. Banjir Jakarta, longsor, kebakaran hutan, dan perubahan iklim adalah contoh di mana faktor alam diperparah oleh aktivitas manusia. Memahami interaksi ini penting untuk merancang solusi yang efektif.</p>
+    <p>Perspektif Islam menegaskan tanggung jawab manusia sebagai <em>khalifah</em> yang memikul amanah untuk menjaga bumi. QS. Al-A'raf [7]: 56 melarang kerusakan di muka bumi; QS. Ar-Rum [30]: 41 mengingatkan bahwa kerusakan akibat perbuatan manusia akan dirasakan sendiri; QS. Al-A'raf [7]: 31 melarang berlebih-lebihan (israf); dan QS. Al-Anbiya [21]: 107 menyatakan bahwa Rasulullah diutus sebagai rahmat bagi semesta alam. Pertemuan berikutnya (Pertemuan 11) akan membahas pencemaran lingkungan: pencemaran air, udara, dan tanah.</p>
+  </div>
+
+  <!-- DAFTAR PUSTAKA -->
+  <div class="section">
+    <h2>📚 Daftar Pustaka</h2>
+    <ol>
+      <li>Carson, R. (1962). <em>Silent Spring</em>. Boston: Houghton Mifflin.</li>
+      <li>Club of Rome. (1972). <em>Limits to Growth</em>. New York: Universe Books.</li>
+      <li>European Environment Agency. (1999). <em>Environmental Indicators: Typology and Overview</em>. Copenhagen: EEA.</li>
+      <li>Global Forest Watch. (2020). <em>Indonesia Forest Loss Data</em>. Washington DC: WRI.</li>
+      <li>Intergovernmental Panel on Climate Change (IPCC). (2021). <em>Climate Change 2021: The Physical Science Basis</em>. Cambridge: Cambridge University Press.</li>
+      <li>Kementerian Lingkungan Hidup dan Kehutanan RI. (2019). <em>Status Lingkungan Hidup Indonesia 2019</em>. Jakarta: KLHK.</li>
+      <li>Meadows, D. H., Meadows, D. L., Randers, J., & Behrens III, W. W. (1972). <em>The Limits to Growth</em>. New York: Universe Books.</li>
+      <li>Odum, E. P., & Barrett, G. W. (2006). <em>Fundamentals of Ecology</em> (5th ed.). Thomson Brooks/Cole.</li>
+      <li>Resosardjono, S. (2004). <em>Ekologi: Lingkungan, Keanekaragaman Hayati, dan Pembangunan</em>. Jakarta: Kompas.</li>
+      <li>WCED. (1987). <em>Our Common Future</em> (Brundtland Report). Oxford: Oxford University Press.</li>
+      <li>Kementerian Pendidikan Dasar dan Menengah RI. (2025). <em>Buku Teks Biologi SMA/MA Kelas X</em>. Jakarta: Kemendikdasmen.</li>
+      <li>Putri, M. E. (2026). <em>Biologi: Ekosistem dan Interaksinya — Perubahan dan Pelestarian Lingkungan Hidup</em>. Bukittinggi: SMA IT ABI CENTER.</li>
+      <li>Al-Qur'an al-Karim: QS. Al-A'raf [7]: 31, 56; QS. Al-An'am [6]: 164; QS. Al-Anbiya [21]: 107; QS. Al-Baqarah [2]: 155; QS. An-Nisa [4]: 82; QS. Ar-Rum [30]: 41.</li>
+    </ol>
+  </div>
+
+  <!-- UJI FORMATIF -->
+  <div class="uji" id="uji">
+    <h2>📋 Uji Formatif Pertemuan 10</h2>
+    <p class="sub">📝 Bagian A: Pilihan Ganda (10 soal × 10 poin) &nbsp;|&nbsp; ✍️ Bagian B: Essay (5 soal × 20 poin) &nbsp;|&nbsp; 📚 Materi: Faktor alam dan antropogenik penyebab perubahan lingkungan, analisis dampak, studi kasus Indonesia</p>
+
+    <form id="formUji" action="https://formsubmit.co/monikaekaputri23@gmail.com" method="POST" target="_blank">
+      <input type="hidden" name="_subject" id="subjekEmail" value="Hasil Uji Formatif 10 - BIOLOGI">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_honey" style="display:none">
+      <input type="hidden" name="Skor_Bagian_A" id="skorAHidden" value="">
+      <input type="hidden" name="Skor_Bagian_B" id="skorBHidden" value="">
+      <input type="hidden" name="Skor_Total" id="skorTotalHidden" value="">
+      <input type="hidden" name="Predikat" id="predikatHidden" value="">
+
+      <div class="peringatan" id="peringatan"></div>
+
+      <!-- DATA PESERTA -->
+      <div class="fieldset">
+        <legend>📋 Data Peserta Didik</legend>
+        <div class="grid2">
+          <div><label>* Nama Lengkap <span class="wajib">*</span></label><input type="text" name="Nama_Lengkap" id="nama" placeholder="Nama lengkap"></div>
+          <div><label>* NIS / NISN <span class="wajib">*</span></label><input type="text" name="NIS_NISN" id="nis" placeholder="Nomor induk siswa"></div>
+          <div><label>* Kelas <span class="wajib">*</span></label>
+            <select name="Kelas" id="kelas">
+              <option value="">— Pilih Kelas —</option>
+              <option>X IPA</option><option>XI IPA</option><option>XII IPA</option>
+              <option>X IPS</option><option>XI IPS</option><option>XII IPS</option>
+            </select>
+          </div>
+          <div><label>📅 Tanggal Ujian <span class="wajib">*</span></label><input type="date" name="Tanggal_Ujian" id="tanggal"></div>
+          <div><label>Asrama / Non-Asrama</label>
+            <select name="Asrama"><option value="">— Opsional —</option><option>Asrama</option><option>Non-Asrama</option></select>
+          </div>
+          <div><label>Wali Kelas</label><input type="text" name="Wali_Kelas" placeholder="Opsional"></div>
+        </div>
+      </div>
+
+      <!-- BAGIAN A -->
+      <div class="fieldset">
+        <legend>📋 Bagian A – Pilihan Ganda (Skor 10/soal)</legend>
+        <div class="soal"><p class="tanya">1. Faktor penyebab perubahan lingkungan yang berasal dari proses alamiah tanpa campur tangan manusia disebut...</p>
+          <label class="opsi"><input type="radio" name="pg1" value="a"> a. Faktor antropogenik</label>
+          <label class="opsi"><input type="radio" name="pg1" value="b"> b. Faktor alam</label>
+          <label class="opsi"><input type="radio" name="pg1" value="c"> c. Faktor sosial</label>
+          <label class="opsi"><input type="radio" name="pg1" value="d"> d. Faktor ekonomi</label></div>
+        <div class="soal"><p class="tanya">2. Contoh faktor antropogenik penyebab perubahan lingkungan adalah...</p>
+          <label class="opsi"><input type="radio" name="pg2" value="a"> a. Letusan gunung berapi</label>
+          <label class="opsi"><input type="radio" name="pg2" value="b"> b. Gempa bumi</label>
+          <label class="opsi"><input type="radio" name="pg2" value="c"> c. Deforestasi untuk perkebunan sawit</label>
+          <label class="opsi"><input type="radio" name="pg2" value="d"> d. Tsunami</label></div>
+        <div class="soal"><p class="tanya">3. Menurut QS. Ar-Rum [30]: 41, kerusakan di darat dan laut disebabkan oleh...</p>
+          <label class="opsi"><input type="radio" name="pg3" value="a"> a. Bencana alam semata</label>
+          <label class="opsi"><input type="radio" name="pg3" value="b"> b. Perbuatan tangan manusia</label>
+          <label class="opsi"><input type="radio" name="pg3" value="c"> c. Siklus alami bumi</label>
+          <label class="opsi"><input type="radio" name="pg3" value="d"> d. Aktivitas hewan</label></div>
+        <div class="soal"><p class="tanya">4. Suksesi ekologi yang terjadi di area yang pernah ada kehidupan tetapi mengalami gangguan disebut...</p>
+          <label class="opsi"><input type="radio" name="pg4" value="a"> a. Suksesi primer</label>
+          <label class="opsi"><input type="radio" name="pg4" value="b"> b. Suksesi sekunder</label>
+          <label class="opsi"><input type="radio" name="pg4" value="c"> c. Evolusi</label>
+          <label class="opsi"><input type="radio" name="pg4" value="d"> d. Adaptasi</label></div>
+        <div class="soal"><p class="tanya">5. Dampak utama deforestasi terhadap lingkungan adalah...</p>
+          <label class="opsi"><input type="radio" name="pg5" value="a"> a. Meningkatnya keanekaragaman hayati</label>
+          <label class="opsi"><input type="radio" name="pg5" value="b"> b. Hilangnya habitat, erosi, banjir, emisi CO₂</label>
+          <label class="opsi"><input type="radio" name="pg5" value="c"> c. Meningkatnya kualitas air</label>
+          <label class="opsi"><input type="radio" name="pg5" value="d"> d. Menurunnya suhu global</label></div>
+        <div class="soal"><p class="tanya">6. Fenomena di mana suhu kota lebih tinggi daripada daerah sekitarnya akibat urbanisasi disebut...</p>
+          <label class="opsi"><input type="radio" name="pg6" value="a"> a. Efek rumah kaca</label>
+          <label class="opsi"><input type="radio" name="pg6" value="b"> b. Heat island effect</label>
+          <label class="opsi"><input type="radio" name="pg6" value="c"> c. El Niño</label>
+          <label class="opsi"><input type="radio" name="pg6" value="d"> d. La Niña</label></div>
+        <div class="soal"><p class="tanya">7. Model DPSIR digunakan untuk...</p>
+          <label class="opsi"><input type="radio" name="pg7" value="a"> a. Menghitung populasi hewan</label>
+          <label class="opsi"><input type="radio" name="pg7" value="b"> b. Menganalisis faktor penyebab perubahan lingkungan secara sistematis</label>
+          <label class="opsi"><input type="radio" name="pg7" value="c"> c. Mengukur suhu global</label>
+          <label class="opsi"><input type="radio" name="pg7" value="d"> d. Meramalkan cuaca</label></div>
+        <div class="soal"><p class="tanya">8. Titik kritis (tipping point) dalam perubahan lingkungan adalah...</p>
+          <label class="opsi"><input type="radio" name="pg8" value="a"> a. Perubahan kecil yang tidak berdampak</label>
+          <label class="opsi"><input type="radio" name="pg8" value="b"> b. Perubahan kecil yang memicu perubahan besar yang tidak dapat kembali</label>
+          <label class="opsi"><input type="radio" name="pg8" value="c"> c. Perubahan yang dapat dipulihkan dengan mudah</label>
+          <label class="opsi"><input type="radio" name="pg8" value="d"> d. Perubahan yang hanya terjadi di kutub</label></div>
+        <div class="soal"><p class="tanya">9. Penyebab utama karhutla (kebakaran hutan dan lahan) 2015 di Indonesia adalah...</p>
+          <label class="opsi"><input type="radio" name="pg9" value="a"> a. Hanya faktor alam (El Niño)</label>
+          <label class="opsi"><input type="radio" name="pg9" value="b"> b. Hanya faktor manusia (pembakaran lahan)</label>
+          <label class="opsi"><input type="radio" name="pg9" value="c"> c. Interaksi faktor alam (El Niño) dan manusia (pembakaran lahan)</label>
+          <label class="opsi"><input type="radio" name="pg9" value="d"> d. Tidak ada penyebab yang jelas</label></div>
+        <div class="soal"><p class="tanya">10. Konsep "israf" dalam QS. Al-A'raf [7]: 31 mengajarkan tentang...</p>
+          <label class="opsi"><input type="radio" name="pg10" value="a"> a. Kebolehan mengeksploitasi alam semaunya</label>
+          <label class="opsi"><input type="radio" name="pg10" value="b"> b. Larangan berlebih-lebihan dalam konsumsi dan eksploitasi</label>
+          <label class="opsi"><input type="radio" name="pg10" value="c"> c. Perintah untuk menimbun kekayaan</label>
+          <label class="opsi"><input type="radio" name="pg10" value="d"> d. Tidak ada hubungannya dengan lingkungan</label></div>
+      </div>
+
+      <!-- BAGIAN B -->
+      <div class="fieldset">
+        <legend>✍️ Bagian B – Essay (Skor 20/soal)</legend>
+        <div class="soal"><p class="tanya">1. Jelaskan perbedaan mendasar antara faktor alam dan faktor antropogenik penyebab perubahan lingkungan dari segi penyebab, kecepatan, kemampuan pulih, dan kontrol manusia! Berikan masing-masing 3 contoh konkret!</p>
+          <textarea name="essay1" id="e1" placeholder="Tulis jawabanmu di sini (minimal 2 kalimat)..."></textarea></div>
+        <div class="soal"><p class="tanya">2. Analisis dampak deforestasi terhadap ekosistem dan kehidupan manusia! Berikan contoh nyata dari Indonesia dan jelaskan mengapa deforestasi menjadi masalah global!</p>
+          <textarea name="essay2" id="e2" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">3. Jelaskan konsep titik kritis (tipping point) dalam perubahan lingkungan! Berikan 2 contoh titik kritis lingkungan dan analisis mengapa perubahan pada titik ini sulit dipulihkan!</p>
+          <textarea name="essay3" id="e3" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">4. Analisis studi kasus banjir Jakarta 2020 atau karhutla 2015! Identifikasi faktor alam dan faktor antropogenik yang berkontribusi, serta jelaskan bagaimana interaksi kedua faktor ini memperparah dampak!</p>
+          <textarea name="essay4" id="e4" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">5. Kaitkan QS. Ar-Rum [30]: 41 dan QS. Al-A'raf [7]: 31 (israf) dengan faktor antropogenik penyebab perubahan lingkungan! Tuliskan 3 aksi nyata yang dapat kamu lakukan sebagai pelajar untuk mengurangi dampak faktor antropogenik!</p>
+          <textarea name="essay5" id="e5" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+      </div>
+
+      <!-- HASIL -->
+      <div class="hasil" id="hasil">
+        <div class="angka" id="skorTotal">0</div>
+        <div class="rincian" id="rincian"></div>
+        <div class="predikat" id="predikat"></div>
+        <div class="feedback" id="feedback"></div>
+      </div>
+      <div class="status-kirim" id="statusKirim"></div>
+
+      <!-- TOMBOL AKSI -->
+      <div class="aksi">
+        <button type="button" class="btn btn-kirim" onclick="kirimDanLihatHasil()">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+        <button type="button" class="btn btn-hijau" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+        <button type="button" class="btn btn-hijau" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+        <button type="button" class="btn btn-kecil" style="background:#fff;border:2px solid var(--hijau-gelap);color:var(--hijau-gelap)" onclick="kirimEmailDosen()">✉️ KIRIM EMAIL DOSEN</button>
+        <button type="reset" class="btn btn-merah" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="footnav">
+    <a href="9.html">← Pertemuan 9: Pengertian Lingkungan Hidup</a> |
+    <a href="#top">↑ Ke Atas</a> |
+    <a href="11.html">Pertemuan 11: Pencemaran Lingkungan →</a>
+  </div>
+
+</div>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <p>© 2026 Monika Eka Putri, S.Pd. — SMA IT ABI CENTER | 📧 <a href="mailto:monikaekaputri23@gmail.com">monikaekaputri23@gmail.com</a><br>
+    Buku BIOLOGI • Bab 2 – Pertemuan 10 dari 18</p>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   UJI FORMATIF — PENILAIAN OTOMATIS + PENGIRIMAN FORMSUBMIT.CO
+   Email tujuan: monikaekaputri23@gmail.com
+   ============================================================ */
+
+const KUNCI_PG = { pg1:'b', pg2:'c', pg3:'b', pg4:'b', pg5:'b', pg6:'b', pg7:'b', pg8:'b', pg9:'c', pg10:'b' };
+
+const KATA_KUNCI = {
+  e1: ['faktor alam','faktor antropogenik','penyebab','kecepatan','pulih','kontrol','manusia','contoh','bencana','deforestasi','polusi','urbanisasi'],
+  e2: ['deforestasi','dampak','habitat','erosi','banjir','emisi','co2','indonesia','kalimantan','sumatra','global','pemanasan','iklim','keanekaragaman'],
+  e3: ['titik kritis','tipping point','perubahan','besar','tidak dapat kembali','irreversible','es kutub','terumbu karang','amazon','siklus','tak terkendali'],
+  e4: ['banjir jakarta','karhutla','faktor alam','faktor manusia','el niño','pembakaran','interaksi','dampak','parah','kombinasi','curah hujan','deforestasi'],
+  e5: ['ar-rum','al-araf','israf','berlebih-lebihan','antropogenik','aksi','pelajar','mengurangi','hemat','daur ulang','kurangi sampah','tadabbur','khalifah','lestari']
+};
+
+function hitungSkor(){
+  let benar = 0, detailPG = [];
+  for (const [q,kunci] of Object.entries(KUNCI_PG)){
+    const sel = document.querySelector(`input[name="${q}"]:checked`);
+    const jawab = sel ? sel.value : '(kosong)';
+    const ok = jawab === kunci;
+    if (ok) benar++;
+    detailPG.push(`${q.replace('pg','Soal ')}: ${ok ? '✔️ benar' : '✘ salah (kunci: '+kunci+')'}`);
+  }
+  const skorA = benar * 10;
+
+  let skorB = 0, detailEssay = [];
+  for (const [id,kw] of Object.entries(KATA_KUNCI)){
+    const teks = (document.getElementById(id).value || '').toLowerCase();
+    const cocok = kw.filter(k => teks.includes(k));
+    const s = Math.min(20, Math.round(20 * cocok.length / Math.max(kw.length,1)));
+    skorB += s;
+    detailEssay.push(`${id.toUpperCase().replace('E','Essay ')}: ${s}/20 — kata kunci terdeteksi: ${cocok.length}/${kw.length}`);
+  }
+
+  const total = Math.round((skorA + skorB) / 2);
+  let predikat;
+  if (total >= 90) predikat = 'A — Sangat Kompeten 🌟';
+  else if (total >= 80) predikat = 'B — Kompeten ✅';
+  else if (total >= 70) predikat = 'C — Cukup (perlu penguatan) 📖';
+  else predikat = 'D — Perlu Remedial 🔁';
+
+  return { skorA, skorB, total, predikat, benar, detailPG, detailEssay };
+}
+
+function validasi(){
+  const peringatan = document.getElementById('peringatan');
+  const pesan = [];
+  const nama = document.getElementById('nama').value.trim();
+  const nis = document.getElementById('nis').value.trim();
+  const kelas = document.getElementById('kelas').value;
+  const tanggal = document.getElementById('tanggal').value;
+  if (!nama) pesan.push('Nama Lengkap belum diisi.');
+  if (!nis) pesan.push('NIS/NISN belum diisi.');
+  if (!kelas) pesan.push('Kelas belum dipilih.');
+  if (!tanggal) pesan.push('Tanggal Ujian belum diisi.');
+  for (let i=1;i<=10;i++){ if(!document.querySelector(`input[name="pg${i}"]:checked`)) pesan.push(`Soal PG ${i} belum dijawab.`); }
+  for (let i=1;i<=5;i++){ if((document.getElementById('e'+i).value||'').trim().length < 15) pesan.push(`Essay ${i} belum dijawab (minimal 15 karakter).`); }
+
+  if (pesan.length){
+    peringatan.style.display = 'block';
+    peringatan.innerHTML = '⚠️ Mohon lengkapi data dan jawaban terlebih dahulu!<br>' + pesan.map(p=>'• '+p).join('<br>');
+    peringatan.scrollIntoView({behavior:'smooth', block:'center'});
+    return false;
+  }
+  peringatan.style.display = 'none';
+  return true;
+}
+
+function tampilkanHasil(h){
+  const box = document.getElementById('hasil');
+  box.style.display = 'block';
+  document.getElementById('skorTotal').textContent = h.total;
+  document.getElementById('rincian').innerHTML =
+    `Bagian A (PG): <strong>${h.benar}/10 benar → ${h.skorA}/100</strong> &nbsp;|&nbsp; Bagian B (Essay): <strong>${h.skorB}/100</strong> &nbsp;|&nbsp; Skor Total: <strong>${h.total}/100</strong>`;
+  document.getElementById('predikat').textContent = h.predikat;
+  document.getElementById('feedback').innerHTML =
+    '<strong>📌 Rincian Penilaian:</strong><br>' +
+    h.detailPG.join('<br>') + '<br><br>' + h.detailEssay.join('<br>') +
+    '<br><em>Catatan: skor essay berbasis kata kunci; guru akan memverifikasi ulang jawaban Anda.</em>';
+  box.scrollIntoView({behavior:'smooth', block:'center'});
+}
+
+function siapkanDataTersembunyi(h){
+  document.getElementById('skorAHidden').value = h.skorA;
+  document.getElementById('skorBHidden').value = h.skorB;
+  document.getElementById('skorTotalHidden').value = h.total;
+  document.getElementById('predikatHidden').value = h.predikat;
+  document.getElementById('subjekEmail').value =
+    `Hasil Uji Formatif 10 — ${document.getElementById('nama').value} (${document.getElementById('kelas').value}) — Skor ${h.total}/100`;
+}
+
+function status(msg, ok){
+  const s = document.getElementById('statusKirim');
+  s.style.display = 'block';
+  s.className = 'status-kirim ' + (ok ? 'sukses' : 'gagal');
+  s.innerHTML = msg;
+}
+
+async function kirimDanLihatHasil(){
+  if (!validasi()) return;
+  const h = hitungSkor();
+  tampilkanHasil(h);
+  siapkanDataTersembunyi(h);
+
+  const form = document.getElementById('formUji');
+  const fd = new FormData(form);
+  status('⏳ Mengirim jawaban ke email guru…', true);
+  try {
+    const res = await fetch('https://formsubmit.co/ajax/monikaekaputri23@gmail.com', {
+      method: 'POST', body: fd
+    });
+    const data = await res.json();
+    if (data.success === 'true' || data.success === true) {
+      status('✅ Jawaban berhasil dikirim ke <strong>monikaekaputri23@gmail.com</strong>. Skor Anda telah tersimpan di atas.', true);
+    } else {
+      throw new Error(data.message || 'Gagal');
+    }
+  } catch (err) {
+    status('⚠️ Pengiriman otomatis gagal ('+err.message+'). Skor tetap tampil di layar. Silakan gunakan tombol <strong>KIRIM EMAIL DOSEN</strong> sebagai alternatif.', false);
+  }
+}
+
+function kirimEmailDosen(){
+  if (!validasi()) return;
+  const h = hitungSkor();
+  tampilkanHasil(h);
+  siapkanDataTersembunyi(h);
+  document.getElementById('formUji').submit();
+}
+
+function unduhPDF(){
+  if (!validasi()) return;
+  const h = hitungSkor(); tampilkanHasil(h);
+  setTimeout(() => window.print(), 300);
+}
+
+function unduhSkor(){
+  if (!validasi()) return;
+  const h = hitungSkor(); tampilkanHasil(h);
+  const w = window.open('', '_blank');
+  w.document.write(`<!DOCTYPE html><html><head><title>Skor Uji Formatif 10</title>
+    <style>body{font-family:Segoe UI,Arial;padding:40px;color:#1f2937}
+    .box{border:2px solid #16a34a;border-radius:12px;padding:28px;max-width:640px;margin:auto}
+    h1{color:#14532d;font-size:1.3rem} .skor{font-size:2.6rem;font-weight:800;color:#14532d}
+    table{width:100%;border-collapse:collapse;margin-top:14px} td,th{border:1px solid #d1d5db;padding:8px;font-size:.9rem;text-align:left}</style>
+    </head><body><div class="box">
+    <h1>📊 Skor Uji Formatif — Pertemuan 10: Faktor Penyebab Perubahan Lingkungan</h1>
+    <p>Buku BIOLOGI — Monika Eka Putri, S.Pd. | SMA IT ABI CENTER</p>
+    <table>
+      <tr><th>Nama</th><td>${document.getElementById('nama').value}</td></tr>
+      <tr><th>NIS/NISN</th><td>${document.getElementById('nis').value}</td></tr>
+      <tr><th>Kelas</th><td>${document.getElementById('kelas').value}</td></tr>
+      <tr><th>Tanggal</th><td>${document.getElementById('tanggal').value}</td></tr>
+      <tr><th>Bagian A (PG)</th><td>${h.skorA}/100</td></tr>
+      <tr><th>Bagian B (Essay)</th><td>${h.skorB}/100</td></tr>
+      <tr><th>Skor Total</th><td class="skor">${h.total}/100</td></tr>
+      <tr><th>Predikat</th><td>${h.predikat}</td></tr>
+    </table>
+    <p style="margin-top:18px;font-size:.8rem;color:#6b7280">Dokumen ini dihasilkan otomatis oleh sistem uji formatif e-book BIOLOGI. Simpan sebagai PDF melalui menu cetak browser (Ctrl/Cmd + P).</p>
+    </div><script>window.print()</script></body></html>`);
+  w.document.close();
+}
+
+function mulaiUlang(){
+  document.getElementById('hasil').style.display = 'none';
+  document.getElementById('statusKirim').style.display = 'none';
+  document.getElementById('peringatan').style.display = 'none';
+  document.querySelectorAll('.opsi.terpilih').forEach(o=>o.classList.remove('terpilih'));
+}
+
+document.querySelectorAll('.opsi input[type=radio]').forEach(r=>{
+  r.addEventListener('change', ()=>{
+    r.closest('.soal').querySelectorAll('.opsi').forEach(o=>o.classList.remove('terpilih'));
+    r.closest('.opsi').classList.add('terpilih');
+  });
+});
+</script>
+
+</body>
+</html>
