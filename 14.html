@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 14: Kerusakan Lingkungan dan Penurunan Keanekaragaman Hayati — BIOLOGI</title>
+<meta name="description" content="Materi Pertemuan 14 Buku BIOLOGI: Kerusakan lingkungan, penurunan keanekaragaman hayati, spesies terancam punah, konservasi in-situ dan ex-situ, serta perspektif Islam tentang pelestarian keanekaragaman hayati.">
+<style>
+  :root{
+    --hijau-gelap:#14532d; --hijau:#16a34a; --hijau-muda:#dcfce7; --krem:#f0fdf4;
+    --teks:#1f2937; --abu:#6b7280; --biru:#e0f2fe; --biru-tks:#075985;
+    --ungu:#f3e8ff; --ungu-tks:#6b21a8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}
+  html{scroll-behavior:smooth}
+  body{color:var(--teks);background:var(--krem);line-height:1.7}
+  a{text-decoration:none}
+  .container{width:min(980px,94%);margin:0 auto}
+
+  nav{position:sticky;top:0;z-index:50;background:rgba(20,83,45,.97);backdrop-filter:blur(6px)}
+  nav .container{display:flex;justify-content:space-between;align-items:center;padding:13px 0;flex-wrap:wrap;gap:8px}
+  .logo{color:#fff;font-weight:800;font-size:1.05rem}
+  .logo span{color:#86efac}
+  nav ul{display:flex;gap:18px;list-style:none;flex-wrap:wrap}
+  nav ul a{color:#d1fae5;font-size:.88rem;font-weight:600;transition:.2s}
+  nav ul a:hover{color:#fff}
+
+  header.bab{background:linear-gradient(135deg,#14532d,#166534 60%,#15803d);color:#fff;padding:64px 0 56px;text-align:center}
+  header.bab .label{display:inline-block;background:rgba(134,239,172,.2);border:1px solid rgba(134,239,172,.6);color:#bbf7d0;padding:5px 18px;border-radius:999px;font-weight:700;font-size:.85rem;margin-bottom:16px}
+  header.bab h1{font-size:clamp(1.6rem,4vw,2.5rem);margin-bottom:12px;line-height:1.25}
+  header.bab p{color:#dcfce7;max-width:680px;margin:0 auto 26px}
+  .btn{display:inline-block;padding:12px 24px;border-radius:10px;font-weight:700;transition:.25s;margin:5px}
+  .btn-primary{background:#86efac;color:#14532d}
+  .btn-primary:hover{background:#bbf7d0;transform:translateY(-2px)}
+  .btn-outline{border:2px solid #86efac;color:#86efac}
+  .btn-outline:hover{background:#86efac;color:#14532d}
+  .btn-kecil{padding:9px 18px;font-size:.85rem}
+
+  main{padding:48px 0}
+  .section{background:#fff;border-radius:14px;padding:34px;margin-bottom:30px;box-shadow:0 6px 20px rgba(20,83,45,.07)}
+  .section h2{color:var(--hijau-gelap);font-size:1.5rem;margin-bottom:16px;padding-bottom:10px;border-bottom:3px solid var(--hijau)}
+  .section h3{color:var(--hijau);font-size:1.15rem;margin:22px 0 10px}
+  .section h4{color:var(--hijau-gelap);font-size:1.02rem;margin:18px 0 8px}
+  .section p{margin-bottom:12px;text-align:justify}
+  .section ul,.section ol{margin:0 0 14px 26px}
+  .section li{margin-bottom:6px}
+  .section strong{color:var(--hijau-gelap)}
+
+  .box{border-radius:12px;padding:20px 22px;margin:18px 0;border-left:6px solid}
+  .box .judul{font-weight:800;margin-bottom:8px}
+  .box-konsep{background:var(--hijau-muda);border-color:var(--hijau)}
+  .box-kasus{background:var(--biru);border-color:var(--biru-tks)}
+  .box-kasus .judul{color:var(--biru-tks)}
+  .box-refleksi{background:var(--ungu);border-color:var(--ungu-tks)}
+  .box-refleksi .judul{color:var(--ungu-tks)}
+  .box-dalil{background:#ecfdf5;border:1px solid #059669;border-left:6px solid #059669}
+  .box-dalil .judul{color:#047857}
+  .box-dalil .arab{font-size:1.35rem;text-align:right;direction:rtl;font-family:'Traditional Arabic','Scheherazade New',serif;line-height:2;margin:8px 0;color:#065f46}
+  .box-dalil .terjemah{font-style:italic;color:#374151}
+  .box-dalil .sumber{font-size:.85rem;color:var(--abu);margin-top:6px}
+  .box-tips{background:#fefce8;border-color:#eab308}
+  .box-tips .judul{color:#a16207}
+  .box-waspada{background:#fef2f2;border-color:#dc2626}
+  .box-waspada .judul{color:#b91c1c}
+  .box-video{background:#111827;color:#e5e7eb;text-align:center;padding:26px}
+  .box-video .judul{color:#fbbf24}
+  .box-video small{color:#9ca3af}
+
+  .tabel-wrap{overflow-x:auto;margin:16px 0}
+  table{width:100%;border-collapse:collapse;font-size:.92rem;background:#fff}
+  th{background:var(--hijau-gelap);color:#fff;padding:11px 12px;text-align:left}
+  td{padding:10px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top}
+  tr:nth-child(even) td{background:#f8fafc}
+  table.kunci td:first-child{font-weight:700;color:var(--hijau-gelap)}
+
+  .uji{background:#fff;border-radius:14px;padding:34px;box-shadow:0 6px 20px rgba(20,83,45,.1);border-top:6px solid var(--hijau-gelap)}
+  .uji h2{color:var(--hijau-gelap);text-align:center;font-size:1.5rem;margin-bottom:6px}
+  .uji .sub{text-align:center;color:var(--abu);font-size:.9rem;margin-bottom:22px}
+  .fieldset{border:2px solid var(--hijau-muda);border-radius:12px;padding:20px;margin-bottom:22px}
+  .fieldset legend{font-weight:800;color:var(--hijau-gelap);padding:0 10px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font-weight:600;font-size:.9rem;margin-bottom:5px;color:#374151}
+  input[type=text],input[type=date],select,textarea{width:100%;padding:11px 13px;border:1.5px solid #d1d5db;border-radius:8px;font-size:.95rem;font-family:inherit;background:#fff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--hijau);box-shadow:0 0 0 3px rgba(22,163,74,.15)}
+  textarea{min-height:90px;resize:vertical}
+  .soal{margin-bottom:20px;padding-bottom:14px;border-bottom:1px dashed #e5e7eb}
+  .soal p.tanya{font-weight:600;margin-bottom:10px}
+  .opsi{display:block;margin-bottom:7px;padding:9px 13px;border:1.5px solid #e5e7eb;border-radius:8px;cursor:pointer;transition:.15s;font-size:.93rem}
+  .opsi:hover{border-color:var(--hijau);background:var(--krem)}
+  .opsi input{margin-right:10px;accent-color:var(--hijau)}
+  .opsi.terpilih{border-color:var(--hijau);background:var(--hijau-muda)}
+  .wajib{color:#dc2626}
+  .peringatan{display:none;background:#fef2f2;border:1.5px solid #fca5a5;color:#b91c1c;padding:14px 18px;border-radius:10px;margin-bottom:18px;font-weight:600}
+  .hasil{display:none;background:var(--hijau-muda);border:2px solid var(--hijau);border-radius:12px;padding:24px;margin:20px 0;text-align:center}
+  .hasil .angka{font-size:3rem;font-weight:800;color:var(--hijau-gelap)}
+  .hasil .rincian{color:#374151;margin:8px 0}
+  .hasil .predikat{display:inline-block;background:var(--hijau-gelap);color:#fff;padding:6px 20px;border-radius:999px;font-weight:700;margin-top:8px}
+  .hasil .feedback{text-align:left;margin-top:16px;font-size:.9rem;background:#fff;border-radius:10px;padding:16px}
+  .aksi{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
+  .aksi .btn{margin:0;font-size:.9rem}
+  .btn-kirim{background:var(--hijau-gelap);color:#fff}
+  .btn-kirim:hover{background:#166534}
+  .btn-hijau{background:var(--hijau);color:#fff}
+  .btn-hijau:hover{background:#15803d}
+  .btn-merah{background:#fff;border:2px solid #dc2626;color:#dc2626}
+  .btn-merah:hover{background:#dc2626;color:#fff}
+  .status-kirim{display:none;margin-top:14px;padding:12px 16px;border-radius:10px;font-weight:600;text-align:center}
+  .sukses{background:#dcfce7;color:#166534;border:1.5px solid #86efac}
+  .gagal{background:#fef2f2;color:#b91c1c;border:1.5px solid #fca5a5}
+
+  .footnav{text-align:center;margin:34px 0;font-size:.95rem}
+  .footnav a{color:var(--hijau-gelap);font-weight:700}
+  .footnav a:hover{text-decoration:underline}
+
+  footer.site{background:#0f2e1c;color:#9ca3af;text-align:center;padding:28px 0;font-size:.85rem}
+  footer.site a{color:#86efac}
+
+  @media(max-width:700px){.grid2{grid-template-columns:1fr}}
+  @media print{
+    nav,.btn,header.bab .aksi-top,.footnav,.aksi,.status-kirim,.peringatan{display:none!important}
+    .section,.uji{box-shadow:none;border:1px solid #ddd}
+    body{background:#fff}
+  }
+</style>
+</head>
+<body id="top">
+
+<nav>
+  <div class="container">
+    <div class="logo">🌿 BIOLOGI <span>— SMA IT ABI CENTER</span></div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+      <li><a href="respon-pembaca.html" target="_blank">Respon Pembaca</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="bab">
+  <div class="container">
+    <span class="label">📗 BAB 2 • Pertemuan 14 dari 18</span>
+    <h1>Kerusakan Lingkungan dan Penurunan Keanekaragaman Hayati</h1>
+    <p>Menganalisis bentuk-bentuk kerusakan lingkungan, ancaman terhadap keanekaragaman hayati, status spesies terancam punah di Indonesia, strategi konservasi (in-situ dan ex-situ), serta perspektif Islam tentang pelestarian keanekaragaman hayati sebagai amanah khalifah.</p>
+    <div class="aksi-top">
+      <a class="btn btn-outline btn-kecil" href="13.html">← Pertemuan 13</a>
+      <a class="btn btn-primary btn-kecil" href="#sub1">📖 Mulai Membaca</a>
+      <a class="btn btn-outline btn-kecil" href="15.html">Pertemuan 15 →</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="container">
+
+  <!-- PENDAHULUAN -->
+  <div class="section">
+    <h2>Pendahuluan</h2>
+    <p>Pada pertemuan sebelumnya, kita telah mempelajari pemanasan global dan perubahan iklim. Salah satu dampak paling serius dari perubahan lingkungan adalah <strong>kerusakan lingkungan</strong> dan <strong>penurunan keanekaragaman hayati (biodiversity loss)</strong>. Indonesia, sebagai salah satu negara <strong>megabiodiversitas</strong> dunia, memiliki tanggung jawab besar untuk melestarikan kekayaan alamnya.</p>
+    <p><strong>Keanekaragaman hayati</strong> adalah variasi kehidupan di semua tingkat, mulai dari gen, spesies, hingga ekosistem. Indonesia memiliki sekitar 10% spesies tumbuhan berbunga, 12% spesies mamalia, 16% spesies reptil dan amfibi, serta 17% spesies burung di dunia, meskipun luas wilayahnya hanya 1,3% dari total daratan bumi. Namun, keanekaragaman ini terancam oleh berbagai faktor.</p>
+    <p>Pertemuan ini akan membahas bentuk-bentuk kerusakan lingkungan, ancaman terhadap keanekaragaman hayati, status spesies terancam punah di Indonesia, serta strategi konservasi. Pemahaman ini penting karena keanekaragaman hayati adalah fondasi kehidupan manusia—menyediakan makanan, obat-obatan, udara bersih, air, dan jasa ekosistem lainnya.</p>
+
+    <div class="box box-video">
+      <div class="judul">🎬 Video: Keanekaragaman Hayati Indonesia dan Ancamannya</div>
+      <p>Saksikan kekayaan keanekaragaman hayati Indonesia dan ancaman yang dihadapinya.</p>
+      <small>Sumber: Youtube / Kanal Pendidikan Biologi</small>
+    </div>
+
+    <div class="box box-konsep">
+      <div class="judul">🔑 Konsep Kunci</div>
+      <p><strong>Keanekaragaman Hayati (Biodiversitas):</strong> Variasi kehidupan di semua tingkat (gen, spesies, ekosistem).</p>
+      <p><strong>Kerusakan Lingkungan:</strong> Penurunan kualitas lingkungan akibat aktivitas manusia atau bencana alam.</p>
+      <p><strong>Spesies Terancam Punah:</strong> Spesies yang berisiko tinggi mengalami kepunahan di alam liar.</p>
+      <p><strong>Spesies Endemik:</strong> Spesies yang hanya ditemukan di wilayah geografis tertentu.</p>
+      <p><strong>Konservasi In-situ:</strong> Perlindungan spesies di habitat aslinya (taman nasional, cagar alam).</p>
+      <p><strong>Konservasi Ex-situ:</strong> Perlindungan spesies di luar habitat aslinya (kebun binatang, kebun raya, bank benih).</p>
+      <p><strong>Jasa Ekosistem:</strong> Manfaat yang diperoleh manusia dari ekosistem (udara bersih, air, makanan, obat-obatan).</p>
+    </div>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 1: Kepunahan Badak Sumatra di Alam Liar</div>
+      <p>Badak Sumatra (<em>Dicerorhinus sumatrensis</em>) adalah spesies badak terkecil dan paling terancam di dunia. Populasinya telah menurun lebih dari 50% dalam 20 tahun terakhir. Pada 2019, badak Sumatra terakhir di Sabah, Malaysia, mati, menyisakan hanya sekitar 80 individu di Indonesia (Sumatra dan Kalimantan). Penyebab utama: perburuan untuk cula, hilangnya habitat akibat deforestasi, dan populasi yang terlalu kecil untuk bereproduksi secara sehat.</p>
+      <p><strong>Pembelajaran:</strong> Kepunahan spesies adalah proses yang tidak dapat dibalik. Sekali punah, spesies itu hilang selamanya, bersama dengan peran ekologisnya dan potensi manfaatnya bagi manusia.</p>
+    </div>
+
+    <div class="box box-refleksi">
+      <div class="judul">💭 Refleksi & Tadabbur: Setiap Makhluk adalah Umat</div>
+      <p>Allah SWT berfirman dalam QS. Al-An'am [6]: 38: <em>"Dan tidak ada suatu binatang melata pun di bumi melainkan Allah-lah yang memberi rezekinya, dan burung-burung yang terbang dengan sayapnya, melainkan mereka adalah umat-umat (komunitas) seperti kamu."</em> Setiap spesies adalah "umat" yang memiliki peran dalam ekosistem. Membiarkan spesies punah akibat ulah manusia adalah bentuk pengkhianatan terhadap amanah khalifah.</p>
+    </div>
+  </div>
+
+  <!-- 1.1 -->
+  <div class="section" id="sub1">
+    <h2>1.1 Landasan Teoretis: Keanekaragaman Hayati dan Ancamannya</h2>
+
+    <h3>1.1.1 Tiga Tingkat Keanekaragaman Hayati</h3>
+    <p>Keanekaragaman hayati mencakup tiga tingkat:</p>
+    <ul>
+      <li><strong>Keanekaragaman Gen:</strong> Variasi genetik dalam satu spesies. Contoh: berbagai varietas padi (IR64, Ciherang, Mekongga) memiliki genetik berbeda.</li>
+      <li><strong>Keanekaragaman Spesies:</strong> Variasi spesies dalam suatu wilayah. Contoh: hutan tropis Indonesia memiliki ribuan spesies tumbuhan dan hewan.</li>
+      <li><strong>Keanekaragaman Ekosistem:</strong> Variasi ekosistem dalam suatu wilayah. Contoh: Indonesia memiliki hutan hujan tropis, mangrove, terumbu karang, savana, dan lain-lain.</li>
+    </ul>
+
+    <h3>1.1.2 Indonesia sebagai Negara Megabiodiversitas</h3>
+    <p>Indonesia adalah salah satu dari 17 negara <strong>megadiverse</strong> di dunia, bersama dengan Brasil, Kongo, India, Tiongkok, dan lainnya. Beberapa fakta tentang keanekaragaman hayati Indonesia:</p>
+    <ul>
+      <li>Memiliki <strong>17% spesies burung dunia</strong> (1.711 spesies), dengan 381 spesies endemik.</li>
+      <li>Memiliki <strong>12% spesies mamalia dunia</strong> (515 spesies), dengan 190 spesies endemik.</li>
+      <li>Memiliki <strong>16% spesies reptil dan amfibi dunia</strong>.</li>
+      <li>Memiliki <strong>10% spesies tumbuhan berbunga dunia</strong> (25.000+ spesies).</li>
+      <li>Memiliki <strong>terumbu karang terkaya di dunia</strong> (Segitiga Terumbu Karang).</li>
+      <li>Memiliki <strong>hutan mangrove terluas di dunia</strong> (3,3 juta hektar).</li>
+    </ul>
+
+    <h3>1.1.3 Ancaman terhadap Keanekaragaman Hayati</h3>
+    <p>Ancaman utama terhadap keanekaragaman hayati dapat diingat dengan akronim <strong>HIPPO</strong> (Habitat loss, Invasive species, Pollution, Population growth, Overharvesting):</p>
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Ancaman (HIPPO)</th><th>Deskripsi</th><th>Contoh di Indonesia</th></tr>
+        <tr><td><strong>H</strong>abitat Loss (Hilangnya Habitat)</td><td>Alih fungsi lahan untuk pertanian, pemukiman, industri</td><td>Deforestasi hutan Sumatra/Kalimantan untuk sawit</td></tr>
+        <tr><td><strong>I</strong>nvasive Species (Spesies Invasif)</td><td>Spesies asing yang mengganggu ekosistem lokal</td><td>Eceng gondok, ikan sapu-sapu, keong mas</td></tr>
+        <tr><td><strong>P</strong>ollution (Polusi)</td><td>Pencemaran air, udara, tanah</td><td>Pencemaran Sungai Citarum, kabut asap karhutla</td></tr>
+        <tr><td><strong>P</strong>opulation Growth (Pertumbuhan Populasi)</td><td>Peningkatan kebutuhan sumber daya</td><td>Urbanisasi, eksploitasi sumber daya</td></tr>
+        <tr><td><strong>O</strong>verharvesting (Eksploitasi Berlebihan)</td><td>Penangkapan/pengambilan melebihi kemampuan pemulihan</td><td>Overfishing, perburuan liar, perdagangan satwa liar</td></tr>
+      </table>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 1 — Keanekaragaman sebagai Tanda Kebesaran Allah</div>
+      <div class="arab">وَمِنْ آيَاتِهِ خَلْقُ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافُ أَلْسِنَتِكُمْ وَأَلْوَانِكُمْ ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِلْعَالِمِينَ</div>
+      <p class="terjemah">"Dan di antara tanda-tanda kekuasaan-Nya ialah menciptakan langit dan bumi dan berlain-lainan bahasamu dan warna kulitmu. Sesungguhnya pada yang demikian itu benar-benar terdapat tanda-tanda bagi orang-orang yang mengetahui." (QS. Ar-Rum [30]: 22)</p>
+      <p class="sumber">Keanekaragaman hayati adalah <em>ayat kauniyah</em> (tanda kebesaran Allah) yang patut direnungkan. Setiap spesies unik adalah cerminan kebesaran Pencipta. Melestarikan keanekaragaman hayati adalah bentuk syukur dan penghormatan terhadap ciptaan-Nya.</p>
+    </div>
+  </div>
+
+  <!-- 1.2 -->
+  <div class="section">
+    <h2>1.2 Bentuk-Bentuk Kerusakan Lingkungan</h2>
+    <p>Kerusakan lingkungan dapat terjadi dalam berbagai bentuk, masing-masing dengan penyebab dan dampak yang berbeda:</p>
+
+    <h3>1.2.1 Deforestasi dan Degradasi Hutan</h3>
+    <p>Indonesia kehilangan rata-rata <strong>6,8 juta hektar hutan</strong> antara 2001-2020 (Global Forest Watch). Penyebab utama: perkebunan kelapa sawit, pertambangan, pembalakan liar, dan kebakaran hutan. Dampaknya: hilangnya habitat, emisi CO₂, erosi, banjir, dan kepunahan spesies.</p>
+
+    <h3>1.2.2 Degradasi Lahan dan Desertifikasi</h3>
+    <p>Penggunaan lahan yang tidak berkelanjutan menyebabkan penurunan kesuburan tanah. Di NTT dan beberapa daerah di Jawa, lahan kritis telah meluas akibat overgrazing, deforestasi, dan praktik pertanian yang tidak berkelanjutan.</p>
+
+    <h3>1.2.3 Pencemaran dan Kerusakan Ekosistem Perairan</h3>
+    <p>Pencemaran sungai, danau, dan laut mengancam kehidupan akuatik. <strong>60% terumbu karang Indonesia</strong> dalam kondisi rusak akibat penangkapan ikan dengan bom/racun, pemanasan global, dan polusi. Mangrove juga mengalami degradasi akibat konversi menjadi tambak.</p>
+
+    <h3>1.2.4 Perubahan Iklim dan Dampaknya</h3>
+    <p>Perubahan iklim memperparah kerusakan lingkungan: cuaca ekstrem, kenaikan muka air laut, pemutihan karang, dan perubahan distribusi spesies. Indonesia sebagai negara kepulauan sangat rentan terhadap dampak ini.</p>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 2: Kebakaran Hutan dan Lahan (Karhutla) 2019</div>
+      <p>Pada 2019, karhutla melanda Sumatra dan Kalimantan, menghanguskan lebih dari <strong>857.000 hektar lahan</strong>, termasuk hutan primer dan lahan gambut. Asapnya melintasi batas negara, menyebabkan krisis kesehatan di Indonesia, Malaysia, dan Singapura. Dampak ekologis: hilangnya habitat orangutan, harimau, dan satwa lainnya; emisi CO₂ mencapai 700 juta ton; kerusakan lahan gambut yang membutuhkan dekade untuk pulih.</p>
+      <p><strong>Pembelajaran:</strong> Karhutla adalah contoh kerusakan lingkungan yang dampaknya melintasi batas negara dan generasi. Pencegahan memerlukan kerjasama multisektor dan komitmen jangka panjang.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 2 — Larangan Merusak Lingkungan</div>
+      <div class="arab">وَلَا تُفْسِدُوا فِي الْأَرْضِ بَعْدَ إِصْلَاحِهَا</div>
+      <p class="terjemah">"Dan janganlah kamu membuat kerusakan di muka bumi, sesudah (Allah) memperbaikinya." (QS. Al-A'raf [7]: 56)</p>
+      <p class="sumber">Deforestasi, karhutla, dan pencemaran adalah bentuk <em>fasad</em> (kerusakan) yang dilarang Allah. Bumi telah diciptakan dalam keseimbangan sempurna; tugas manusia adalah memelihara, bukan merusak.</p>
+    </div>
+  </div>
+
+  <!-- 1.3 -->
+  <div class="section">
+    <h2>1.3 Spesies Terancam Punah di Indonesia</h2>
+    <p>Indonesia memiliki banyak spesies endemik yang terancam punah. Berikut adalah beberapa contoh kritis:</p>
+
+    <h3>1.3.1 Mamalia Terancam Punah</h3>
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Spesies</th><th>Status IUCN</th><th>Populasi Tersisa</th><th>Ancaman Utama</th></tr>
+        <tr><td>Orangutan Sumatra (<em>Pongo abelii</em>)</td><td>Critically Endangered</td><td>~14.000 individu</td><td>Deforestasi, perburuan, perdagangan liar</td></tr>
+        <tr><td>Orangutan Kalimantan (<em>Pongo pygmaeus</em>)</td><td>Critically Endangered</td><td>~104.000 individu</td><td>Deforestasi untuk sawit, kebakaran hutan</td></tr>
+        <tr><td>Harimau Sumatra (<em>Panthera tigris sumatrae</em>)</td><td>Critically Endangered</td><td>~400 individu</td><td>Perburuan, hilangnya habitat, konflik manusia</td></tr>
+        <tr><td>Badak Jawa (<em>Rhinoceros sondaicus</em>)</td><td>Critically Endangered</td><td>~76 individu (Ujung Kulon)</td><td>Populasi kecil, penyakit, bencana alam</td></tr>
+        <tr><td>Badak Sumatra (<em>Dicerorhinus sumatrensis</em>)</td><td>Critically Endangered</td><td>~80 individu</td><td>Perburuan untuk cula, hilangnya habitat</td></tr>
+        <tr><td>Gajah Sumatra (<em>Elephas maximus sumatranus</em>)</td><td>Critically Endangered</td><td>~2.400 individu</td><td>Konflik manusia-gajah, hilangnya habitat</td></tr>
+      </table>
+    </div>
+
+    <h3>1.3.2 Spesies Lain yang Terancam</h3>
+    <ul>
+      <li><strong>Burung:</strong> Jalak Bali (<em>Leucopsar rothschildi</em>), Cendrawasih (<em>Paradisaea</em> spp.), Elang Jawa (<em>Nisaetus bartelsi</em>).</li>
+      <li><strong>Reptil:</strong> Komodo (<em>Varanus komodoensis</em>), Buaya Muara (<em>Crocodylus porosus</em>).</li>
+      <li><strong>Amfibi:</strong> Berbagai spesies katak endemik Sulawesi dan Papua.</li>
+      <li><strong>Tumbuhan:</strong> Rafflesia arnoldii (bunga terbesar di dunia), Anggrek Hitam Kalimantan (<em>Coelogyne pandurata</em>), Cendana (<em>Santalum album</em>).</li>
+    </ul>
+
+    <h3>1.3.3 Kategori Status Konservasi IUCN</h3>
+    <p>International Union for Conservation of Nature (IUCN) mengklasifikasikan status spesies sebagai berikut:</p>
+    <ul>
+      <li><strong>Least Concern (LC):</strong> Risiko rendah</li>
+      <li><strong>Near Threatened (NT):</strong> Hampir terancam</li>
+      <li><strong>Vulnerable (VU):</strong> Rentan</li>
+      <li><strong>Endangered (EN):</strong> Terancam</li>
+      <li><strong>Critically Endangered (CR):</strong> Kritis (sangat terancam)</li>
+      <li><strong>Extinct in the Wild (EW):</strong> Punah di alam liar</li>
+      <li><strong>Extinct (EX):</strong> Punah sepenuhnya</li>
+    </ul>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 3: Badak Jawa di Ujung Kulon</div>
+      <p>Badak Jawa (<em>Rhinoceros sondaicus</em>) adalah mamalia besar paling terancam di dunia. Populasinya hanya tersisa sekitar 76 individu di Taman Nasional Ujung Kulon, Banten. Ancaman utama: populasi terlalu kecil untuk menjaga keragaman genetik, risiko bencana alam (tsunami, letusan Anak Krakatau), penyakit, dan perburuan liar untuk cula.</p>
+      <p><strong>Upaya Konservasi:</strong> Pemerintah Indonesia bekerja sama dengan WWF dan Rhino Foundation of Indonesia untuk melindungi badak Jawa melalui patroli anti-perburuan, penelitian populasi, dan rencana pembentukan populasi kedua di lokasi lain.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 3 — Setiap Makhluk Memiliki Peran</div>
+      <div class="arab">وَمَا مِنْ دَابَّةٍ فِي الْأَرْضِ وَلَا طَائِرٍ يَطِيرُ بِجَنَاحَيْهِ إِلَّا أُمَمٌ أَمْثَالُكُمْ</div>
+      <p class="terjemah">"Dan tidak ada suatu binatang melata pun di bumi melainkan Allah-lah yang memberi rezekinya, dan burung-burung yang terbang dengan sayapnya, melainkan mereka adalah umat-umat (komunitas) seperti kamu." (QS. Al-An'am [6]: 38)</p>
+      <p class="sumber">Setiap spesies adalah "umat" yang memiliki peran dalam ekosistem. Membiarkan spesies punah berarti menghilangkan satu "umat" dari bumi, yang mengganggu keseimbangan yang telah Allah ciptakan.</p>
+    </div>
+  </div>
+
+  <!-- 1.4 -->
+  <div class="section">
+    <h2>1.4 Dampak Kehilangan Keanekaragaman Hayati</h2>
+    <p>Kehilangan keanekaragaman hayati memiliki dampak luas terhadap ekosistem dan kehidupan manusia:</p>
+
+    <h3>1.4.1 Dampak Ekologis</h3>
+    <ul>
+      <li><strong>Gangguan Rantai Makanan:</strong> Hilangnya satu spesies dapat mengganggu seluruh rantai makanan.</li>
+      <li><strong>Penurunan Resiliensi Ekosistem:</strong> Ekosistem dengan keanekaragaman rendah lebih rentan terhadap gangguan.</li>
+      <li><strong>Hilangnya Jasa Ekosistem:</strong> Penyerbukan, pengendalian hama, siklus nutrisi terganggu.</li>
+      <li><strong>Domino Effect:</strong> Kepunahan satu spesies dapat memicu kepunahan spesies lain yang bergantung padanya.</li>
+    </ul>
+
+    <h3>1.4.2 Dampak Ekonomi</h3>
+    <ul>
+      <li><strong>Penurunan Produktivitas Pertanian:</strong> Hilangnya penyerbuk alami (lebah, kupu-kupu) mengurangi hasil panen.</li>
+      <li><strong>Kerugian Sektor Perikanan:</strong> Overfishing dan kerusakan terumbu karang mengurangi stok ikan.</li>
+      <li><strong>Berkurangnya Potensi Obat-obatan:</strong> Banyak obat modern berasal dari tumbuhan dan hewan liar.</li>
+      <li><strong>Penurunan Pariwisata:</strong> Kehilangan spesies ikonik (orangutan, komodo) mengurangi daya tarik wisata.</li>
+    </ul>
+
+    <h3>1.4.3 Dampak Sosial dan Kesehatan</h3>
+    <ul>
+      <li><strong>Ketahanan Pangan:</strong> Ketergantungan pada sedikit varietas tanaman meningkatkan kerentanan terhadap penyakit dan perubahan iklim.</li>
+      <li><strong>Penyakit Zoonosis:</strong> Hilangnya habitat meningkatkan kontak manusia-satwa liar, memicu penyakit baru (COVID-19, Ebola).</li>
+      <li><strong>Konflik Manusia-Satwa:</strong> Hilangnya habitat memaksa satwa masuk ke pemukiman, menyebabkan konflik.</li>
+    </ul>
+
+    <div class="box box-waspada">
+      <div class="judul">⚠️ Data Mengkhawatirkan</div>
+      <ul>
+        <li>Indonesia kehilangan <strong>6,8 juta hektar hutan</strong> antara 2001-2020 (Global Forest Watch).</li>
+        <li><strong>1.000+ spesies</strong> di Indonesia terancam punah (IUCN Red List).</li>
+        <li><strong>60% terumbu karang Indonesia</strong> dalam kondisi rusak (KKP, 2020).</li>
+        <li>Populasi orangutan Sumatra menurun <strong>80% dalam 75 tahun</strong>.</li>
+        <li>Indonesia adalah <strong>pusat perdagangan satwa liar ilegal</strong> terbesar ketiga di dunia.</li>
+      </ul>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 4 — Kerusakan Akibat Perbuatan Manusia</div>
+      <div class="arab">ظَهَرَ الْفَسَادُ فِي الْبَرِّ وَالْبَحْرِ بِمَا كَسَبَتْ أَيْدِي النَّاسِ</div>
+      <p class="terjemah">"Telah tampak kerusakan di darat dan di laut disebabkan karena perbuatan tangan manusia..." (QS. Ar-Rum [30]: 41)</p>
+      <p class="sumber">Penurunan keanekaragaman hayati adalah bentuk "kerusakan di darat dan laut" yang disebabkan oleh perbuatan manusia. Ayat ini mengingatkan bahwa kita akan merasakan akibat dari kerusakan yang kita sebabkan.</p>
+    </div>
+  </div>
+
+  <!-- 1.5 -->
+  <div class="section">
+    <h2>1.5 Strategi Konservasi Keanekaragaman Hayati</h2>
+    <p>Untuk melestarikan keanekaragaman hayati, diperlukan strategi konservasi yang komprehensif:</p>
+
+    <h3>1.5.1 Konservasi In-situ (Di Tempat Asal)</h3>
+    <p>Konservasi in-situ adalah perlindungan spesies di habitat aslinya. Bentuknya meliputi:</p>
+    <ul>
+      <li><strong>Taman Nasional:</strong> Kawasan pelestarian alam untuk melindungi ekosistem dan spesies (contoh: Taman Nasional Ujung Kulon, Komodo, Kerinci Seblat).</li>
+      <li><strong>Cagar Alam:</strong> Kawasan untuk melindungi spesies tertentu (contoh: Cagar Alam Pananjung Pangandaran untuk badak Jawa).</li>
+      <li><strong>Suaka Margasatwa:</strong> Kawasan untuk melindungi satwa liar (contoh: Suaka Margasatwa Way Kambas untuk gajah dan badak Sumatra).</li>
+      <li><strong>Taman Hutan Raya:</strong> Kawasan untuk koleksi tumbuhan dan satwa (contoh: Tahura Ir. H. Djuanda di Bandung).</li>
+    </ul>
+
+    <h3>1.5.2 Konservasi Ex-situ (Di Luar Tempat Asal)</h3>
+    <p>Konservasi ex-situ adalah perlindungan spesies di luar habitat aslinya. Bentuknya meliputi:</p>
+    <ul>
+      <li><strong>Kebun Binatang:</strong> Untuk penangkaran dan pendidikan (contoh: Taman Safari Indonesia, Kebun Binatang Ragunan).</li>
+      <li><strong>Kebun Raya:</strong> Untuk koleksi dan penelitian tumbuhan (contoh: Kebun Raya Bogor, Cibodas, Bali).</li>
+      <li><strong>Bank Benih:</strong> Penyimpanan benih tumbuhan untuk masa depan (contoh: Bank Benih LIPI).</li>
+      <li><strong>Akuarium dan Taman Laut:</strong> Untuk konservasi spesies akuatik (contoh: Aquarium Jakarta, Taman Laut Bunaken).</li>
+    </ul>
+
+    <h3>1.5.3 Konservasi Berbasis Masyarakat</h3>
+    <p>Melibatkan masyarakat lokal dalam konservasi:</p>
+    <ul>
+      <li><strong>Ekowisata:</strong> Pariwisata yang mendukung konservasi (contoh: ekowisata orangutan di Tanjung Puting).</li>
+      <li><strong>Hutan Adat:</strong> Pengelolaan hutan oleh masyarakat adat berdasarkan kearifan lokal.</li>
+      <li><strong>Pengembangan Alternatif Ekonomi:</strong> Memberikan alternatif penghasilan selain mengeksploitasi sumber daya (contoh: budidaya lebah madu sebagai alternatif perburuan).</li>
+    </ul>
+
+    <div class="tabel-wrap">
+      <table class="kunci">
+        <tr><th>Strategi Konservasi</th><th>Contoh di Indonesia</th><th>Kelebihan</th><th>Kekurangan</th></tr>
+        <tr><td>Taman Nasional</td><td>TN Ujung Kulon (badak Jawa), TN Komodo</td><td>Melindungi ekosistem utuh</td><td>Memerlukan lahan luas, konflik dengan masyarakat</td></tr>
+        <tr><td>Kebun Binatang</td><td>Taman Safari Indonesia, Ragunan</td><td>Edukasi publik, penangkaran</td><td>Tidak melindungi habitat alami</td></tr>
+        <tr><td>Kebun Raya</td><td>Kebun Raya Bogor, Cibodas</td><td>Penelitian, koleksi tumbuhan</td><td>Terbatas pada tumbuhan</td></tr>
+        <tr><td>Bank Benih</td><td>Bank Benih LIPI</td><td>Menyimpan keragaman genetik</td><td>Tidak melindungi ekosistem</td></tr>
+        <tr><td>Ekowisata</td><td>Ekowisata orangutan Tanjung Puting</td><td>Penghasilan masyarakat, edukasi</td><td>Risiko gangguan terhadap satwa</td></tr>
+      </table>
+    </div>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 4: Keberhasilan Konservasi Jalak Bali</div>
+      <p>Jalak Bali (<em>Leucopsar rothschildi</em>) adalah burung endemik Bali yang hampir punah pada 1990-an (tersisa ~10 individu di alam liar). Melalui upaya konservasi intensif—penangkaran di kebun binatang, pelepasliaran di Taman Nasional Bali Barat, dan penegakan hukum terhadap perburuan—populasinya kini meningkat menjadi sekitar 50 individu di alam liar. Meskipun masih kritis, ini adalah contoh keberhasilan konservasi ex-situ yang dikombinasikan dengan in-situ.</p>
+      <p><strong>Pembelajaran:</strong> Konservasi memerlukan komitmen jangka panjang, kerjasama multipihak, dan pendekatan terintegrasi (in-situ + ex-situ + penegakan hukum).</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 5 — Menanam Pohon adalah Sedekah</div>
+      <p class="terjemah" style="font-style:normal">Rasulullah ﷺ bersabda: <em>"Tidaklah seorang muslim menanam tanaman atau menanam pohon, kemudian burung, manusia, atau hewan memakan darinya, melainkan itu menjadi sedekah baginya."</em> (HR. Bukhari no. 2320 & Muslim no. 1553)</p>
+      <p class="sumber">Konservasi keanekaragaman hayati—termasuk menanam pohon, melindungi habitat, dan melestarikan spesies—adalah bentuk sedekah jariyah yang pahalanya terus mengalir. Ini adalah investasi untuk generasi mendatang.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 6 — Larangan Membunuh Hewan Tanpa Hak</div>
+      <p class="terjemah" style="font-style:normal">Rasulullah ﷺ bersabda: <em>"Tidaklah seorang muslim membunuh seekor burung atau lebih kecil dari itu tanpa hak, melainkan Allah akan bertanya kepadanya pada hari kiamat."</em> (HR. An-Nasa'i no. 4446; hadits hasan)</p>
+      <p class="sumber">Perburuan liar dan perdagangan satwa liar adalah bentuk "membunuh tanpa hak" yang dilarang Islam. Setiap spesies memiliki hak untuk hidup dan menjalankan peran ekologisnya.</p>
+    </div>
+  </div>
+
+  <!-- 1.6 -->
+  <div class="section">
+    <h2>1.6 Aktivitas: Survei Keanekaragaman Hayati di Lingkungan Sekolah</h2>
+    <p><strong>Judul:</strong> "Detektif Biodiversitas: Menginventarisasi Keanekaragaman Hayati di Sekolah" &nbsp;|&nbsp; <strong>Waktu:</strong> 2 JP &nbsp;|&nbsp; <strong>Alat:</strong> Kamera ponsel, lup, buku identifikasi spesies, aplikasi iNaturalist/PlantNet, alat tulis.</p>
+    <ol>
+      <li>Bentuk kelompok 4-5 orang. Jelajahi area sekolah (taman, halaman, tepi sungai, area hijau).</li>
+      <li><strong>Inventarisasi Tumbuhan:</strong> Identifikasi minimal 10 spesies tumbuhan. Catat nama lokal dan nama ilmiah (jika diketahui). Foto setiap spesies.</li>
+      <li><strong>Inventarisasi Hewan:</strong> Identifikasi minimal 5 spesies hewan (burung, serangga, reptil, mamalia kecil). Catat perilaku dan habitatnya.</li>
+      <li><strong>Analisis:</strong> Hitung indeks keanekaragaman sederhana (jumlah spesies). Identifikasi spesies yang paling umum dan paling langka.</li>
+      <li><strong>Identifikasi Ancaman:</strong> Amati apakah ada tanda-tanda ancaman terhadap keanekaragaman hayati di sekolah (sampah, kerusakan habitat, spesies invasif).</li>
+      <li><strong>Rekomendasi:</strong> Buat rencana aksi untuk meningkatkan keanekaragaman hayati di sekolah (menanam pohon asli, membuat taman kupu-kupu, mengurangi pestisida).</li>
+      <li><strong>Presentasi:</strong> Buat poster "Biodiversitas Sekolahku" dengan foto, data, dan rekomendasi. Presentasikan di kelas.</li>
+      <li><strong>Refleksi:</strong> Tuliskan 1 paragraf: "Mengapa keanekaragaman hayati di lingkungan sekolah penting? Apa yang dapat kamu lakukan untuk melestarikannya?"</li>
+    </ol>
+    <div class="box box-tips">
+      <div class="judul">💡 Indikator Keberhasilan Pertemuan 14</div>
+      <p>Setelah mempelajari pertemuan ini, peserta didik mampu: (1) menjelaskan tiga tingkat keanekaragaman hayati; (2) mengidentifikasi ancaman utama terhadap keanekaragaman hayati (HIPPO); (3) menyebutkan minimal 5 spesies terancam punah di Indonesia; (4) membedakan konservasi in-situ dan ex-situ; serta (5) menyajikan minimal 4 dalil tentang pelestarian keanekaragaman hayati.</p>
+    </div>
+  </div>
+
+  <!-- KESIMPULAN -->
+  <div class="section">
+    <h2>Kesimpulan</h2>
+    <p><strong>Kerusakan lingkungan</strong> dan <strong>penurunan keanekaragaman hayati</strong> adalah dua sisi mata uang yang saling berkaitan. Kerusakan lingkungan (deforestasi, polusi, perubahan iklim) mengancam keanekaragaman hayati, dan hilangnya keanekaragaman hayati memperlemah ketahanan ekosistem terhadap kerusakan lebih lanjut.</p>
+    <p>Indonesia, sebagai negara <strong>megabiodiversitas</strong>, memiliki tanggung jawab besar untuk melestarikan kekayaan alamnya. Namun, banyak spesies endemik—seperti orangutan, harimau Sumatra, badak Jawa, dan Rafflesia arnoldii—terancam punah akibat hilangnya habitat, perburuan liar, polusi, dan perubahan iklim. Kehilangan keanekaragaman hayati tidak hanya merugikan ekosistem, tetapi juga mengancam ketahanan pangan, kesehatan, dan ekonomi manusia.</p>
+    <p>Strategi konservasi meliputi <strong>konservasi in-situ</strong> (taman nasional, cagar alam) dan <strong>ex-situ</strong> (kebun binatang, kebun raya, bank benih), serta konservasi berbasis masyarakat (ekowisata, hutan adat). Keberhasilan konservasi memerlukan komitmen jangka panjang, kerjasama multipihak, dan penegakan hukum.</p>
+    <p>Perspektif Islam menegaskan pentingnya pelestarian keanekaragaman hayati: QS. Ar-Rum [30]: 22 menyebut keanekaragaman sebagai tanda kebesaran Allah; QS. Al-An'am [6]: 38 menyatakan setiap makhluk adalah "umat" yang memiliki peran; QS. Al-A'raf [7]: 56 melarang kerusakan di muka bumi; QS. Ar-Rum [30]: 41 mengingatkan bahwa kerusakan akibat perbuatan manusia; HR. Bukhari-Muslim menyebut menanam pohon sebagai sedekah; dan HR. An-Nasa'i melarang membunuh hewan tanpa hak. Pertemuan berikutnya (Pertemuan 15) akan membahas upaya pelestarian lingkungan: konservasi, reboisasi, dan perlindungan habitat.</p>
+  </div>
+
+  <!-- DAFTAR PUSTAKA -->
+  <div class="section">
+    <h2>📚 Daftar Pustaka</h2>
+    <ol>
+      <li>Convention on Biological Diversity (CBD). (1992). <em>Convention on Biological Diversity</em>. Nairobi: UNEP.</li>
+      <li>Global Forest Watch. (2020). <em>Indonesia Forest Loss Data</em>. Washington DC: WRI.</li>
+      <li>IUCN. (2023). <em>The IUCN Red List of Threatened Species</em>. Gland: IUCN.</li>
+      <li>Kementerian Lingkungan Hidup dan Kehutanan RI. (2020). <em>Status Keanekaragaman Hayati Indonesia 2020</em>. Jakarta: KLHK.</li>
+      <li>Myers, N., Mittermeier, R. A., Mittermeier, C. G., da Fonseca, G. A., & Kent, J. (2000). Biodiversity hotspots for conservation priorities. <em>Nature</em>, 403(6772), 853-858.</li>
+      <li>Odum, E. P., & Barrett, G. W. (2006). <em>Fundamentals of Ecology</em> (5th ed.). Thomson Brooks/Cole.</li>
+      <li>Resosardjono, S. (2004). <em>Ekologi: Lingkungan, Keanekaragaman Hayati, dan Pembangunan</em>. Jakarta: Kompas.</li>
+      <li>Smith, T. M., & Smith, R. L. (2015). <em>Elements of Ecology</em> (9th ed.). Pearson.</li>
+      <li>Wilson, E. O. (1992). <em>The Diversity of Life</em>. Cambridge: Harvard University Press.</li>
+      <li>Kementerian Pendidikan Dasar dan Menengah RI. (2025). <em>Buku Teks Biologi SMA/MA Kelas X</em>. Jakarta: Kemendikdasmen.</li>
+      <li>Putri, M. E. (2026). <em>Biologi: Ekosistem dan Interaksinya — Perubahan dan Pelestarian Lingkungan Hidup</em>. Bukittinggi: SMA IT ABI CENTER.</li>
+      <li>Al-Qur'an al-Karim: QS. Al-A'raf [7]: 56; QS. Al-An'am [6]: 38; QS. Ar-Rum [30]: 22, 41. HR. An-Nasa'i no. 4446; HR. Bukhari no. 2320 & Muslim no. 1553.</li>
+    </ol>
+  </div>
+
+  <!-- UJI FORMATIF -->
+  <div class="uji" id="uji">
+    <h2>📋 Uji Formatif Pertemuan 14</h2>
+    <p class="sub">📝 Bagian A: Pilihan Ganda (10 soal × 10 poin) &nbsp;|&nbsp; ✍️ Bagian B: Essay (5 soal × 20 poin) &nbsp;|&nbsp; 📚 Materi: Kerusakan lingkungan, keanekaragaman hayati, spesies terancam punah, konservasi</p>
+
+    <form id="formUji" action="https://formsubmit.co/monikaekaputri23@gmail.com" method="POST" target="_blank">
+      <input type="hidden" name="_subject" id="subjekEmail" value="Hasil Uji Formatif 14 - BIOLOGI">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_honey" style="display:none">
+      <input type="hidden" name="Skor_Bagian_A" id="skorAHidden" value="">
+      <input type="hidden" name="Skor_Bagian_B" id="skorBHidden" value="">
+      <input type="hidden" name="Skor_Total" id="skorTotalHidden" value="">
+      <input type="hidden" name="Predikat" id="predikatHidden" value="">
+
+      <div class="peringatan" id="peringatan"></div>
+
+      <!-- DATA PESERTA -->
+      <div class="fieldset">
+        <legend>📋 Data Peserta Didik</legend>
+        <div class="grid2">
+          <div><label>* Nama Lengkap <span class="wajib">*</span></label><input type="text" name="Nama_Lengkap" id="nama" placeholder="Nama lengkap"></div>
+          <div><label>* NIS / NISN <span class="wajib">*</span></label><input type="text" name="NIS_NISN" id="nis" placeholder="Nomor induk siswa"></div>
+          <div><label>* Kelas <span class="wajib">*</span></label>
+            <select name="Kelas" id="kelas">
+              <option value="">— Pilih Kelas —</option>
+              <option>X IPA</option><option>XI IPA</option><option>XII IPA</option>
+              <option>X IPS</option><option>XI IPS</option><option>XII IPS</option>
+            </select>
+          </div>
+          <div><label>📅 Tanggal Ujian <span class="wajib">*</span></label><input type="date" name="Tanggal_Ujian" id="tanggal"></div>
+          <div><label>Asrama / Non-Asrama</label>
+            <select name="Asrama"><option value="">— Opsional —</option><option>Asrama</option><option>Non-Asrama</option></select>
+          </div>
+          <div><label>Wali Kelas</label><input type="text" name="Wali_Kelas" placeholder="Opsional"></div>
+        </div>
+      </div>
+
+      <!-- BAGIAN A -->
+      <div class="fieldset">
+        <legend>📋 Bagian A – Pilihan Ganda (Skor 10/soal)</legend>
+        <div class="soal"><p class="tanya">1. Keanekaragaman hayati mencakup tiga tingkat, yaitu...</p>
+          <label class="opsi"><input type="radio" name="pg1" value="a"> a. Gen, spesies, ekosistem</label>
+          <label class="opsi"><input type="radio" name="pg1" value="b"> b. Individu, populasi, komunitas</label>
+          <label class="opsi"><input type="radio" name="pg1" value="c"> c. Produsen, konsumen, dekomposer</label>
+          <label class="opsi"><input type="radio" name="pg1" value="d"> d. Air, tanah, udara</label></div>
+        <div class="soal"><p class="tanya">2. Indonesia dikenal sebagai negara megabiodiversitas karena...</p>
+          <label class="opsi"><input type="radio" name="pg2" value="a"> a. Memiliki luas wilayah terbesar di dunia</label>
+          <label class="opsi"><input type="radio" name="pg2" value="b"> b. Memiliki persentase tinggi spesies tumbuhan dan hewan dunia</label>
+          <label class="opsi"><input type="radio" name="pg2" value="c"> c. Memiliki populasi manusia terbanyak</label>
+          <label class="opsi"><input type="radio" name="pg2" value="d"> d. Memiliki iklim tropis saja</label></div>
+        <div class="soal"><p class="tanya">3. Ancaman utama terhadap keanekaragaman hayati dapat diingat dengan akronim HIPPO, yang merupakan singkatan dari...</p>
+          <label class="opsi"><input type="radio" name="pg3" value="a"> a. Habitat loss, Invasive species, Pollution, Population growth, Overharvesting</label>
+          <label class="opsi"><input type="radio" name="pg3" value="b"> b. Heat, Ice, Pollution, Population, Overfishing</label>
+          <label class="opsi"><input type="radio" name="pg3" value="c"> c. Habitat, Industry, Pollution, People, Overuse</label>
+          <label class="opsi"><input type="radio" name="pg3" value="d"> d. Hunger, Illness, Poverty, Pollution, Overpopulation</label></div>
+        <div class="soal"><p class="tanya">4. Badak Jawa (<em>Rhinoceros sondaicus</em>) hanya ditemukan di...</p>
+          <label class="opsi"><input type="radio" name="pg4" value="a"> a. Taman Nasional Komodo</label>
+          <label class="opsi"><input type="radio" name="pg4" value="b"> b. Taman Nasional Ujung Kulon</label>
+          <label class="opsi"><input type="radio" name="pg4" value="c"> c. Taman Nasional Kerinci Seblat</label>
+          <label class="opsi"><input type="radio" name="pg4" value="d"> d. Taman Nasional Bali Barat</label></div>
+        <div class="soal"><p class="tanya">5. Konservasi yang dilakukan di habitat asli spesies disebut...</p>
+          <label class="opsi"><input type="radio" name="pg5" value="a"> a. Konservasi ex-situ</label>
+          <label class="opsi"><input type="radio" name="pg5" value="b"> b. Konservasi in-situ</label>
+          <label class="opsi"><input type="radio" name="pg5" value="c"> c. Konservasi genetik</label>
+          <label class="opsi"><input type="radio" name="pg5" value="d"> d. Konservasi molekuler</label></div>
+        <div class="soal"><p class="tanya">6. Berikut ini yang merupakan contoh konservasi ex-situ adalah...</p>
+          <label class="opsi"><input type="radio" name="pg6" value="a"> a. Taman Nasional Komodo</label>
+          <label class="opsi"><input type="radio" name="pg6" value="b"> b. Cagar Alam Pananjung Pangandaran</label>
+          <label class="opsi"><input type="radio" name="pg6" value="c"> c. Kebun Raya Bogor</label>
+          <label class="opsi"><input type="radio" name="pg6" value="d"> d. Taman Nasional Ujung Kulon</label></div>
+        <div class="soal"><p class="tanya">7. Spesies yang hanya ditemukan di wilayah geografis tertentu disebut...</p>
+          <label class="opsi"><input type="radio" name="pg7" value="a"> a. Spesies invasif</label>
+          <label class="opsi"><input type="radio" name="pg7" value="b"> b. Spesies endemik</label>
+          <label class="opsi"><input type="radio" name="pg7" value="c"> c. Spesies kosmopolitan</label>
+          <label class="opsi"><input type="radio" name="pg7" value="d"> d. Spesies introduksi</label></div>
+        <div class="soal"><p class="tanya">8. Status konservasi "Critically Endangered" (CR) dalam klasifikasi IUCN berarti...</p>
+          <label class="opsi"><input type="radio" name="pg8" value="a"> a. Risiko rendah</label>
+          <label class="opsi"><input type="radio" name="pg8" value="b"> b. Hampir terancam</label>
+          <label class="opsi"><input type="radio" name="pg8" value="c"> c. Sangat terancam punah</label>
+          <label class="opsi"><input type="radio" name="pg8" value="d"> d. Sudah punah</label></div>
+        <div class="soal"><p class="tanya">9. Hilangnya satu spesies dapat memicu kepunahan spesies lain yang bergantung padanya. Fenomena ini disebut...</p>
+          <label class="opsi"><input type="radio" name="pg9" value="a"> a. Suksesi ekologi</label>
+          <label class="opsi"><input type="radio" name="pg9" value="b"> b. Domino effect (efek domino)</label>
+          <label class="opsi"><input type="radio" name="pg9" value="c"> c. Evolusi konvergen</label>
+          <label class="opsi"><input type="radio" name="pg9" value="d"> d. Adaptasi radiatif</label></div>
+        <div class="soal"><p class="tanya">10. QS. Al-An'am [6]: 38 yang menyebutkan "mereka adalah umat-umat (komunitas) seperti kamu" selaras dengan konsep...</p>
+          <label class="opsi"><input type="radio" name="pg10" value="a"> a. Setiap spesies memiliki peran dalam ekosistem</label>
+          <label class="opsi"><input type="radio" name="pg10" value="b"> b. Spesies invasif harus dibasmi</label>
+          <label class="opsi"><input type="radio" name="pg10" value="c"> c. Hanya manusia yang memiliki hak hidup</label>
+          <label class="opsi"><input type="radio" name="pg10" value="d"> d. Keanekaragaman hayati tidak penting</label></div>
+      </div>
+
+      <!-- BAGIAN B -->
+      <div class="fieldset">
+        <legend>✍️ Bagian B – Essay (Skor 20/soal)</legend>
+        <div class="soal"><p class="tanya">1. Jelaskan tiga tingkat keanekaragaman hayati (gen, spesies, ekosistem)! Berikan contoh konkret untuk masing-masing tingkat dari keanekaragaman hayati Indonesia!</p>
+          <textarea name="essay1" id="e1" placeholder="Tulis jawabanmu di sini (minimal 2 kalimat)..."></textarea></div>
+        <div class="soal"><p class="tanya">2. Analisis ancaman terhadap keanekaragaman hayati menggunakan kerangka HIPPO! Berikan contoh konkret dari Indonesia untuk masing-masing ancaman!</p>
+          <textarea name="essay2" id="e2" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">3. Jelaskan perbedaan antara konservasi in-situ dan ex-situ! Berikan masing-masing 3 contoh dari Indonesia dan analisis kelebihan serta kekurangan masing-masing strategi!</p>
+          <textarea name="essay3" id="e3" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">4. Analisis dampak kehilangan keanekaragaman hayati terhadap: (a) ekosistem, (b) ekonomi, dan (c) kesehatan manusia! Berikan contoh nyata dari Indonesia!</p>
+          <textarea name="essay4" id="e4" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">5. Kaitkan QS. Al-An'am [6]: 38 dan QS. Ar-Rum [30]: 22 dengan pentingnya melestarikan keanekaragaman hayati! Tuliskan 3 aksi nyata yang dapat kamu lakukan sebagai pelajar untuk berkontribusi dalam konservasi keanekaragaman hayati!</p>
+          <textarea name="essay5" id="e5" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+      </div>
+
+      <!-- HASIL -->
+      <div class="hasil" id="hasil">
+        <div class="angka" id="skorTotal">0</div>
+        <div class="rincian" id="rincian"></div>
+        <div class="predikat" id="predikat"></div>
+        <div class="feedback" id="feedback"></div>
+      </div>
+      <div class="status-kirim" id="statusKirim"></div>
+
+      <!-- TOMBOL AKSI -->
+      <div class="aksi">
+        <button type="button" class="btn btn-kirim" onclick="kirimDanLihatHasil()">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+        <button type="button" class="btn btn-hijau" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+        <button type="button" class="btn btn-hijau" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+        <button type="button" class="btn btn-kecil" style="background:#fff;border:2px solid var(--hijau-gelap);color:var(--hijau-gelap)" onclick="kirimEmailDosen()">✉️ KIRIM EMAIL DOSEN</button>
+        <button type="reset" class="btn btn-merah" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="footnav">
+    <a href="13.html">← Pertemuan 13: Pemanasan Global dan Perubahan Iklim</a> |
+    <a href="#top">↑ Ke Atas</a> |
+    <a href="15.html">Pertemuan 15: Upaya Pelestarian Lingkungan →</a>
+  </div>
+
+</div>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <p>© 2026 Monika Eka Putri, S.Pd. — SMA IT ABI CENTER | 📧 <a href="mailto:monikaekaputri23@gmail.com">monikaekaputri23@gmail.com</a><br>
+    Buku BIOLOGI • Bab 2 – Pertemuan 14 dari 18</p>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   UJI FORMATIF — PENILAIAN OTOMATIS + PENGIRIMAN FORMSUBMIT.CO
+   Email tujuan: monikaekaputri23@gmail.com
+   ============================================================ */
+
+const KUNCI_PG = { pg1:'a', pg2:'b', pg3:'a', pg4:'b', pg5:'b', pg6:'c', pg7:'b', pg8:'c', pg9:'b', pg10:'a' };
+
+const KATA_KUNCI = {
+  e1: ['gen','spesies','ekosistem','tingkat','keanekaragaman','hayati','indonesia','contoh','varietas','padi','burung','mamalia','hutan'],
+  e2: ['hippo','habitat','invasive','polusi','populasi','overharvesting','ancaman','deforestasi','perburuan','pencemaran','indonesia','contoh'],
+  e3: ['in-situ','ex-situ','konservasi','taman nasional','kebun raya','kebun binatang','cagar alam','kelebihan','kekurangan','indonesia','habitat'],
+  e4: ['dampak','ekosistem','ekonomi','kesehatan','rantai makanan','jas

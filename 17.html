@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 17: Proyek Aksi Nyata - Eco-Enzyme, Lubang Biopori, dan Kampanye Sekolah Peduli Lingkungan — BIOLOGI</title>
+<meta name="description" content="Materi Pertemuan 17 Buku BIOLOGI: Proyek aksi nyata pelestarian lingkungan melalui pembuatan eco-enzyme, lubang biopori, dan kampanye sekolah peduli lingkungan, serta integrasi nilai-nilai Islam tentang khalifah dan amanah.">
+<style>
+  :root{
+    --hijau-gelap:#14532d; --hijau:#16a34a; --hijau-muda:#dcfce7; --krem:#f0fdf4;
+    --teks:#1f2937; --abu:#6b7280; --biru:#e0f2fe; --biru-tks:#075985;
+    --ungu:#f3e8ff; --ungu-tks:#6b21a8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}
+  html{scroll-behavior:smooth}
+  body{color:var(--teks);background:var(--krem);line-height:1.7}
+  a{text-decoration:none}
+  .container{width:min(980px,94%);margin:0 auto}
+
+  nav{position:sticky;top:0;z-index:50;background:rgba(20,83,45,.97);backdrop-filter:blur(6px)}
+  nav .container{display:flex;justify-content:space-between;align-items:center;padding:13px 0;flex-wrap:wrap;gap:8px}
+  .logo{color:#fff;font-weight:800;font-size:1.05rem}
+  .logo span{color:#86efac}
+  nav ul{display:flex;gap:18px;list-style:none;flex-wrap:wrap}
+  nav ul a{color:#d1fae5;font-size:.88rem;font-weight:600;transition:.2s}
+  nav ul a:hover{color:#fff}
+
+  header.bab{background:linear-gradient(135deg,#14532d,#166534 60%,#15803d);color:#fff;padding:64px 0 56px;text-align:center}
+  header.bab .label{display:inline-block;background:rgba(134,239,172,.2);border:1px solid rgba(134,239,172,.6);color:#bbf7d0;padding:5px 18px;border-radius:999px;font-weight:700;font-size:.85rem;margin-bottom:16px}
+  header.bab h1{font-size:clamp(1.6rem,4vw,2.5rem);margin-bottom:12px;line-height:1.25}
+  header.bab p{color:#dcfce7;max-width:680px;margin:0 auto 26px}
+  .btn{display:inline-block;padding:12px 24px;border-radius:10px;font-weight:700;transition:.25s;margin:5px}
+  .btn-primary{background:#86efac;color:#14532d}
+  .btn-primary:hover{background:#bbf7d0;transform:translateY(-2px)}
+  .btn-outline{border:2px solid #86efac;color:#86efac}
+  .btn-outline:hover{background:#86efac;color:#14532d}
+  .btn-kecil{padding:9px 18px;font-size:.85rem}
+
+  main{padding:48px 0}
+  .section{background:#fff;border-radius:14px;padding:34px;margin-bottom:30px;box-shadow:0 6px 20px rgba(20,83,45,.07)}
+  .section h2{color:var(--hijau-gelap);font-size:1.5rem;margin-bottom:16px;padding-bottom:10px;border-bottom:3px solid var(--hijau)}
+  .section h3{color:var(--hijau);font-size:1.15rem;margin:22px 0 10px}
+  .section h4{color:var(--hijau-gelap);font-size:1.02rem;margin:18px 0 8px}
+  .section p{margin-bottom:12px;text-align:justify}
+  .section ul,.section ol{margin:0 0 14px 26px}
+  .section li{margin-bottom:6px}
+  .section strong{color:var(--hijau-gelap)}
+
+  .box{border-radius:12px;padding:20px 22px;margin:18px 0;border-left:6px solid}
+  .box .judul{font-weight:800;margin-bottom:8px}
+  .box-konsep{background:var(--hijau-muda);border-color:var(--hijau)}
+  .box-kasus{background:var(--biru);border-color:var(--biru-tks)}
+  .box-kasus .judul{color:var(--biru-tks)}
+  .box-refleksi{background:var(--ungu);border-color:var(--ungu-tks)}
+  .box-refleksi .judul{color:var(--ungu-tks)}
+  .box-dalil{background:#ecfdf5;border:1px solid #059669;border-left:6px solid #059669}
+  .box-dalil .judul{color:#047857}
+  .box-dalil .arab{font-size:1.35rem;text-align:right;direction:rtl;font-family:'Traditional Arabic','Scheherazade New',serif;line-height:2;margin:8px 0;color:#065f46}
+  .box-dalil .terjemah{font-style:italic;color:#374151}
+  .box-dalil .sumber{font-size:.85rem;color:var(--abu);margin-top:6px}
+  .box-tips{background:#fefce8;border-color:#eab308}
+  .box-tips .judul{color:#a16207}
+  .box-waspada{background:#fef2f2;border-color:#dc2626}
+  .box-waspada .judul{color:#b91c1c}
+  .box-video{background:#111827;color:#e5e7eb;text-align:center;padding:26px}
+  .box-video .judul{color:#fbbf24}
+  .box-video small{color:#9ca3af}
+
+  .tabel-wrap{overflow-x:auto;margin:16px 0}
+  table{width:100%;border-collapse:collapse;font-size:.92rem;background:#fff}
+  th{background:var(--hijau-gelap);color:#fff;padding:11px 12px;text-align:left}
+  td{padding:10px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top}
+  tr:nth-child(even) td{background:#f8fafc}
+  table.kunci td:first-child{font-weight:700;color:var(--hijau-gelap)}
+
+  .uji{background:#fff;border-radius:14px;padding:34px;box-shadow:0 6px 20px rgba(20,83,45,.1);border-top:6px solid var(--hijau-gelap)}
+  .uji h2{color:var(--hijau-gelap);text-align:center;font-size:1.5rem;margin-bottom:6px}
+  .uji .sub{text-align:center;color:var(--abu);font-size:.9rem;margin-bottom:22px}
+  .fieldset{border:2px solid var(--hijau-muda);border-radius:12px;padding:20px;margin-bottom:22px}
+  .fieldset legend{font-weight:800;color:var(--hijau-gelap);padding:0 10px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font-weight:600;font-size:.9rem;margin-bottom:5px;color:#374151}
+  input[type=text],input[type=date],select,textarea{width:100%;padding:11px 13px;border:1.5px solid #d1d5db;border-radius:8px;font-size:.95rem;font-family:inherit;background:#fff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--hijau);box-shadow:0 0 0 3px rgba(22,163,74,.15)}
+  textarea{min-height:90px;resize:vertical}
+  .soal{margin-bottom:20px;padding-bottom:14px;border-bottom:1px dashed #e5e7eb}
+  .soal p.tanya{font-weight:600;margin-bottom:10px}
+  .opsi{display:block;margin-bottom:7px;padding:9px 13px;border:1.5px solid #e5e7eb;border-radius:8px;cursor:pointer;transition:.15s;font-size:.93rem}
+  .opsi:hover{border-color:var(--hijau);background:var(--krem)}
+  .opsi input{margin-right:10px;accent-color:var(--hijau)}
+  .opsi.terpilih{border-color:var(--hijau);background:var(--hijau-muda)}
+  .wajib{color:#dc2626}
+  .peringatan{display:none;background:#fef2f2;border:1.5px solid #fca5a5;color:#b91c1c;padding:14px 18px;border-radius:10px;margin-bottom:18px;font-weight:600}
+  .hasil{display:none;background:var(--hijau-muda);border:2px solid var(--hijau);border-radius:12px;padding:24px;margin:20px 0;text-align:center}
+  .hasil .angka{font-size:3rem;font-weight:800;color:var(--hijau-gelap)}
+  .hasil .rincian{color:#374151;margin:8px 0}
+  .hasil .predikat{display:inline-block;background:var(--hijau-gelap);color:#fff;padding:6px 20px;border-radius:999px;font-weight:700;margin-top:8px}
+  .hasil .feedback{text-align:left;margin-top:16px;font-size:.9rem;background:#fff;border-radius:10px;padding:16px}
+  .aksi{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
+  .aksi .btn{margin:0;font-size:.9rem}
+  .btn-kirim{background:var(--hijau-gelap);color:#fff}
+  .btn-kirim:hover{background:#166534}
+  .btn-hijau{background:var(--hijau);color:#fff}
+  .btn-hijau:hover{background:#15803d}
+  .btn-merah{background:#fff;border:2px solid #dc2626;color:#dc2626}
+  .btn-merah:hover{background:#dc2626;color:#fff}
+  .status-kirim{display:none;margin-top:14px;padding:12px 16px;border-radius:10px;font-weight:600;text-align:center}
+  .sukses{background:#dcfce7;color:#166534;border:1.5px solid #86efac}
+  .gagal{background:#fef2f2;color:#b91c1c;border:1.5px solid #fca5a5}
+
+  .footnav{text-align:center;margin:34px 0;font-size:.95rem}
+  .footnav a{color:var(--hijau-gelap);font-weight:700}
+  .footnav a:hover{text-decoration:underline}
+
+  footer.site{background:#0f2e1c;color:#9ca3af;text-align:center;padding:28px 0;font-size:.85rem}
+  footer.site a{color:#86efac}
+
+  @media(max-width:700px){.grid2{grid-template-columns:1fr}}
+  @media print{
+    nav,.btn,header.bab .aksi-top,.footnav,.aksi,.status-kirim,.peringatan{display:none!important}
+    .section,.uji{box-shadow:none;border:1px solid #ddd}
+    body{background:#fff}
+  }
+</style>
+</head>
+<body id="top">
+
+<nav>
+  <div class="container">
+    <div class="logo">🌿 BIOLOGI <span>— SMA IT ABI CENTER</span></div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+      <li><a href="respon-pembaca.html" target="_blank">Respon Pembaca</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="bab">
+  <div class="container">
+    <span class="label">📗 BAB 2 • Pertemuan 17 dari 18</span>
+    <h1>Proyek Aksi Nyata: Eco-Enzyme, Lubang Biopori, dan Kampanye Sekolah Peduli Lingkungan</h1>
+    <p>Merancang dan melaksanakan proyek aksi nyata pelestarian lingkungan melalui pembuatan eco-enzyme dari limbah organik, pembuatan lubang biopori untuk resapan air, serta kampanye sekolah peduli lingkungan—dilengkapi panduan implementasi, monitoring, dan perspektif Islam tentang khalifah yang bertanggung jawab.</p>
+    <div class="aksi-top">
+      <a class="btn btn-outline btn-kecil" href="16.html">← Pertemuan 16</a>
+      <a class="btn btn-primary btn-kecil" href="#sub1">📖 Mulai Membaca</a>
+      <a class="btn btn-outline btn-kecil" href="18.html">Pertemuan 18 (UAS) →</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="container">
+
+  <!-- PENDAHULUAN -->
+  <div class="section">
+    <h2>Pendahuluan</h2>
+    <p>Pada pertemuan 9-16, kita telah mempelajari berbagai aspek perubahan lingkungan, pencemaran, keanekaragaman hayati, konservasi, dan pengelolaan sampah. Namun, pengetahuan saja tidak cukup—kita perlu <strong>tindakan nyata</strong> untuk mewujudkan pelestarian lingkungan. Pertemuan ini adalah puncak dari seluruh pembelajaran Bab 2: <strong>proyek aksi nyata</strong> yang dapat langsung diterapkan di sekolah dan rumah.</p>
+    <p>Tiga proyek utama yang akan kita pelajari adalah: <strong>(1) Pembuatan Eco-Enzyme</strong> dari limbah organik dapur, <strong>(2) Pembuatan Lubang Biopori</strong> untuk meningkatkan resapan air dan mengolah sampah organik, dan <strong>(3) Kampanye Sekolah Peduli Lingkungan</strong> untuk mengedukasi seluruh warga sekolah tentang pentingnya pelestarian lingkungan.</p>
+    <p>Ketiga proyek ini saling berkaitan: eco-enzyme mengolah sampah organik menjadi produk bermanfaat, lubang biopori meningkatkan resapan air dan mengurai sampah di tanah, sementara kampanye sekolah menyebarkan kesadaran lingkungan ke seluruh komunitas. Melalui proyek ini, siswa tidak hanya belajar teori, tetapi juga mengembangkan keterampilan praktis, kepemimpinan, dan tanggung jawab sebagai khalifah di bumi.</p>
+
+    <div class="box box-video">
+      <div class="judul">🎬 Video: Proyek Aksi Nyata Pelestarian Lingkungan</div>
+      <p>Saksikan bagaimana siswa-siswa di berbagai sekolah Indonesia melaksanakan proyek eco-enzyme, biopori, dan kampanye lingkungan.</p>
+      <small>Sumber: Youtube / Kanal Pendidikan Biologi</small>
+    </div>
+
+    <div class="box box-konsep">
+      <div class="judul">🔑 Konsep Kunci</div>
+      <p><strong>Eco-Enzyme:</strong> Cairan hasil fermentasi limbah organik (kulit buah, sayuran) dengan gula dan air, yang dapat digunakan sebagai pembersih alami, pupuk, dan pestisida organik.</p>
+      <p><strong>Lubang Biopori:</strong> Lubang silindris vertikal berdiameter 10-30 cm dan kedalaman 30-100 cm yang diisi sampah organik untuk meningkatkan resapan air dan mengurai sampah.</p>
+      <p><strong>Kampanye Lingkungan:</strong> Upaya sistematis untuk mengedukasi dan menggerakkan komunitas agar peduli dan bertindak untuk pelestarian lingkungan.</p>
+      <p><strong>Project-Based Learning (PjBL):</strong> Pembelajaran berbasis proyek di mana siswa belajar melalui pengalaman langsung merancang, melaksanakan, dan mengevaluasi proyek.</p>
+      <p><strong>Monitoring & Evaluasi:</strong> Proses pemantauan dan penilaian kemajuan proyek untuk memastikan tujuan tercapai.</p>
+    </div>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 1: SMA Negeri 1 Yogyakarta - Sekolah Zero Waste</div>
+      <p>SMA Negeri 1 Yogyakarta melaksanakan program "Sekolah Zero Waste" sejak 2018. Program ini mencakup: <strong>(1)</strong> Pembuatan eco-enzyme dari sisa buah kantin; <strong>(2)</strong> Pembuatan 50+ lubang biopori di area sekolah; <strong>(3)</strong> Kampanye "Bring Your Own Tumbler" dan "No Plastic Day" setiap Jumat; <strong>(4)</strong> Bank sampah yang menghasilkan pendapatan Rp 2-3 juta per bulan.</p>
+      <p><strong>Hasil:</strong> Volume sampah ke TPA berkurang 60%, sekolah mendapat penghargaan Adiwiyata Nasional 2020, dan siswa menjadi agen perubahan di keluarga dan komunitas mereka.</p>
+      <p><strong>Pembelajaran:</strong> Proyek aksi nyata yang terintegrasi dengan kurikulum dan melibatkan seluruh warga sekolah menghasilkan dampak berkelanjutan.</p>
+    </div>
+
+    <div class="box box-refleksi">
+      <div class="judul">💭 Refleksi & Tadabbur: Khalifah yang Bertindak</div>
+      <p>Allah SWT berfirman dalam QS. Al-Baqarah [2]: 30: <em>"Dan (ingatlah) ketika Tuhanmu berfirman kepada para malaikat, 'Sesungguhnya Aku hendak menjadikan khalifah di muka bumi.'"</em> Sebagai khalifah, kita tidak hanya diberi pengetahuan tentang lingkungan, tetapi juga <strong>tanggung jawab untuk bertindak</strong>. Proyek aksi nyata adalah wujud konkret dari amanah khalifah—mengubah pengetahuan menjadi tindakan yang bermanfaat bagi bumi dan seluruh makhluk.</p>
+    </div>
+  </div>
+
+  <!-- 1.1 -->
+  <div class="section" id="sub1">
+    <h2>1.1 Eco-Enzyme: Mengubah Sampah Organik Menjadi Produk Berkhasiat</h2>
+
+    <h3>1.1.1 Apa itu Eco-Enzyme?</h3>
+    <p><strong>Eco-enzyme</strong> adalah cairan hasil fermentasi limbah organik (terutama kulit buah dan sayuran) dengan gula (molase atau gula merah) dan air. Ditemukan oleh Dr. Rosukon Poompanvong dari Thailand pada 1980-an, eco-enzyme telah digunakan secara luas di Asia Tenggara sebagai alternatif ramah lingkungan untuk berbagai kebutuhan rumah tangga dan pertanian.</p>
+    <p>Proses fermentasi melibatkan mikroorganisme (bakteri dan ragi) yang menguraikan bahan organik menjadi enzim, asam organik, dan nutrisi. Cairan yang dihasilkan berwarna coklat gelap, beraroma asam-manis, dan memiliki pH sekitar 3-4.</p>
+
+    <h3>1.1.2 Manfaat Eco-Enzyme</h3>
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Bidang</th><th>Manfaat</th><th>Cara Penggunaan</th></tr>
+        <tr><td>Rumah Tangga</td><td>Pembersih lantai, piring, kaca; penghilang bau; pelunak pakaian</td><td>Campurkan 1:10 dengan air</td></tr>
+        <tr><td>Pertanian</td><td>Pupuk cair, pestisida organik, perangsang tumbuh</td><td>Semprotkan 1:500 ke tanaman</td></tr>
+        <tr><td>Lingkungan</td><td>Mengurangi polusi air, mengurai sampah organik, mengurangi emisi metana dari TPA</td><td>Tuangkan ke saluran air atau TPA</td></tr>
+        <tr><td>Kesehatan</td><td>Antiseptik ringan, perawatan kulit (dengan pengenceran tepat)</td><td>Campurkan 1:20 dengan air</td></tr>
+      </table>
+    </div>
+
+    <h3>1.1.3 Cara Membuat Eco-Enzyme</h3>
+    <p><strong>Formula standar:</strong> 1 bagian gula : 3 bagian limbah organik : 10 bagian air</p>
+    <ol>
+      <li><strong>Persiapan Alat dan Bahan:</strong>
+        <ul>
+          <li>Wadah plastik bertutup (jangan gunakan logam atau kaca karena dapat bereaksi)</li>
+          <li>Gula merah, molase, atau gula pasir</li>
+          <li>Limbah organik: kulit buah (jeruk, nanas, pepaya), sisa sayuran</li>
+          <li>Air bersih (bukan air PAM yang mengandung klorin)</li>
+        </ul>
+      </li>
+      <li><strong>Pencampuran:</strong>
+        <ul>
+          <li>Larutkan gula dalam air</li>
+          <li>Tambahkan limbah organik yang telah dipotong kecil-kecil</li>
+          <li>Aduk rata</li>
+        </ul>
+      </li>
+      <li><strong>Fermentasi:</strong>
+        <ul>
+          <li>Tutup wadah rapat-rapat</li>
+          <li>Simpan di tempat teduh (suhu ruang)</li>
+          <li>Buka tutup sebentar setiap hari selama 2 minggu pertama untuk melepaskan gas</li>
+          <li>Fermentasi berlangsung 3 bulan</li>
+        </ul>
+      </li>
+      <li><strong>Panen:</strong>
+        <ul>
+          <li>Saring cairan dari ampas</li>
+          <li>Cairan eco-enzyme siap digunakan</li>
+          <li>Ampas dapat dikubur di tanah sebagai pupuk atau starter untuk batch berikutnya</li>
+        </ul>
+      </li>
+    </ol>
+
+    <div class="box box-tips">
+      <div class="judul">💡 Tips Sukses Membuat Eco-Enzyme</div>
+      <ul>
+        <li>Gunakan limbah organik segar, bukan yang sudah busuk</li>
+        <li>Hindari daging, susu, dan minyak karena dapat menimbulkan bau busuk</li>
+        <li>Jika muncul jamur putih di permukaan, itu normal (jamur baik)</li>
+        <li>Jika muncul bau busuk, tambahkan gula dan aduk</li>
+        <li>Eco-enzyme yang baik berwarna coklat gelap dan beraroma asam-manis</li>
+        <li>Simpan di botol gelap untuk penggunaan jangka panjang</li>
+      </ul>
+    </div>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 2: Eco-Enzyme di SMP IT ABI Center</div>
+      <p>SMP IT ABI Center memulai program eco-enzyme pada 2022. Setiap kelas memiliki 1 wadah eco-enzyme yang diisi dengan sisa buah dari kantin sekolah. Setelah 3 bulan, eco-enzyme digunakan untuk: <strong>(1)</strong> Membersihkan lantai kelas; <strong>(2)</strong> Menyiram tanaman di kebun sekolah; <strong>(3)</strong> Mengurangi bau di toilet.</p>
+      <p><strong>Hasil:</strong> Sekolah menghasilkan 200+ liter eco-enzyme per tahun, mengurangi sampah organik kantin sebesar 40%, dan menghemat biaya pembersih kimia Rp 500.000 per bulan.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 1 — Mengubah Sampah Menjadi Berkah</div>
+      <div class="arab">وَهُوَ الَّذِي يُنَزِّلُ الْغَيْثَ مِنْ بَعْدِ مَا قَنَطُوا وَيَنْشُرُ رَحْمَتَهُ</div>
+      <p class="terjemah">"Dan Dialah yang menurunkan hujan sesudah mereka berputus asa dan menyebarkan rahmat-Nya." (QS. Asy-Syura [42]: 28)</p>
+      <p class="sumber">Ayat ini mengajarkan bahwa Allah dapat mengubah sesuatu yang tampak tidak berguna (seperti sampah) menjadi rahmat (berkah). Eco-enzyme adalah contoh nyata bagaimana limbah organik yang biasanya dibuang dapat diubah menjadi produk bermanfaat—sebuah bentuk syukur atas karunia Allah.</p>
+    </div>
+  </div>
+
+  <!-- 1.2 -->
+  <div class="section">
+    <h2>1.2 Lubang Biopori: Teknologi Sederhana untuk Resapan Air dan Pengolahan Sampah</h2>
+
+    <h3>1.2.1 Apa itu Lubang Biopori?</h3>
+    <p><strong>Lubang biopori</strong> adalah lubang silindris vertikal yang dibuat di tanah dengan diameter 10-30 cm dan kedalaman 30-100 cm. Lubang ini diisi dengan sampah organik untuk meningkatkan porositas tanah, mempercepat resapan air, dan mengurai sampah organik secara alami.</p>
+    <p>Teknologi ini dikembangkan oleh <strong>Dr. Kamir R. Brata</strong> dari Institut Pertanian Bogor (IPB) pada 2007. Sejak itu, lubang biopori telah diadopsi secara luas di Indonesia sebagai solusi sederhana untuk mengatasi banjir dan mengurangi sampah organik.</p>
+
+    <h3>1.2.2 Manfaat Lubang Biopori</h3>
+    <ul>
+      <li><strong>Meningkatkan Resapan Air:</strong> Lubang biopori menciptakan jalur vertikal bagi air hujan untuk meresap ke dalam tanah, mengurangi aliran permukaan (run-off) yang menyebabkan banjir.</li>
+      <li><strong>Mengurai Sampah Organik:</strong> Sampah organik yang dimasukkan ke lubang biopori akan terurai oleh mikroorganisme tanah menjadi kompos.</li>
+      <li><strong>Menyuburkan Tanah:</strong> Hasil penguraian sampah organik menjadi kompos yang menyuburkan tanah di sekitar lubang.</li>
+      <li><strong>Mengurangi Emisi Gas Metana:</strong> Penguraian aerobik di lubang biopori menghasilkan CO₂ (yang lebih ramah lingkungan) daripada metana (CH₄) yang dihasilkan di TPA anaerobik.</li>
+      <li><strong>Menyediakan Habitat Organisme Tanah:</strong> Lubang biopori menjadi rumah bagi cacing tanah, mikroba, dan organisme tanah lainnya yang meningkatkan kesuburan tanah.</li>
+    </ul>
+
+    <h3>1.2.3 Cara Membuat Lubang Biopori</h3>
+    <ol>
+      <li><strong>Persiapan Alat:</strong>
+        <ul>
+          <li>Bor biopori (diameter 10-30 cm) atau linggis</li>
+          <li>Ember air</li>
+          <li>Sampah organik (daun, sisa makanan, rumput)</li>
+          <li>Air</li>
+        </ul>
+      </li>
+      <li><strong>Pemilihan Lokasi:</strong>
+        <ul>
+          <li>Area yang sering tergenang air saat hujan</li>
+          <li>Dekat dengan pohon atau tanaman</li>
+          <li>Jauh dari fondasi bangunan (minimal 1 meter)</li>
+          <li>Di area resapan air (halaman, taman)</li>
+        </ul>
+      </li>
+      <li><strong>Pembuatan Lubang:</strong>
+        <ul>
+          <li>Bor tanah secara vertikal hingga kedalaman 30-100 cm</li>
+          <li>Diameter lubang 10-30 cm</li>
+          <li>Jarak antar lubang 50-100 cm</li>
+          <li>Buat 5-10 lubang per 10 m² area</li>
+        </ul>
+      </li>
+      <li><strong>Pengisian Sampah Organik:</strong>
+        <ul>
+          <li>Masukkan sampah organik ke dalam lubang</li>
+          <li>Jangan memadatkan sampah</li>
+          <li>Siram dengan air secukupnya untuk menjaga kelembapan</li>
+          <li>Tutup lubang dengan kawat kasa atau penutup berlubang untuk mencegah hewan masuk</li>
+        </ul>
+      </li>
+      <li><strong>Perawatan:</strong>
+        <ul>
+          <li>Tambahkan sampah organik secara berkala (setiap 1-2 minggu)</li>
+          <li>Siram jika tanah terlalu kering</li>
+          <li>Ambil kompos yang sudah matang setiap 3-6 bulan</li>
+        </ul>
+      </li>
+    </ol>
+
+    <div class="tabel-wrap">
+      <table class="kunci">
+        <tr><th>Komponen</th><th>Spesifikasi</th><th>Keterangan</th></tr>
+        <tr><td>Diameter lubang</td><td>10-30 cm</td><td>Semakin besar diameter, semakin banyak sampah yang bisa diolah</td></tr>
+        <tr><td>Kedalaman lubang</td><td>30-100 cm</td><td>Sesuaikan dengan kedalaman lapisan tanah subur</td></tr>
+        <tr><td>Jarak antar lubang</td><td>50-100 cm</td><td>Tergantung porositas tanah</td></tr>
+        <tr><td>Jumlah lubang</td><td>5-10 per 10 m²</td><td>Lebih banyak lubang = lebih efektif</td></tr>
+        <tr><td>Sampah organik</td><td>Daun, sisa makanan, rumput</td><td>Hindari daging, tulang, minyak</td></tr>
+      </table>
+    </div>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 3: Lubang Biopori di Perumahan Griya Indah, Bandung</div>
+      <p>Perumahan Griya Indah di Bandung sering mengalami banjir saat hujan lebat. Pada 2019, warga bekerja sama dengan pemerintah setempat membuat <strong>200 lubang biopori</strong> di area taman dan halaman rumah. Setiap lubang diisi sampah organik dari dapur warga.</p>
+      <p><strong>Hasil setelah 1 tahun:</strong> Genangan air berkurang 70%, sampah organik rumah tangga berkurang 30%, tanah di sekitar lubang menjadi lebih subur, dan warga mulai menanam sayuran di area yang sebelumnya tergenang.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 2 — Air sebagai Sumber Kehidupan</div>
+      <div class="arab">وَجَعَلْنَا مِنَ الْمَاءِ كُلَّ شَيْءٍ حَيٍّ</div>
+      <p class="terjemah">"Dan dari air Kami jadikan segala sesuatu yang hidup." (QS. Al-Anbiya [21]: 30)</p>
+      <p class="sumber">Ayat ini menegaskan pentingnya air bagi kehidupan. Lubang biopori yang meningkatkan resapan air ke dalam tanah adalah bentuk pelestarian sumber daya air—sebuah amanah khalifah untuk menjaga kelangsungan kehidupan.</p>
+    </div>
+  </div>
+
+  <!-- 1.3 -->
+  <div class="section">
+    <h2>1.3 Kampanye Sekolah Peduli Lingkungan</h2>
+
+    <h3>1.3.1 Perencanaan Kampanye</h3>
+    <p>Kampanye sekolah peduli lingkungan memerlukan perencanaan yang matang agar efektif dan berkelanjutan. Berikut adalah langkah-langkah perencanaannya:</p>
+    <ol>
+      <li><strong>Identifikasi Masalah:</strong> Masalah lingkungan apa yang paling mendesak di sekolah? (sampah plastik, boros energi, kurangnya penghijauan, dll.)</li>
+      <li><strong>Penetapan Tujuan:</strong> Apa yang ingin dicapai? (misal: mengurangi sampah plastik 50% dalam 6 bulan)</li>
+      <li><strong>Target Audiens:</strong> Siapa yang akan menjadi target kampanye? (siswa, guru, staf, orang tua)</li>
+      <li><strong>Pesan Kunci:</strong> Apa pesan utama yang ingin disampaikan? (misal: "Bring Your Own Tumbler")</li>
+      <li><strong>Strategi dan Aktivitas:</strong> Bagaimana cara menyampaikan pesan? (poster, media sosial, acara, kompetisi)</li>
+      <li><strong>Timeline:</strong> Kapan kampanye dilaksanakan? (misal: 3 bulan dengan evaluasi bulanan)</li>
+      <li><strong>Indikator Keberhasilan:</strong> Bagaimana mengukur keberhasilan? (pengurangan volume sampah, partisipasi siswa, dll.)</li>
+    </ol>
+
+    <h3>1.3.2 Contoh Aktivitas Kampanye</h3>
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Aktivitas</th><th>Deskripsi</th><th>Target</th><th>Indikator Keberhasilan</th></tr>
+        <tr><td>No Plastic Day</td><td>Satu hari tanpa plastik sekali pakai di sekolah</td><td>Seluruh warga sekolah</td><td>Pengurangan sampah plastik 80% pada hari tersebut</td></tr>
+        <tr><td>Bring Your Own Tumbler</td><td>Kampanye membawa botol minum sendiri</td><td>Siswa dan guru</td><td>70% siswa membawa tumbler dalam 1 bulan</td></tr>
+        <tr><td>Kompetisi Kelas Hijau</td><td>Kompetisi antar kelas untuk kebersihan dan penghijauan</td><td>Seluruh kelas</td><td>Penilaian bulanan berdasarkan kriteria</td></tr>
+        <tr><td>Workshop Eco-Enzyme</td><td>Pelatihan pembuatan eco-enzyme untuk siswa dan guru</td><td>50 peserta per workshop</td><td>Setiap peserta membuat 1 botol eco-enzyme</td></tr>
+        <tr><td>Penanaman Pohon</td><td>Aksi tanam 100 pohon di area sekolah</td><td>Siswa, guru, orang tua</td><td>100 pohon tertanam dan hidup setelah 3 bulan</td></tr>
+        <tr><td>Media Sosial</td><td>Konten edukasi lingkungan di Instagram/TikTok sekolah</td><td>Followers media sosial sekolah</td><td>1000 likes/shares per konten</td></tr>
+      </table>
+    </div>
+
+    <h3>1.3.3 Monitoring dan Evaluasi</h3>
+    <p>Monitoring dan evaluasi penting untuk memastikan kampanye berjalan sesuai rencana dan mencapai tujuan:</p>
+    <ul>
+      <li><strong>Monitoring Mingguan:</strong> Catat volume sampah, partisipasi siswa, dan kendala yang dihadapi.</li>
+      <li><strong>Evaluasi Bulanan:</strong> Bandingkan data dengan target. Apa yang berhasil? Apa yang perlu diperbaiki?</li>
+      <li><strong>Laporan Akhir:</strong> Dokumentasikan seluruh proses, hasil, dan pembelajaran untuk referensi di masa depan.</li>
+    </ul>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 4: Kampanye "Sekolahku Hijau" di SMA IT ABI Center</div>
+      <p>SMA IT ABI Center melaksanakan kampanye "Sekolahku Hijau" selama 6 bulan pada 2023. Kampanye ini mencakup: <strong>(1)</strong> No Plastic Day setiap Jumat; <strong>(2)</strong> Pembuatan 30 lubang biopori di area sekolah; <strong>(3)</strong> Workshop eco-enzyme untuk 100 siswa; <strong>(4)</strong> Penanaman 50 pohon buah di kebun sekolah; <strong>(5)</strong> Kompetisi kelas hijau dengan penilaian bulanan.</p>
+      <p><strong>Hasil:</strong> Sampah plastik berkurang 55%, 80% siswa membawa tumbler, kebun sekolah menghasilkan buah yang dapat dikonsumsi kantin, dan sekolah mendapat penghargaan Adiwiyata Tingkat Kota.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 3 — Perintah untuk Berbuat Baik</div>
+      <div class="arab">وَأَحْسِنْ كَمَا أَحْسَنَ اللَّهُ إِلَيْكَ</div>
+      <p class="terjemah">"Dan berbuat baiklah (kepada orang lain) sebagaimana Allah telah berbuat baik kepadamu." (QS. Al-Qasas [28]: 77)</p>
+      <p class="sumber">Kampanye lingkungan adalah bentuk "berbuat baik" kepada sesama manusia dan seluruh makhluk. Dengan mengedukasi dan menggerakkan orang lain untuk peduli lingkungan, kita menyebarkan kebaikan yang dampaknya melampaui diri sendiri.</p>
+    </div>
+  </div>
+
+  <!-- 1.4 -->
+  <div class="section">
+    <h2>1.4 Integrasi Proyek dengan Kurikulum dan Nilai Islam</h2>
+
+    <h3>1.4.1 Integrasi dengan Mata Pelajaran</h3>
+    <p>Proyek aksi nyata dapat diintegrasikan dengan berbagai mata pelajaran:</p>
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Mata Pelajaran</th><th>Integrasi Proyek</th></tr>
+        <tr><td>Biologi</td><td>Proses fermentasi eco-enzyme, peran organisme tanah di biopori, keanekaragaman hayati</td></tr>
+        <tr><td>Kimia</td><td>Reaksi fermentasi, pH eco-enzyme, komposisi kimia kompos</td></tr>
+        <tr><td>Fisika</td><td>Resapan air, tekanan tanah, energi terbarukan</td></tr>
+        <tr><td>Matematika</td><td>Statistik pengurangan sampah, perhitungan volume biopori, analisis data</td></tr>
+        <tr><td>Bahasa Indonesia</td><td>Penulisan laporan, poster kampanye, presentasi</td></tr>
+        <tr><td>Bahasa Inggris</td><td>Kampanye bilingual, presentasi internasional</td></tr>
+        <tr><td>Pendidikan Agama Islam</td><td>Nilai khalifah, amanah, larangan israf, hadits tentang menanam pohon</td></tr>
+        <tr><td>Seni Budaya</td><td>Desain poster, video kampanye, musik lingkungan</td></tr>
+      </table>
+    </div>
+
+    <h3>1.4.2 Nilai-Nilai Islam dalam Proyek Lingkungan</h3>
+    <ul>
+      <li><strong>Khalifah:</strong> Manusia sebagai pemimpin dan pemelihara bumi (QS. Al-Baqarah [2]: 30).</li>
+      <li><strong>Amanah:</strong> Bumi adalah amanah yang harus dijaga (QS. Al-Ahzab [33]: 72).</li>
+      <li><strong>Mizan (Keseimbangan):</strong> Allah menciptakan alam dengan keseimbangan yang harus dipelihara (QS. Ar-Rahman [55]: 7-9).</li>
+      <li><strong>Larangan Israf:</strong> Tidak boleh berlebih-lebihan dalam konsumsi (QS. Al-A'raf [7]: 31).</li>
+      <li><strong>Sedekah Jariyah:</strong> Menanam pohon dan melestarikan lingkungan adalah sedekah yang pahalanya terus mengalir (HR. Bukhari-Muslim).</li>
+      <li><strong>Kebersihan:</strong> Kebersihan sebagian dari iman (HR. Muslim no. 223).</li>
+    </ul>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 4 — Menanam Pohon adalah Sedekah Jariyah</div>
+      <p class="terjemah" style="font-style:normal">Rasulullah ﷺ bersabda: <em>"Tidaklah seorang muslim menanam tanaman atau menanam pohon, kemudian burung, manusia, atau hewan memakan darinya, melainkan itu menjadi sedekah baginya."</em> (HR. Bukhari no. 2320 & Muslim no. 1553)</p>
+      <p class="sumber">Proyek penanaman pohon dalam kampanye sekolah adalah bentuk sedekah jariyah. Setiap pohon yang ditanam akan terus memberikan manfaat (oksigen, buah, habitat) selama puluhan bahkan ratusan tahun, dan pahalanya terus mengalir kepada penanamnya meskipun telah meninggal.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 5 — Kebersihan Sebagian dari Iman</div>
+      <p class="terjemah" style="font-style:normal">Rasulullah ﷺ bersabda: <em>"Kebersihan itu sebagian dari iman."</em> (HR. Muslim no. 223)</p>
+      <p class="sumber">Proyek eco-enzyme dan biopori yang mengolah sampah adalah wujud nyata dari kebersihan. Dengan menjaga lingkungan sekolah tetap bersih, kita mengamalkan sebagian dari iman kita.</p>
+    </div>
+  </div>
+
+  <!-- 1.5 -->
+  <div class="section">
+    <h2>1.5 Panduan Implementasi Proyek di Sekolah</h2>
+
+    <h3>1.5.1 Tahap Persiapan (Minggu 1-2)</h3>
+    <ol>
+      <li><strong>Pembentukan Tim:</strong> Bentuk tim proyek yang terdiri dari siswa, guru, dan staf sekolah.</li>
+      <li><strong>Survei Lokasi:</strong> Identifikasi area yang cocok untuk eco-enzyme, biopori, dan kampanye.</li>
+      <li><strong>Pengadaan Alat dan Bahan:</strong> Siapkan wadah eco-enzyme, bor biopori, sampah organik, dll.</li>
+      <li><strong>Sosialisasi:</strong> Sosialisasikan program kepada seluruh warga sekolah melalui assembly, poster, dan media sosial.</li>
+    </ol>
+
+    <h3>1.5.2 Tahap Pelaksanaan (Minggu 3-10)</h3>
+    <ol>
+      <li><strong>Pembuatan Eco-Enzyme:</strong> Setiap kelas membuat 1-2 wadah eco-enzyme. Monitor proses fermentasi setiap minggu.</li>
+      <li><strong>Pembuatan Lubang Biopori:</strong> Buat 10-20 lubang biopori di area sekolah. Isi dengan sampah organik dari kantin dan rumah siswa.</li>
+      <li><strong>Kampanye:</strong> Luncurkan kampanye dengan acara peluncuran, poster, media sosial, dan aktivitas mingguan.</li>
+      <li><strong>Monitoring:</strong> Catat perkembangan proyek setiap minggu (volume sampah, partisipasi, kendala).</li>
+    </ol>
+
+    <h3>1.5.3 Tahap Evaluasi (Minggu 11-12)</h3>
+    <ol>
+      <li><strong>Pengumpulan Data:</strong> Kumpulkan data akhir (volume sampah sebelum dan sesudah, jumlah eco-enzyme yang dihasilkan, jumlah biopori yang aktif).</li>
+      <li><strong>Analisis:</strong> Bandingkan hasil dengan target awal. Apa yang berhasil? Apa yang perlu diperbaiki?</li>
+      <li><strong>Laporan:</strong> Buat laporan proyek yang mendokumentasikan seluruh proses, hasil, dan pembelajaran.</li>
+      <li><strong>Presentasi:</strong> Presentasikan hasil proyek kepada sekolah, orang tua, dan komunitas.</li>
+      <li><strong>Rencana Keberlanjutan:</strong> Rancang rencana untuk melanjutkan proyek di tahun ajaran berikutnya.</li>
+    </ol>
+
+    <div class="box box-tips">
+      <div class="judul">💡 Tips Sukses Implementasi Proyek</div>
+      <ul>
+        <li>Mulai dari skala kecil, lalu perluas secara bertahap</li>
+        <li>Libatkan siswa dalam setiap tahap (perencanaan, pelaksanaan, evaluasi)</li>
+        <li>Berikan apresiasi dan reward untuk partisipasi aktif</li>
+        <li>Dokumentasikan seluruh proses dengan foto dan video</li>
+        <li>Jalin kerjasama dengan komunitas lingkungan lokal</li>
+        <li>Integrasikan proyek dengan kurikulum untuk nilai akademik</li>
+        <li>Buat proyek menyenangkan dan tidak membebani siswa</li>
+      </ul>
+    </div>
+
+    <div class="box box-waspada">
+      <div class="judul">⚠️ Tantangan yang Mungkin Dihadapi</div>
+      <ul>
+        <li><strong>Kurangnya Partisipasi:</strong> Solusi: Berikan insentif dan apresiasi</li>
+        <li><strong>Keterbatasan Dana:</strong> Solusi: Gunakan bahan daur ulang dan cari sponsor</li>
+        <li><strong>Kurangnya Pengetahuan:</strong> Solusi: Adakan pelatihan dan workshop</li>
+        <li><strong>Kendala Cuaca:</strong> Solusi: Siapkan rencana cadangan untuk aktivitas indoor</li>
+        <li><strong>Keberlanjutan:</strong> Solusi: Bangun sistem yang dapat dilanjutkan oleh angkatan berikutnya</li>
+      </ul>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 6 — Perubahan Dimulai dari Diri Sendiri</div>
+      <div class="arab">إِنَّ اللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا مَا بِأَنْفُسِهِمْ</div>
+      <p class="terjemah">"Sesungguhnya Allah tidak akan mengubah keadaan suatu kaum sehingga mereka mengubah keadaan yang ada pada diri mereka sendiri." (QS. Ar-Ra'd [13]: 11)</p>
+      <p class="sumber">Ayat ini mengajarkan bahwa perubahan besar (seperti pelestarian lingkungan) dimulai dari perubahan kecil dalam diri individu. Proyek aksi nyata di sekolah adalah langkah pertama untuk mengubah kebiasaan dan mindset siswa terhadap lingkungan.</p>
+    </div>
+  </div>
+
+  <!-- 1.6 -->
+  <div class="section">
+    <h2>1.6 Aktivitas: Merancang dan Melaksanakan Proyek Aksi Nyata</h2>
+    <p><strong>Judul:</strong> "Green School Project: Merancang dan Melaksanakan Proyek Pelestarian Lingkungan di Sekolah" &nbsp;|&nbsp; <strong>Waktu:</strong> 4 JP (dapat dilaksanakan selama 1 semester) &nbsp;|&nbsp; <strong>Alat:</strong> Sesuai dengan proyek yang dipilih (wadah eco-enzyme, bor biopori, alat kampanye, dll.).</p>
+    <ol>
+      <li><strong>Pembentukan Kelompok:</strong> Bentuk kelompok 5-7 siswa. Setiap kelompok memilih satu proyek: eco-enzyme, biopori, atau kampanye lingkungan.</li>
+      <li><strong>Perencanaan Proyek:</strong> Buat proposal proyek yang mencakup: latar belakang, tujuan, target, strategi, timeline, indikator keberhasilan, dan anggaran.</li>
+      <li><strong>Pelaksanaan Proyek:</strong> Laksanakan proyek sesuai rencana. Dokumentasikan setiap tahap dengan foto, video, dan catatan.</li>
+      <li><strong>Monitoring Mingguan:</strong> Catat perkembangan proyek setiap minggu. Identifikasi kendala dan solusi.</li>
+      <li><strong>Evaluasi Akhir:</strong> Bandingkan hasil dengan target awal. Apa yang berhasil? Apa yang perlu diperbaiki?</li>
+      <li><strong>Laporan dan Presentasi:</strong> Buat laporan proyek yang komprehensif. Presentasikan hasil kepada kelas, guru, dan kepala sekolah.</li>
+      <li><strong>Refleksi:</strong> Tuliskan refleksi pribadi: "Apa yang saya pelajari dari proyek ini? Bagaimana proyek ini mengubah pandangan saya tentang lingkungan? Apa yang akan saya lakukan selanjutnya?"</li>
+      <li><strong>Rencana Keberlanjutan:</strong> Rancang rencana untuk melanjutkan proyek di tahun ajaran berikutnya. Siapa yang akan melanjutkan? Bagaimana sistemnya?</li>
+    </ol>
+    <div class="box box-tips">
+      <div class="judul">💡 Indikator Keberhasilan Pertemuan 17</div>
+      <p>Setelah mempelajari pertemuan ini, peserta didik mampu: (1) menjelaskan cara pembuatan eco-enzyme dan manfaatnya; (2) menjelaskan cara pembuatan lubang biopori dan manfaatnya; (3) merancang kampanye sekolah peduli lingkungan; (4) mengintegrasikan proyek dengan kurikulum dan nilai Islam; serta (5) melaksanakan proyek aksi nyata dengan monitoring dan evaluasi yang sistematis.</p>
+    </div>
+  </div>
+
+  <!-- KESIMPULAN -->
+  <div class="section">
+    <h2>Kesimpulan</h2>
+    <p>Pertemuan ini adalah puncak dari seluruh pembelajaran Bab 2: <strong>proyek aksi nyata</strong> yang mengubah pengetahuan menjadi tindakan. Tiga proyek utama—<strong>eco-enzyme</strong>, <strong>lubang biopori</strong>, dan <strong>kampanye sekolah peduli lingkungan</strong>—adalah contoh konkret bagaimana siswa dapat berkontribusi dalam pelestarian lingkungan.</p>
+    <p><strong>Eco-enzyme</strong> mengubah limbah organik menjadi produk bermanfaat (pembersih, pupuk, pestisida organik) melalui fermentasi sederhana. <strong>Lubang biopori</strong> meningkatkan resapan air, mengurai sampah organik, dan menyuburkan tanah dengan teknologi yang sederhana dan murah. <strong>Kampanye sekolah peduli lingkungan</strong> mengedukasi dan menggerakkan seluruh warga sekolah untuk peduli dan bertindak untuk lingkungan.</p>
+    <p>Ketiga proyek ini dapat diintegrasikan dengan kurikulum (Biologi, Kimia, Fisika, Matematika, Bahasa, Agama) dan nilai-nilai Islam (khalifah, amanah, mizan, larangan israf, sedekah jariyah, kebersihan). Implementasi proyek memerlukan perencanaan yang matang, pelaksanaan yang sistematis, monitoring yang konsisten, dan evaluasi yang objektif.</p>
+    <p>Perspektif Islam menegaskan bahwa proyek aksi nyata adalah wujud amanah khalifah: QS. Al-Baqarah [2]: 30 menyebut manusia sebagai khalifah; QS. Al-Ahzab [33]: 72 menyebut bumi sebagai amanah; QS. Ar-Rahman [55]: 7-9 menyebut keseimbangan (mizan); QS. Al-A'raf [7]: 31 melarang berlebih-lebihan; HR. Bukhari-Muslim menyebut menanam pohon sebagai sedekah jariyah; HR. Muslim no. 223 menyebut kebersihan sebagian dari iman; dan QS. Ar-Ra'd [13]: 11 mengajarkan perubahan dimulai dari diri sendiri. Pertemuan berikutnya (Pertemuan 18) adalah Ujian Akhir Semester (UAS) yang mencakup materi Bab 1 dan Bab 2.</p>
+  </div>
+
+  <!-- DAFTAR PUSTAKA -->
+  <div class="section">
+    <h2>📚 Daftar Pustaka</h2>
+    <ol>
+      <li>Brata, K. R. (2007). <em>Lubang Biopori: Teknologi Sederhana untuk Mengatasi Banjir dan Sampah Organik</em>. Bogor: IPB Press.</li>
+      <li>Poompanvong, R. (2000). <em>Eco-Enzyme: The Magic of Fermentation</em>. Bangkok: Green World Foundation.</li>
+      <li>Kementerian Lingkungan Hidup dan Kehutanan RI. (2022). <em>Panduan Sekolah Adiwiyata</em>. Jakarta: KLHK.</li>
+      <li>Odum, E. P., & Barrett, G. W. (2006). <em>Fundamentals of Ecology</em> (5th ed.). Thomson Brooks/Cole.</li>
+      <li>Resosardjono, S. (2004). <em>Ekologi: Lingkungan, Keanekaragaman Hayati, dan Pembangunan</em>. Jakarta: Kompas.</li>
+      <li>Smith, T. M., & Smith, R. L. (2015). <em>Elements of Ecology</em> (9th ed.). Pearson.</li>
+      <li>Thomas, J. W. (2000). <em>A Review of Research on Project-Based Learning</em>. San Francisco: Autodesk Foundation.</li>
+      <li>Kementerian Pendidikan Dasar dan Menengah RI. (2025). <em>Buku Teks Biologi SMA/MA Kelas X</em>. Jakarta: Kemendikdasmen.</li>
+      <li>Putri, M. E. (2026). <em>Biologi: Ekosistem dan Interaksinya — Perubahan dan Pelestarian Lingkungan Hidup</em>. Bukittinggi: SMA IT ABI CENTER.</li>
+      <li>Al-Qur'an al-Karim: QS. Al-Ahzab [33]: 72; QS. Al-Baqarah [2]: 30; QS. Al-A'raf [7]: 31; QS. Ar-Ra'd [13]: 11; QS. Ar-Rahman [55]: 7-9; QS. Asy-Syura [42]: 28; QS. Al-Qasas [28]: 77; QS. Al-Anbiya [21]: 30. HR. Bukhari no. 2320 & Muslim no. 1553; HR. Muslim no. 223.</li>
+    </ol>
+  </div>
+
+  <!-- UJI FORMATIF -->
+  <div class="uji" id="uji">
+    <h2>📋 Uji Formatif Pertemuan 17</h2>
+    <p class="sub">📝 Bagian A: Pilihan Ganda (10 soal × 10 poin) &nbsp;|&nbsp; ✍️ Bagian B: Essay (5 soal × 20 poin) &nbsp;|&nbsp; 📚 Materi: Eco-enzyme, lubang biopori, kampanye sekolah, integrasi kurikulum, nilai Islam</p>
+
+    <form id="formUji" action="https://formsubmit.co/monikaekaputri23@gmail.com" method="POST" target="_blank">
+      <input type="hidden" name="_subject" id="subjekEmail" value="Hasil Uji Formatif 17 - BIOLOGI">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_honey" style="display:none">
+      <input type="hidden" name="Skor_Bagian_A" id="skorAHidden" value="">
+      <input type="hidden" name="Skor_Bagian_B" id="skorBHidden" value="">
+      <input type="hidden" name="Skor_Total" id="skorTotalHidden" value="">
+      <input type="hidden" name="Predikat" id="predikatHidden" value="">
+
+      <div class="peringatan" id="peringatan"></div>
+
+      <!-- DATA PESERTA -->
+      <div class="fieldset">
+        <legend>📋 Data Peserta Didik</legend>
+        <div class="grid2">
+          <div><label>* Nama Lengkap <span class="wajib">*</span></label><input type="text" name="Nama_Lengkap" id="nama" placeholder="Nama lengkap"></div>
+          <div><label>* NIS / NISN <span class="wajib">*</span></label><input type="text" name="NIS_NISN" id="nis" placeholder="Nomor induk siswa"></div>
+          <div><label>* Kelas <span class="wajib">*</span></label>
+            <select name="Kelas" id="kelas">
+              <option value="">— Pilih Kelas —</option>
+              <option>X IPA</option><option>XI IPA</option><option>XII IPA</option>
+              <option>X IPS</option><option>XI IPS</option><option>XII IPS</option>
+            </select>
+          </div>
+          <div><label>📅 Tanggal Ujian <span class="wajib">*</span></label><input type="date" name="Tanggal_Ujian" id="tanggal"></div>
+          <div><label>Asrama / Non-Asrama</label>
+            <select name="Asrama"><option value="">— Opsional —</option><option>Asrama</option><option>Non-Asrama</option></select>
+          </div>
+          <div><label>Wali Kelas</label><input type="text" name="Wali_Kelas" placeholder="Opsional"></div>
+        </div>
+      </div>
+
+      <!-- BAGIAN A -->
+      <div class="fieldset">
+        <legend>📋 Bagian A – Pilihan Ganda (Skor 10/soal)</legend>
+        <div class="soal"><p class="tanya">1. Eco-enzyme adalah...</p>
+          <label class="opsi"><input type="radio" name="pg1" value="a"> a. Cairan hasil fermentasi limbah organik dengan gula dan air</label>
+          <label class="opsi"><input type="radio" name="pg1" value="b"> b. Pupuk kimia sintetis</label>
+          <label class="opsi"><input type="radio" name="pg1" value="c"> c. Pestisida kimia berbahaya</label>
+          <label class="opsi"><input type="radio" name="pg1" value="d"> d. Bahan bakar fosil</label></div>
+        <div class="soal"><p class="tanya">2. Formula standar pembuatan eco-enzyme adalah...</p>
+          <label class="opsi"><input type="radio" name="pg2" value="a"> a. 1 gula : 3 limbah organik : 10 air</label>
+          <label class="opsi"><input type="radio" name="pg2" value="b"> b. 10 gula : 3 limbah organik : 1 air</label>
+          <label class="opsi"><input type="radio" name="pg2" value="c"> c. 3 gula : 1 limbah organik : 10 air</label>
+          <label class="opsi"><input type="radio" name="pg2" value="d"> d. 1 gula : 10 limbah organik : 3 air</label></div>
+        <div class="soal"><p class="tanya">3. Lubang biopori dikembangkan oleh...</p>
+          <label class="opsi"><input type="radio" name="pg3" value="a"> a. Dr. Rosukon Poompanvong</label>
+          <label class="opsi"><input type="radio" name="pg3" value="b"> b. Dr. Kamir R. Brata</label>
+          <label class="opsi"><input type="radio" name="pg3" value="c"> c. Prof. Emil Salim</label>
+          <label class="opsi"><input type="radio" name="pg3" value="d"> d. Ir. Soekarno</label></div>
+        <div class="soal"><p class="tanya">4. Manfaat utama lubang biopori adalah...</p>
+          <label class="opsi"><input type="radio" name="pg4" value="a"> a. Meningkatkan resapan air dan mengurai sampah organik</label>
+          <label class="opsi"><input type="radio" name="pg4" value="b"> b. Menghasilkan listrik</label>
+          <label class="opsi"><input type="radio" name="pg4" value="c"> c. Menyimpan air minum</label>
+          <label class="opsi"><input type="radio" name="pg4" value="d"> d. Tempat pembuangan sampah anorganik</label></div>
+        <div class="soal"><p class="tanya">5. Waktu fermentasi eco-enzyme yang ideal adalah...</p>
+          <label class="opsi"><input type="radio" name="pg5" value="a"> a. 1 minggu</label>
+          <label class="opsi"><input type="radio" name="pg5" value="b"> b. 1 bulan</label>
+          <label class="opsi"><input type="radio" name="pg5" value="c"> c. 3 bulan</label>
+          <label class="opsi"><input type="radio" name="pg5" value="d"> d. 1 tahun</label></div>
+        <div class="soal"><p class="tanya">6. Dalam kampanye sekolah peduli lingkungan, "No Plastic Day" bertujuan untuk...</p>
+          <label class="opsi"><input type="radio" name="pg6" value="a"> a. Meningkatkan penjualan plastik</label>
+          <label class="opsi"><input type="radio" name="pg6" value="b"> b. Mengurangi penggunaan plastik sekali pakai</label>
+          <label class="opsi"><input type="radio" name="pg6" value="c"> c. Mendaur ulang semua plastik</label>
+          <label class="opsi"><input type="radio" name="pg6" value="d"> d. Membakar sampah plastik</label></div>
+        <div class="soal"><p class="tanya">7. QS. Al-Baqarah [2]: 30 yang menyebutkan manusia sebagai khalifah relevan dengan proyek lingkungan karena...</p>
+          <label class="opsi"><input type="radio" name="pg7" value="a"> a. Manusia boleh mengeksploitasi alam semaunya</label>
+          <label class="opsi"><input type="radio" name="pg7" value="b"> b. Manusia bertanggung jawab menjaga dan memelihara bumi</label>
+          <label class="opsi"><input type="radio" name="pg7" value="c"> c. Manusia tidak perlu peduli lingkungan</label>
+          <label class="opsi"><input type="radio" name="pg7" value="d"> d. Alam diciptakan hanya untuk manusia</label></div>
+        <div class="soal"><p class="tanya">8. HR. Bukhari-Muslim yang menyebut "menanam pohon adalah sedekah" relevan dengan proyek...</p>
+          <label class="opsi"><input type="radio" name="pg8" value="a"> a. Pembuatan eco-enzyme</label>
+          <label class="opsi"><input type="radio" name="pg8" value="b"> b. Penanaman pohon dalam kampanye sekolah</label>
+          <label class="opsi"><input type="radio" name="pg8" value="c"> c. Pembuatan lubang biopori</label>
+          <label class="opsi"><input type="radio" name="pg8" value="d"> d. Kampanye media sosial</label></div>
+        <div class="soal"><p class="tanya">9. Monitoring dan evaluasi proyek lingkungan penting untuk...</p>
+          <label class="opsi"><input type="radio" name="pg9" value="a"> a. Menghentikan proyek yang gagal</label>
+          <label class="opsi"><input type="radio" name="pg9" value="b"> b. Memastikan proyek berjalan sesuai rencana dan mencapai tujuan</label>
+          <label class="opsi"><input type="radio" name="pg9" value="c"> c. Menghukum siswa yang tidak berpartisipasi</label>
+          <label class="opsi"><input type="radio" name="pg9" value="d"> d. Menghabiskan anggaran proyek</label></div>
+        <div class="soal"><p class="tanya">10. QS. Ar-Ra'd [13]: 11 yang menyebutkan "Allah tidak akan mengubah keadaan suatu kaum sehingga mereka mengubah keadaan yang ada pada diri mereka sendiri" relevan dengan...</p>
+          <label class="opsi"><input type="radio" name="pg10" value="a"> a. Menunggu pemerintah bertindak</label>
+          <label class="opsi"><input type="radio" name="pg10" value="b"> b. Perubahan lingkungan dimulai dari tindakan individu</label>
+          <label class="opsi"><input type="radio" name="pg10" value="c"> c. Mengabaikan masalah lingkungan</label>
+          <label class="opsi"><input type="radio" name="pg10" value="d"> d. Menyalahkan orang lain atas kerusakan lingkungan</label></div>
+      </div>
+
+      <!-- BAGIAN B -->
+      <div class="fieldset">
+        <legend>✍️ Bagian B – Essay (Skor 20/soal)</legend>
+        <div class="soal"><p class="tanya">1. Jelaskan cara pembuatan eco-enzyme dari awal hingga panen! Apa manfaat eco-enzyme untuk rumah tangga dan pertanian? Mengapa eco-enzyme penting untuk pelestarian lingkungan?</p>
+          <textarea name="essay1" id="e1" placeholder="Tulis jawabanmu di sini (minimal 2 kalimat)..."></textarea></div>
+        <div class="soal"><p class="tanya">2. Jelaskan cara pembuatan lubang biopori! Apa manfaat lubang biopori untuk resapan air dan pengolahan sampah organik? Berikan contoh penerapan lubang biopori di lingkungan sekolah atau rumah!</p>
+          <textarea name="essay2" id="e2" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">3. Rancang sebuah kampanye sekolah peduli lingkungan! Tentukan: (a) masalah lingkungan yang akan diangkat, (b) tujuan kampanye, (c) target audiens, (d) strategi dan aktivitas, (e) indikator keberhasilan!</p>
+          <textarea name="essay3" id="e3" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">4. Jelaskan bagaimana proyek eco-enzyme, biopori, dan kampanye lingkungan dapat diintegrasikan dengan mata pelajaran (Biologi, Kimia, Agama Islam)! Berikan contoh konkret untuk masing-masing mata pelajaran!</p>
+          <textarea name="essay4" id="e4" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">5. Kaitkan QS. Al-Baqarah [2]: 30 (khalifah) dan HR. Bukhari-Muslim (menanam pohon = sedekah) dengan proyek aksi nyata pelestarian lingkungan! Tuliskan rencana aksi pribadi yang akan kamu lakukan setelah mempelajari pertemuan ini!</p>
+          <textarea name="essay5" id="e5" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+      </div>
+
+      <!-- HASIL -->
+      <div class="hasil" id="hasil">
+        <div class="angka" id="skorTotal">0</div>
+        <div class="rincian" id="rincian"></div>
+        <div class="predikat" id="predikat"></div>
+        <div class="feedback" id="feedback"></div>
+      </div>
+      <div class="status-kirim" id="statusKirim"></div>
+
+      <!-- TOMBOL AKSI -->
+      <div class="aksi">
+        <button type="button" class="btn btn-kirim" onclick="kirimDanLihatHasil()">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+        <button type="button" class="btn btn-hijau" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+        <button type="button" class="btn btn-hijau" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+        <button type="button" class="btn btn-kecil" style="background:#fff;border:2px solid var(--hijau-gelap);color:var(--hijau-gelap)" onclick="kirimEmailDosen()">✉️ KIRIM EMAIL DOSEN</button>
+        <button type="reset" class="btn btn-merah" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="footnav">
+    <a href="16.html">← Pertemuan 16: Pengelolaan Lingkungan Berkelanjutan dan 3R</a> |
+    <a href="#top">↑ Ke Atas</a> |
+    <a href="18.html">Pertemuan 18: UJIAN AKHIR SEMESTER (UAS) →</a>
+  </div>
+
+</div>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <p>© 2026 Monika Eka Putri, S.Pd. — SMA IT ABI CENTER | 📧 <a href="mailto:monikaekaputri23@gmail.com">monikaekaputri23@gmail.com</a><br>
+    Buku BIOLOGI • Bab 2 – Pertemuan 17 dari 18</p>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   UJI FORMATIF — PENILAIAN OTOMATIS + PENGIRIMAN FORMSUBMIT.CO
+   Email tujuan: monikaekaputri23@gmail.com
+   ============================================================ */
+
+const KUNCI_PG = { pg1:'a', pg2:'a', pg3:'b', pg4:'a', pg5:'c', pg6:'b', pg7:'b', pg8:'b', pg9:'b', pg10:'b' };
+
+const KATA_KUNCI = {
+  e1: ['eco-enzyme','fermentasi','limbah organik','gula','air','manfaat','pembersih','pupuk','pestisida','lingkungan','sampah','pengurangan'],
+  e2: ['lubang biopori','resapan air','sampah organik','kompos','tanah','banjir','sekolah','rumah','penerapan','manfaat'],
+  e3: ['kampanye','masalah','tujuan','target','strategi','aktivitas','indikator','keberhasilan','sekolah','lingkungan'],
+  e4: ['integrasi','biologi','kimia','agama islam','fermentasi','reaksi kimia','khalifah','amanah','contoh','konkret'],
+  e5: ['al-baqarah','bukhari','muslim','khalifah','sedekah','pohon','rencana aksi','lingkungan','tindakan','khalifah','amanah','tadabbur']
+};
+
+function hitungSkor(){
+  let benar = 0, detailPG = [];
+  for (const [q,kunci] of Object.entries(KUNCI_PG)){
+    const sel = document.querySelector(`input[name="${q}"]:checked`);
+    const jawab = sel ? sel.value : '(kosong)';
+    const ok = jawab === kunci;
+    if (ok) benar++;
+    detailPG.push(`${q.replace('pg','Soal ')}: ${ok ? '✔️ benar' : '✘ salah (kunci: '+kunci+')'}`);
+  }
+  const skorA = benar * 10;
+
+  let skorB = 0, detailEssay = [];
+  for (const [id,kw] of Object.entries(KATA_KUNCI)){
+    const teks = (document.getElementById(id).value || '').toLowerCase();
+    const cocok = kw.filter(k => teks.includes(k));
+    const s = Math.min(20, Math.round(20 * cocok.length / Math.max(kw.length,1)));
+    skorB += s;
+    detailEssay.push(`${id.toUpperCase().replace('E','Essay ')}: ${s}/20 — kata kunci terdeteksi: ${cocok.length}/${kw.length}`);
+  }
+
+  const total = Math.round((skorA + skorB) / 2);
+  let predikat;
+  if (total >= 90) predikat = 'A — Sangat Kompeten 🌟';
+  else if (total >= 80) predikat = 'B — Kompeten ✅';
+  else if (total >= 70) predikat = 'C — Cukup (perlu penguatan) 📖';
+  else predikat = 'D — Perlu Remedial 🔁';
+
+  return { skorA, skorB, total, predikat, benar, detailPG, detailEssay };
+}
+
+function validasi(){
+  const peringatan = document.getElementById('peringatan');
+  const pesan = [];
+  const nama = document.getElementById('nama').value.trim();
+  const nis = document.getElementById('nis').value.trim();
+  const kelas = document.getElementById('kelas').value;
+  const tanggal = document.getElementById('tanggal').value;
+  if (!nama) pesan.push('Nama Lengkap belum diisi.');
+  if (!nis) pesan.push('NIS/NISN belum diisi.');
+  if (!kelas) pesan.push('Kelas belum dipilih.');
+  if (!tanggal) pesan.push('Tanggal Ujian belum diisi.');
+  for (let i=1;i<=10;i++){ if(!document.querySelector(`input[name="pg${i}"]:checked`)) pesan.push(`Soal PG ${i} belum dijawab.`); }
+  for (let i=1;i<=5;i++){ if((document.getElementById('e'+i).value||'').trim().length < 15) pesan.push(`Essay ${i} belum dijawab (minimal 15 karakter).`); }
+
+  if (pesan.length){
+    peringatan.style.display = 'block';
+    peringatan.innerHTML = '⚠️ Mohon lengkapi data dan jawaban terlebih dahulu!<br>' + pesan.map(p=>'• '+p).join('<br>');
+    peringatan.scrollIntoView({behavior:'smooth', block:'center'});
+    return false;
+  }
+  peringatan.style.display = 'none';
+  return true;
+}
+
+function tampilkanHasil(h){
+  const box = document.getElementById('hasil');
+  box.style.display = 'block';
+  document.getElementById('skorTotal').textContent = h.total;
+  document.getElementById('rincian').innerHTML =
+    `Bagian A (PG): <strong>${h.benar}/10 benar → ${h.skorA}/100</strong> &nbsp;|&nbsp; Bagian B (Essay): <strong>${h.skorB}/100</strong> &nbsp;|&nbsp; Skor Total: <strong>${h.total}/100</strong>`;
+  document.getElementById('predikat').textContent = h.predikat;
+  document.getElementById('feedback').innerHTML =
+    '<strong>📌 Rincian Penilaian:</strong><br>' +
+    h.detailPG.join('<br>') + '<br><br>' + h.detailEssay.join('<br>') +
+    '<br><em>Catatan: skor essay berbasis kata kunci; guru akan memverifikasi ulang jawaban Anda.</em>';
+  box.scrollIntoView({behavior:'smooth', block:'center'});
+}
+
+function siapkanDataTersembunyi(h){
+  document.getElementById('skorAHidden').value = h.skorA;
+  document.getElementById('skorBHidden').value = h.skorB;
+  document.getElementById('skorTotalHidden').value = h.total;
+  document.getElementById('predikatHidden').value = h.predikat;
+  document.getElementById('subjekEmail').value =
+    `Hasil Uji Formatif 17 — ${document.getElementById('nama').value} (${document.getElementById('kelas').value}) — Skor ${h.total}/100`;
+}
+
+function status(msg, ok){
+  const s = document.getElementById('statusKirim');
+  s.style.display = 'block';
+  s.className = 'status-kirim ' + (ok ? 'sukses' : 'gagal');
+  s.innerHTML = msg;
+}
+
+async function kirimDanLihatHasil(){
+  if (!validasi()) return;
+  const h = hitungSkor();
+  tampilkanHasil(h);
+  siapkanDataTersembunyi(h);
+
+  const form = document.getElementById('formUji');
+  const fd = new FormData(form);
+  status('⏳ Mengirim jawaban ke email guru…', true);
+  try {
+    const res = await fetch('https://formsubmit.co/ajax/monikaekaputri23@gmail.com', {
+      method: 'POST', body: fd
+    });
+    const data = await res.json();
+    if (data.success === 'true' || data.success === true) {
+      status('✅ Jawaban berhasil dikirim ke <strong>monikaekaputri23@gmail.com</strong>. Skor Anda telah tersimpan di atas.', true);
+    } else {
+      throw new Error(data.message || 'Gagal');
+    }
+  } catch (err) {
+    status('⚠️ Pengiriman otomatis gagal ('+err.message+'). Skor tetap tampil di layar. Silakan gunakan tombol <strong>KIRIM EMAIL DOSEN</strong> sebagai alternatif.', false);
+  }
+}
+
+function kirimEmailDosen(){
+  if (!validasi()) return;
+  const h = hitungSkor();
+  tampilkanHasil(h);
+  siapkanDataTersembunyi(h);
+  document.getElementById('formUji').submit();
+}
+
+function unduhPDF(){
+  if (!validasi()) return;
+  const h = hitungSkor(); tampilkanHasil(h);
+  setTimeout(() => window.print(), 300);
+}
+
+function unduhSkor(){
+  if (!validasi()) return;
+  const h = hitungSkor(); tampilkanHasil(h);
+  const w = window.open('', '_blank');
+  w.document.write(`<!DOCTYPE html><html><head><title>Skor Uji Formatif 17</title>
+    <style>body{font-family:Segoe UI,Arial;padding:40px;color:#1f2937}
+    .box{border:2px solid #16a34a;border-radius:12px;padding:28px;max-width:640px;margin:auto}
+    h1{color:#14532d;font-size:1.3rem} .skor{font-size:2.6rem;font-weight:800;color:#14532d}
+    table{width:100%;border-collapse:collapse;margin-top:14px} td,th{border:1px solid #d1d5db;padding:8px;font-size:.9rem;text-align:left}</style>
+    </head><body><div class="box">
+    <h1>📊 Skor Uji Formatif — Pertemuan 17: Proyek Aksi Nyata</h1>
+    <p>Buku BIOLOGI — Monika Eka Putri, S.Pd. | SMA IT ABI CENTER</p>
+    <table>
+      <tr><th>Nama</th><td>${document.getElementById('nama').value}</td></tr>
+      <tr><th>NIS/NISN</th><td>${document.getElementById('nis').value}</td></tr>
+      <tr><th>Kelas</th><td>${document.getElementById('kelas').value}</td></tr>
+      <tr><th>Tanggal</th><td>${document.getElementById('tanggal').value}</td></tr>
+      <tr><th>Bagian A (PG)</th><td>${h.skorA}/100</td></tr>
+      <tr><th>Bagian B (Essay)</th><td>${h.skorB}/100</td></tr>
+      <tr><th>Skor Total</th><td class="skor">${h.total}/100</td></tr>
+      <tr><th>Predikat</th><td>${h.predikat}</td></tr>
+    </table>
+    <p style="margin-top:18px;font-size:.8rem;color:#6b7280">Dokumen ini dihasilkan otomatis oleh sistem uji formatif e-book BIOLOGI. Simpan sebagai PDF melalui menu cetak browser (Ctrl/Cmd + P).</p>
+    </div><script>window.print()</script></body></html>`);
+  w.document.close();
+}
+
+function mulaiUlang(){
+  document.getElementById('hasil').style.display = 'none';
+  document.getElementById('statusKirim').style.display = 'none';
+  document.getElementById('peringatan').style.display = 'none';
+  document.querySelectorAll('.opsi.terpilih').forEach(o=>o.classList.remove('terpilih'));
+}
+
+document.querySelectorAll('.opsi input[type=radio]').forEach(r=>{
+  r.addEventListener('change', ()=>{
+    r.closest('.soal').querySelectorAll('.opsi').forEach(o=>o.classList.remove('terpilih'));
+    r.closest('.opsi').classList.add('terpilih');
+  });
+});
+</script>
+
+</body>
+</html>

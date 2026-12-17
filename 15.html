@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 15: Upaya Pelestarian Lingkungan - Konservasi, Reboisasi, dan Perlindungan Habitat — BIOLOGI</title>
+<meta name="description" content="Materi Pertemuan 15 Buku BIOLOGI: Upaya pelestarian lingkungan melalui konservasi in-situ dan ex-situ, reboisasi, rehabilitasi hutan, perlindungan habitat, restorasi ekosistem, serta peran masyarakat adat dalam konservasi.">
+<style>
+  :root{
+    --hijau-gelap:#14532d; --hijau:#16a34a; --hijau-muda:#dcfce7; --krem:#f0fdf4;
+    --teks:#1f2937; --abu:#6b7280; --biru:#e0f2fe; --biru-tks:#075985;
+    --ungu:#f3e8ff; --ungu-tks:#6b21a8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}
+  html{scroll-behavior:smooth}
+  body{color:var(--teks);background:var(--krem);line-height:1.7}
+  a{text-decoration:none}
+  .container{width:min(980px,94%);margin:0 auto}
+
+  nav{position:sticky;top:0;z-index:50;background:rgba(20,83,45,.97);backdrop-filter:blur(6px)}
+  nav .container{display:flex;justify-content:space-between;align-items:center;padding:13px 0;flex-wrap:wrap;gap:8px}
+  .logo{color:#fff;font-weight:800;font-size:1.05rem}
+  .logo span{color:#86efac}
+  nav ul{display:flex;gap:18px;list-style:none;flex-wrap:wrap}
+  nav ul a{color:#d1fae5;font-size:.88rem;font-weight:600;transition:.2s}
+  nav ul a:hover{color:#fff}
+
+  header.bab{background:linear-gradient(135deg,#14532d,#166534 60%,#15803d);color:#fff;padding:64px 0 56px;text-align:center}
+  header.bab .label{display:inline-block;background:rgba(134,239,172,.2);border:1px solid rgba(134,239,172,.6);color:#bbf7d0;padding:5px 18px;border-radius:999px;font-weight:700;font-size:.85rem;margin-bottom:16px}
+  header.bab h1{font-size:clamp(1.6rem,4vw,2.5rem);margin-bottom:12px;line-height:1.25}
+  header.bab p{color:#dcfce7;max-width:680px;margin:0 auto 26px}
+  .btn{display:inline-block;padding:12px 24px;border-radius:10px;font-weight:700;transition:.25s;margin:5px}
+  .btn-primary{background:#86efac;color:#14532d}
+  .btn-primary:hover{background:#bbf7d0;transform:translateY(-2px)}
+  .btn-outline{border:2px solid #86efac;color:#86efac}
+  .btn-outline:hover{background:#86efac;color:#14532d}
+  .btn-kecil{padding:9px 18px;font-size:.85rem}
+
+  main{padding:48px 0}
+  .section{background:#fff;border-radius:14px;padding:34px;margin-bottom:30px;box-shadow:0 6px 20px rgba(20,83,45,.07)}
+  .section h2{color:var(--hijau-gelap);font-size:1.5rem;margin-bottom:16px;padding-bottom:10px;border-bottom:3px solid var(--hijau)}
+  .section h3{color:var(--hijau);font-size:1.15rem;margin:22px 0 10px}
+  .section h4{color:var(--hijau-gelap);font-size:1.02rem;margin:18px 0 8px}
+  .section p{margin-bottom:12px;text-align:justify}
+  .section ul,.section ol{margin:0 0 14px 26px}
+  .section li{margin-bottom:6px}
+  .section strong{color:var(--hijau-gelap)}
+
+  .box{border-radius:12px;padding:20px 22px;margin:18px 0;border-left:6px solid}
+  .box .judul{font-weight:800;margin-bottom:8px}
+  .box-konsep{background:var(--hijau-muda);border-color:var(--hijau)}
+  .box-kasus{background:var(--biru);border-color:var(--biru-tks)}
+  .box-kasus .judul{color:var(--biru-tks)}
+  .box-refleksi{background:var(--ungu);border-color:var(--ungu-tks)}
+  .box-refleksi .judul{color:var(--ungu-tks)}
+  .box-dalil{background:#ecfdf5;border:1px solid #059669;border-left:6px solid #059669}
+  .box-dalil .judul{color:#047857}
+  .box-dalil .arab{font-size:1.35rem;text-align:right;direction:rtl;font-family:'Traditional Arabic','Scheherazade New',serif;line-height:2;margin:8px 0;color:#065f46}
+  .box-dalil .terjemah{font-style:italic;color:#374151}
+  .box-dalil .sumber{font-size:.85rem;color:var(--abu);margin-top:6px}
+  .box-tips{background:#fefce8;border-color:#eab308}
+  .box-tips .judul{color:#a16207}
+  .box-waspada{background:#fef2f2;border-color:#dc2626}
+  .box-waspada .judul{color:#b91c1c}
+  .box-video{background:#111827;color:#e5e7eb;text-align:center;padding:26px}
+  .box-video .judul{color:#fbbf24}
+  .box-video small{color:#9ca3af}
+
+  .tabel-wrap{overflow-x:auto;margin:16px 0}
+  table{width:100%;border-collapse:collapse;font-size:.92rem;background:#fff}
+  th{background:var(--hijau-gelap);color:#fff;padding:11px 12px;text-align:left}
+  td{padding:10px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top}
+  tr:nth-child(even) td{background:#f8fafc}
+  table.kunci td:first-child{font-weight:700;color:var(--hijau-gelap)}
+
+  .uji{background:#fff;border-radius:14px;padding:34px;box-shadow:0 6px 20px rgba(20,83,45,.1);border-top:6px solid var(--hijau-gelap)}
+  .uji h2{color:var(--hijau-gelap);text-align:center;font-size:1.5rem;margin-bottom:6px}
+  .uji .sub{text-align:center;color:var(--abu);font-size:.9rem;margin-bottom:22px}
+  .fieldset{border:2px solid var(--hijau-muda);border-radius:12px;padding:20px;margin-bottom:22px}
+  .fieldset legend{font-weight:800;color:var(--hijau-gelap);padding:0 10px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font-weight:600;font-size:.9rem;margin-bottom:5px;color:#374151}
+  input[type=text],input[type=date],select,textarea{width:100%;padding:11px 13px;border:1.5px solid #d1d5db;border-radius:8px;font-size:.95rem;font-family:inherit;background:#fff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--hijau);box-shadow:0 0 0 3px rgba(22,163,74,.15)}
+  textarea{min-height:90px;resize:vertical}
+  .soal{margin-bottom:20px;padding-bottom:14px;border-bottom:1px dashed #e5e7eb}
+  .soal p.tanya{font-weight:600;margin-bottom:10px}
+  .opsi{display:block;margin-bottom:7px;padding:9px 13px;border:1.5px solid #e5e7eb;border-radius:8px;cursor:pointer;transition:.15s;font-size:.93rem}
+  .opsi:hover{border-color:var(--hijau);background:var(--krem)}
+  .opsi input{margin-right:10px;accent-color:var(--hijau)}
+  .opsi.terpilih{border-color:var(--hijau);background:var(--hijau-muda)}
+  .wajib{color:#dc2626}
+  .peringatan{display:none;background:#fef2f2;border:1.5px solid #fca5a5;color:#b91c1c;padding:14px 18px;border-radius:10px;margin-bottom:18px;font-weight:600}
+  .hasil{display:none;background:var(--hijau-muda);border:2px solid var(--hijau);border-radius:12px;padding:24px;margin:20px 0;text-align:center}
+  .hasil .angka{font-size:3rem;font-weight:800;color:var(--hijau-gelap)}
+  .hasil .rincian{color:#374151;margin:8px 0}
+  .hasil .predikat{display:inline-block;background:var(--hijau-gelap);color:#fff;padding:6px 20px;border-radius:999px;font-weight:700;margin-top:8px}
+  .hasil .feedback{text-align:left;margin-top:16px;font-size:.9rem;background:#fff;border-radius:10px;padding:16px}
+  .aksi{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
+  .aksi .btn{margin:0;font-size:.9rem}
+  .btn-kirim{background:var(--hijau-gelap);color:#fff}
+  .btn-kirim:hover{background:#166534}
+  .btn-hijau{background:var(--hijau);color:#fff}
+  .btn-hijau:hover{background:#15803d}
+  .btn-merah{background:#fff;border:2px solid #dc2626;color:#dc2626}
+  .btn-merah:hover{background:#dc2626;color:#fff}
+  .status-kirim{display:none;margin-top:14px;padding:12px 16px;border-radius:10px;font-weight:600;text-align:center}
+  .sukses{background:#dcfce7;color:#166534;border:1.5px solid #86efac}
+  .gagal{background:#fef2f2;color:#b91c1c;border:1.5px solid #fca5a5}
+
+  .footnav{text-align:center;margin:34px 0;font-size:.95rem}
+  .footnav a{color:var(--hijau-gelap);font-weight:700}
+  .footnav a:hover{text-decoration:underline}
+
+  footer.site{background:#0f2e1c;color:#9ca3af;text-align:center;padding:28px 0;font-size:.85rem}
+  footer.site a{color:#86efac}
+
+  @media(max-width:700px){.grid2{grid-template-columns:1fr}}
+  @media print{
+    nav,.btn,header.bab .aksi-top,.footnav,.aksi,.status-kirim,.peringatan{display:none!important}
+    .section,.uji{box-shadow:none;border:1px solid #ddd}
+    body{background:#fff}
+  }
+</style>
+</head>
+<body id="top">
+
+<nav>
+  <div class="container">
+    <div class="logo">🌿 BIOLOGI <span>— SMA IT ABI CENTER</span></div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+      <li><a href="respon-pembaca.html" target="_blank">Respon Pembaca</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="bab">
+  <div class="container">
+    <span class="label">📗 BAB 2 • Pertemuan 15 dari 18</span>
+    <h1>Upaya Pelestarian Lingkungan: Konservasi, Reboisasi, dan Perlindungan Habitat</h1>
+    <p>Mempelajari berbagai upaya pelestarian lingkungan melalui konservasi in-situ dan ex-situ, reboisasi dan rehabilitasi hutan, perlindungan habitat (taman nasional, cagar alam, suaka margasatwa), restorasi ekosistem, serta peran masyarakat adat dalam konservasi — dilengkapi studi kasus Indonesia dan perspektif Islam tentang tanggung jawab khalifah.</p>
+    <div class="aksi-top">
+      <a class="btn btn-outline btn-kecil" href="14.html">← Pertemuan 14</a>
+      <a class="btn btn-primary btn-kecil" href="#sub1">📖 Mulai Membaca</a>
+      <a class="btn btn-outline btn-kecil" href="16.html">Pertemuan 16 →</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="container">
+
+  <!-- PENDAHULUAN -->
+  <div class="section">
+    <h2>Pendahuluan</h2>
+    <p>Pada pertemuan sebelumnya, kita telah mempelajari kerusakan lingkungan dan penurunan keanekaragaman hayati. Jika pertemuan itu berfokus pada <em>masalah</em>, maka pertemuan ini berfokus pada <strong>solusi</strong> — berbagai upaya yang dapat dilakukan untuk melestarikan lingkungan dan memulihkan keanekaragaman hayati yang telah rusak.</p>
+    <p><strong>Pelestarian lingkungan</strong> adalah serangkaian upaya untuk menjaga, melindungi, dan memulihkan kualitas lingkungan serta keanekaragaman hayati agar tetap berfungsi dan berkelanjutan. Upaya ini mencakup <strong>konservasi</strong> (perlindungan spesies dan habitat), <strong>reboisasi</strong> (penanaman kembali hutan), <strong>rehabilitasi</strong> (pemulihan ekosistem yang rusak), dan <strong>perlindungan habitat</strong> (penetapan kawasan lindung).</p>
+    <p>Indonesia, sebagai negara megabiodiversitas, memiliki tanggung jawab besar untuk melestarikan kekayaan alamnya. Berbagai upaya konservasi telah dilakukan, mulai dari penetapan taman nasional, program reboisasi, hingga pelibatan masyarakat adat dalam pengelolaan hutan. Namun, tantangan masih sangat besar: deforestasi, perburuan liar, dan perubahan iklim terus mengancam kelestarian alam.</p>
+    <p>Pertemuan ini akan membahas berbagai strategi pelestarian lingkungan, dilengkapi studi kasus nyata dari Indonesia, teknologi konservasi modern, serta perspektif Islam tentang tanggung jawab manusia sebagai khalifah dalam menjaga kelestarian alam.</p>
+
+    <div class="box box-video">
+      <div class="judul">🎬 Video: Upaya Pelestarian Lingkungan di Indonesia</div>
+      <p>Saksikan berbagai upaya konservasi dan reboisasi yang dilakukan di Indonesia untuk melestarikan keanekaragaman hayati.</p>
+      <small>Sumber: Youtube / Kanal Pendidikan Biologi</small>
+    </div>
+
+    <div class="box box-konsep">
+      <div class="judul">🔑 Konsep Kunci</div>
+      <p><strong>Konservasi:</strong> Upaya perlindungan, pengawetan, dan pengelolaan sumber daya alam dan keanekaragaman hayati.</p>
+      <p><strong>Konservasi In-situ:</strong> Perlindungan spesies di habitat aslinya (taman nasional, cagar alam, suaka margasatwa).</p>
+      <p><strong>Konservasi Ex-situ:</strong> Perlindungan spesies di luar habitat aslinya (kebun binatang, kebun raya, bank benih).</p>
+      <p><strong>Reboisasi:</strong> Penanaman kembali hutan yang telah gundul atau rusak dengan jenis pohon yang sesuai.</p>
+      <p><strong>Rehabilitasi:</strong> Pemulihan ekosistem yang rusak agar kembali berfungsi secara ekologis.</p>
+      <p><strong>Restorasi Ekosistem:</strong> Upaya mengembalikan ekosistem ke kondisi aslinya atau mendekati aslinya.</p>
+      <p><strong>Hutan Adat:</strong> Hutan yang dikelola oleh masyarakat adat berdasarkan kearifan lokal dan hukum adat.</p>
+      <p><strong>Ekowisata:</strong> Pariwisata yang bertanggung jawab terhadap lingkungan dan mendukung konservasi.</p>
+    </div>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 1: Keberhasilan Konservasi Komodo di Taman Nasional Komodo</div>
+      <p>Komodo (<em>Varanus komodoensis</em>) adalah kadal terbesar di dunia yang hanya ditemukan di Indonesia (Pulau Komodo, Rinca, Flores, Gili Motang, dan Padar). Pada 1980, Taman Nasional Komodo didirikan untuk melindungi spesies ini. Berkat upaya konservasi intensif—patroli anti-perburuan, penelitian populasi, dan ekowisata terkontrol—populasi komodo stabil di sekitar 3.000 individu. Pada 2012, UNESCO menetapkan Taman Nasional Komodo sebagai Situs Warisan Dunia.</p>
+      <p><strong>Pembelajaran:</strong> Konservasi yang berhasil memerlukan komitmen jangka panjang, penegakan hukum, penelitian ilmiah, dan pelibatan masyarakat lokal melalui ekowisata.</p>
+    </div>
+
+    <div class="box box-refleksi">
+      <div class="judul">💭 Refleksi & Tadabbur: Menanam Pohon adalah Sedekah Jariyah</div>
+      <p>Rasulullah ﷺ bersabda: <em>"Tidaklah seorang muslim menanam tanaman atau menanam pohon, kemudian burung, manusia, atau hewan memakan darinya, melainkan itu menjadi sedekah baginya."</em> (HR. Bukhari no. 2320 & Muslim no. 1553). Hadits ini menunjukkan bahwa pelestarian lingkungan—termasuk reboisasi dan konservasi—adalah ibadah yang pahalanya terus mengalir. Setiap pohon yang ditanam, setiap spesies yang dilindungi, adalah investasi untuk generasi mendatang dan bentuk syukur kepada Allah.</p>
+    </div>
+  </div>
+
+  <!-- 1.1 -->
+  <div class="section" id="sub1">
+    <h2>1.1 Landasan Teoretis: Filosofi dan Prinsip Konservasi</h2>
+
+    <h3>1.1.1 Definisi dan Tujuan Konservasi</h3>
+    <p>Menurut <strong>UU No. 5 Tahun 1990 tentang Konservasi Sumber Daya Alam Hayati dan Ekosistemnya</strong>, konservasi sumber daya alam hayati adalah pengelolaan sumber daya alam hayati yang pemanfaatannya dilakukan secara bijaksana untuk menjamin kesinambungan persediaannya dengan tetap memelihara dan meningkatkan kualitas keanekaragaman dan nilainya.</p>
+    <p>Tujuan konservasi:</p>
+    <ul>
+      <li><strong>Perlindungan:</strong> Melindungi spesies dan habitat dari kepunahan dan kerusakan.</li>
+      <li><strong>Pengawetan:</strong> Menjaga keanekaragaman genetik, spesies, dan ekosistem.</li>
+      <li><strong>Pemanfaatan Berkelanjutan:</strong> Memanfaatkan sumber daya alam secara bijaksana tanpa mengorbankan kebutuhan generasi mendatang.</li>
+    </ul>
+
+    <h3>1.1.2 Sejarah Konservasi di Indonesia</h3>
+    <ul>
+      <li><strong>1910-an:</strong> Pemerintah kolonial Belanda menetapkan cagar alam pertama (Cagar Alam Ujung Kulon, 1921).</li>
+      <li><strong>1980:</strong> Pendirian Taman Nasional Komodo.</li>
+      <li><strong>1990:</strong> UU No. 5 Tahun 1990 tentang Konservasi Sumber Daya Alam Hayati.</li>
+      <li><strong>2004:</strong> Indonesia meratifikasi Convention on Biological Diversity (CBD).</li>
+      <li><strong>2014:</strong> Pengakuan hutan adat melalui Putusan MK No. 35/PUU-X/2012.</li>
+      <li><strong>2020-an:</strong> Fokus pada restorasi ekosistem dan konservasi berbasis masyarakat.</li>
+    </ul>
+
+    <h3>1.1.3 Prinsip-Prinsip Konservasi</h3>
+    <ul>
+      <li><strong>Keberlanjutan (Sustainability):</strong> Konservasi harus menjamin ketersediaan sumber daya untuk generasi mendatang.</li>
+      <li><strong>Partisipasi Masyarakat:</strong> Melibatkan masyarakat lokal dalam perencanaan dan pelaksanaan konservasi.</li>
+      <li><strong>Berbasis Ilmu Pengetahuan:</strong> Keputusan konservasi harus didasarkan pada data dan penelitian ilmiah.</li>
+      <li><strong>Precautionary Principle:</strong> Jika ada ancaman kerusakan serius, ketiadaan kepastian ilmiah tidak boleh menjadi alasan untuk menunda tindakan pencegahan.</li>
+      <li><strong>Keadilan Lingkungan:</strong> Manfaat konservasi harus dinikmati secara adil oleh semua pihak.</li>
+    </ul>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 1 — Bumi sebagai Amanah</div>
+      <div class="arab">إِنَّا عَرَضْنَا الْأَمَانَةَ عَلَى السَّمَاوَاتِ وَالْأَرْضِ وَالْجِبَالِ فَأَبَيْنَ أَنْ يَحْمِلْنَهَا وَأَشْفَقْنَ مِنْهَا وَحَمَلَهَا الْإِنْسَانُ</div>
+      <p class="terjemah">"Sesungguhnya Kami telah mengemukakan amanat kepada langit, bumi dan gunung-gunung, maka semuanya enggan untuk memikul amanat itu dan mereka khawatir akan mengkhianatinya, dan dipikullah amanat itu oleh manusia." (QS. Al-Ahzab [33]: 72)</p>
+      <p class="sumber">Menjaga kelestarian lingkungan adalah bagian dari amanah yang dipikul manusia. Mengkhianati amanah ini berarti gagal memenuhi tanggung jawab sebagai khalifah di bumi.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 2 — Larangan Merusak Lingkungan</div>
+      <div class="arab">وَلَا تُفْسِدُوا فِي الْأَرْضِ بَعْدَ إِصْلَاحِهَا</div>
+      <p class="terjemah">"Dan janganlah kamu membuat kerusakan di muka bumi, sesudah (Allah) memperbaikinya." (QS. Al-A'raf [7]: 56)</p>
+      <p class="sumber">Ayat ini adalah larangan eksplisit terhadap kerusakan lingkungan. Konservasi dan reboisasi adalah bentuk "memperbaiki" bumi yang telah Allah ciptakan dalam keseimbangan sempurna.</p>
+    </div>
+  </div>
+
+  <!-- 1.2 -->
+  <div class="section">
+    <h2>1.2 Konservasi In-situ: Perlindungan di Habitat Asli</h2>
+    <p><strong>Konservasi in-situ</strong> adalah perlindungan spesies dan ekosistem di habitat aslinya. Ini adalah strategi konservasi paling efektif karena melindungi seluruh ekosistem, bukan hanya spesies tertentu.</p>
+
+    <h3>1.2.1 Kawasan Konservasi di Indonesia</h3>
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Jenis Kawasan</th><th>Tujuan</th><th>Contoh di Indonesia</th><th>Spesies yang Dilindungi</th></tr>
+        <tr><td>Taman Nasional</td><td>Melindungi ekosistem utuh untuk penelitian, pendidikan, dan ekowisata</td><td>TN Komodo, TN Ujung Kulon, TN Kerinci Seblat, TN Lorentz</td><td>Komodo, badak Jawa, harimau Sumatra, cendrawasih</td></tr>
+        <tr><td>Cagar Alam</td><td>Melindungi spesies tertentu dan habitatnya</td><td>CA Pananjung Pangandaran, CA Tangkoko</td><td>Badak Jawa, tarsius, yaki</td></tr>
+        <tr><td>Suaka Margasatwa</td><td>Melindungi satwa liar dan habitatnya</td><td>SM Way Kambas, SM Gunung Leuser</td><td>Gajah Sumatra, orangutan, badak Sumatra</td></tr>
+        <tr><td>Taman Hutan Raya</td><td>Koleksi tumbuhan dan satwa untuk pendidikan</td><td>Tahura Ir. H. Djuanda (Bandung), Tahura Ngurah Rai (Bali)</td><td>Berbagai spesies tumbuhan dan satwa lokal</td></tr>
+        <tr><td>Taman Wisata Alam</td><td>Untuk pariwisata alam dan rekreasi</td><td>TWA Kawah Putih, TWA Danau Toba</td><td>Ekosistem danau vulkanik, hutan tropis</td></tr>
+      </table>
+    </div>
+
+    <h3>1.2.2 Pengelolaan Kawasan Konservasi</h3>
+    <p>Pengelolaan kawasan konservasi yang efektif memerlukan:</p>
+    <ul>
+      <li><strong>Patroli dan Penegakan Hukum:</strong> Mencegah perburuan liar, penebangan liar, dan aktivitas ilegal lainnya.</li>
+      <li><strong>Penelitian dan Monitoring:</strong> Memantau populasi spesies dan kesehatan ekosistem.</li>
+      <li><strong>Pengembangan Ekowisata:</strong> Menghasilkan pendapatan untuk konservasi sambil mengedukasi pengunjung.</li>
+      <li><strong>Pelibatan Masyarakat:</strong> Melibatkan masyarakat lokal dalam pengelolaan dan memberikan manfaat ekonomi.</li>
+      <li><strong>Kerjasama Internasional:</strong> Untuk spesies migran dan kawasan lintas batas.</li>
+    </ul>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 2: Konservasi Orangutan di Tanjung Puting</div>
+      <p>Taman Nasional Tanjung Puting di Kalimantan Tengah adalah salah satu pusat konservasi orangutan terbesar di dunia. Didirikan pada 1982, taman nasional ini memiliki program rehabilitasi orangutan yang telah berhasil melepasliarkan ratusan orangutan ke alam liar. Program ini melibatkan: (1) Penyelamatan orangutan dari perdagangan liar; (2) Rehabilitasi di pusat rehabilitasi; (3) Pelepasliaran bertahap ke hutan; (4) Monitoring pasca-lepasliar.</p>
+      <p><strong>Hasil:</strong> Populasi orangutan di Tanjung Puting stabil di sekitar 6.000 individu. Ekowisata orangutan juga memberikan penghasilan bagi masyarakat lokal.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 3 — Setiap Makhluk adalah Umat</div>
+      <div class="arab">وَمَا مِنْ دَابَّةٍ فِي الْأَرْضِ وَلَا طَائِرٍ يَطِيرُ بِجَنَاحَيْهِ إِلَّا أُمَمٌ أَمْثَالُكُمْ</div>
+      <p class="terjemah">"Dan tidak ada suatu binatang melata pun di bumi melainkan Allah-lah yang memberi rezekinya, dan burung-burung yang terbang dengan sayapnya, melainkan mereka adalah umat-umat (komunitas) seperti kamu." (QS. Al-An'am [6]: 38)</p>
+      <p class="sumber">Setiap spesies adalah "umat" yang memiliki hak untuk hidup dan menjalankan peran ekologisnya. Konservasi in-situ adalah bentuk penghormatan terhadap hak-hak ini.</p>
+    </div>
+  </div>
+
+  <!-- 1.3 -->
+  <div class="section">
+    <h2>1.3 Konservasi Ex-situ: Perlindungan di Luar Habitat Asli</h2>
+    <p><strong>Konservasi ex-situ</strong> adalah perlindungan spesies di luar habitat aslinya. Strategi ini digunakan ketika habitat asli terlalu rusak atau terancam untuk mendukung kelangsungan hidup spesies.</p>
+
+    <h3>1.3.1 Bentuk-bentuk Konservasi Ex-situ</h3>
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Bentuk Konservasi</th><th>Fungsi</th><th>Contoh di Indonesia</th><th>Spesies yang Dikonservasi</th></tr>
+        <tr><td>Kebun Binatang</td><td>Penangkaran, edukasi, penelitian</td><td>Taman Safari Indonesia, Kebun Binatang Ragunan, Surabaya Zoo</td><td>Harimau Sumatra, orangutan, komodo, badak</td></tr>
+        <tr><td>Kebun Raya</td><td>Koleksi tumbuhan, penelitian, edukasi</td><td>Kebun Raya Bogor, Cibodas, Bali, Purwodadi</td><td>Rafflesia, anggrek endemik, tumbuhan obat</td></tr>
+        <tr><td>Bank Benih</td><td>Penyimpanan benih untuk masa depan</td><td>Bank Benih LIPI, International Rice Research Institute</td><td>Padi lokal, tumbuhan langka</td></tr>
+        <tr><td>Akuarium dan Taman Laut</td><td>Konservasi spesies akuatik</td><td>Aquarium Jakarta, Taman Laut Bunaken, Wakatobi</td><td>Terumbu karang, ikan endemik, penyu</td></tr>
+        <tr><td>Pusat Rehabilitasi</td><td>Rehabilitasi satwa sebelum lepasliar</td><td>Pusat Rehabilitasi Orangutan Tanjung Puting, Sumatran Rhino Sanctuary</td><td>Orangutan, badak Sumatra, gajah</td></tr>
+      </table>
+    </div>
+
+    <h3>1.3.2 Kelebihan dan Kekurangan Konservasi Ex-situ</h3>
+    <div class="tabel-wrap">
+      <table class="kunci">
+        <tr><th>Aspek</th><th>Kelebihan</th><th>Kekurangan</th></tr>
+        <tr><td>Perlindungan</td><td>Spesies terlindungi dari ancaman di alam liar</td><td>Tidak melindungi habitat alami</td></tr>
+        <tr><td>Penangkaran</td><td>Dapat meningkatkan populasi spesies terancam</td><td>Risiko hilangnya perilaku alami</td></tr>
+        <tr><td>Edukasi</td><td>Meningkatkan kesadaran masyarakat</td><td>Biaya operasional tinggi</td></tr>
+        <tr><td>Penelitian</td><td>Memudahkan penelitian dan pemantauan</td><td>Kondisi tidak sepenuhnya alami</td></tr>
+        <tr><td>Lepasliar</td><td>Dapat melepasliarkan spesies ke habitat asli</td><td>Tingkat keberhasilan lepasliar bervariasi</td></tr>
+      </table>
+    </div>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 3: Sumatran Rhino Sanctuary di Way Kambas</div>
+      <p>Pada 2011, Indonesia mendirikan <strong>Sumatran Rhino Sanctuary (SRS)</strong> di Taman Nasional Way Kambas, Lampung, untuk menyelamatkan badak Sumatra dari kepunahan. SRS adalah fasilitas semi-alam seluas 100 hektar di mana badak Sumatra dapat hidup dalam lingkungan yang mendekati habitat alami mereka sambil mendapat perawatan medis dan program penangkaran.</p>
+      <p><strong>Hasil:</strong> Pada 2022, seekor anak badak Sumatra bernama <strong>Andatu</strong> lahir di SRS—kelahiran pertama badak Sumatra di penangkaran dalam lebih dari 30 tahun. Ini adalah harapan baru untuk spesies yang hanya tersisa ~80 individu di alam liar.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 4 — Umat Islam Seperti Satu Tubuh</div>
+      <p class="terjemah" style="font-style:normal">Rasulullah ﷺ bersabda: <em>"Perumpamaan orang-orang mukmin dalam saling mencintai, saling mengasihi, dan saling menyayangi adalah seperti satu tubuh. Apabila satu anggota tubuh sakit, maka seluruh tubuh akan ikut merasakan demam dan tidak bisa tidur."</em> (HR. Muslim no. 2586)</p>
+      <p class="sumber">Hadits ini dapat dianalogikan dengan ekosistem: jika satu spesies "sakit" (terancam punah), seluruh ekosistem "merasakan demam" (terganggu). Konservasi ex-situ adalah upaya "mengobati" spesies yang sakit agar ekosistem tetap sehat.</p>
+    </div>
+  </div>
+
+  <!-- 1.4 -->
+  <div class="section">
+    <h2>1.4 Reboisasi dan Rehabilitasi Hutan</h2>
+    <p><strong>Reboisasi</strong> adalah penanaman kembali hutan yang telah gundul atau rusak dengan jenis pohon yang sesuai. <strong>Rehabilitasi hutan</strong> adalah upaya memulihkan fungsi ekologis hutan yang telah rusak.</p>
+
+    <h3>1.4.1 Tahapan Reboisasi</h3>
+    <ol>
+      <li><strong>Survei dan Perencanaan:</strong> Mengidentifikasi area yang perlu direboisasi, jenis tanah, iklim, dan spesies pohon yang sesuai.</li>
+      <li><strong>Persiapan Lahan:</strong> Membersihkan lahan dari semak belukar, membuat terasering di lahan miring untuk mencegah erosi.</li>
+      <li><strong>Pembibitan:</strong> Menyiapkan bibit pohon di pembibitan (nursery) selama 6-12 bulan.</li>
+      <li><strong>Penanaman:</strong> Menanam bibit pada musim hujan dengan jarak tanam yang sesuai.</li>
+      <li><strong>Pemeliharaan:</strong> Penyiraman, pemupukan, penyiangan gulma, dan perlindungan dari hama selama 2-3 tahun pertama.</li>
+      <li><strong>Monitoring:</strong> Memantau pertumbuhan dan kesehatan pohon secara berkala.</li>
+    </ol>
+
+    <h3>1.4.2 Jenis-jenis Reboisasi</h3>
+    <ul>
+      <li><strong>Reboisasi Monokultur:</strong> Menanam satu jenis pohon (misal: pinus, eukaliptus). Cepat tumbuh tetapi kurang beragam secara ekologis.</li>
+      <li><strong>Reboisasi Polikultur:</strong> Menanam berbagai jenis pohon asli (native species). Lebih lambat tetapi lebih kaya secara ekologis.</li>
+      <li><strong>Agroforestri:</strong> Menggabungkan pohon dengan tanaman pertanian. Memberikan manfaat ekonomi dan ekologis.</li>
+      <li><strong>Silvopasture:</strong> Menggabungkan pohon dengan padang rumput untuk peternakan.</li>
+    </ul>
+
+    <h3>1.4.3 Rehabilitasi Ekosistem</h3>
+    <p>Rehabilitasi ekosistem lebih luas dari reboisasi—tidak hanya menanam pohon, tetapi memulihkan seluruh fungsi ekosistem:</p>
+    <ul>
+      <li><strong>Restorasi Lahan Gambut:</strong> Membendung saluran drainase untuk menggenangi gambut kembali, mencegah kebakaran dan emisi CO₂.</li>
+      <li><strong>Restorasi Mangrove:</strong> Menanam kembali mangrove di pesisir untuk melindungi pantai dari abrasi dan tsunami.</li>
+      <li><strong>Restorasi Terumbu Karang:</strong> Transplantasi karang, pembuatan terumbu buatan, pengurangan polusi.</li>
+      <li><strong>Restorasi Sungai:</strong> Menanam vegetasi riparian, mengurangi polusi, mengembalikan aliran alami.</li>
+    </ul>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 4: Reboisasi Pasca Erupsi Gunung Merapi</div>
+      <p>Setelah erupsi besar Gunung Merapi pada 2010, ribuan hektar hutan di lereng Merapi rusak akibat awan panas dan lahar. Pemerintah Indonesia bersama masyarakat lokal melakukan program reboisasi masif: menanam pohon asli (puspa, saninten, rasamala) di lahan yang rusak. Setelah 10 tahun, hutan mulai pulih, erosi berkurang, dan mata air kembali mengalir.</p>
+      <p><strong>Pembelajaran:</strong> Reboisasi dengan spesies asli (native) lebih efektif untuk restorasi ekosistem daripada monokultur. Keterlibatan masyarakat lokal adalah kunci keberhasilan.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 5 — Menanam Pohon adalah Sedekah Jariyah</div>
+      <p class="terjemah" style="font-style:normal">Rasulullah ﷺ bersabda: <em>"Tidaklah seorang muslim menanam tanaman atau menanam pohon, kemudian burung, manusia, atau hewan memakan darinya, melainkan itu menjadi sedekah baginya."</em> (HR. Bukhari no. 2320 & Muslim no. 1553)</p>
+      <p class="sumber">Reboisasi adalah bentuk sedekah jariyah yang pahalanya terus mengalir. Setiap pohon yang ditanam akan memberikan manfaat (oksigen, buah, habitat) selama ratusan tahun, bahkan setelah penanamnya meninggal.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 6 — Perintah untuk Memperbaiki Kerusakan</div>
+      <div class="arab">إِنَّ اللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا مَا بِأَنْفُسِهِمْ</div>
+      <p class="terjemah">"Sesungguhnya Allah tidak akan mengubah keadaan suatu kaum sehingga mereka mengubah keadaan yang ada pada diri mereka sendiri." (QS. Ar-Ra'd [13]: 11)</p>
+      <p class="sumber">Ayat ini mengajarkan bahwa perubahan (termasuk restorasi lingkungan) harus dimulai dari diri sendiri dan tindakan nyata. Reboisasi dan konservasi adalah bentuk "mengubah keadaan" untuk memperbaiki kerusakan.</p>
+    </div>
+  </div>
+
+  <!-- 1.5 -->
+  <div class="section">
+    <h2>1.5 Perlindungan Habitat dan Peran Masyarakat Adat</h2>
+
+    <h3>1.5.1 Perlindungan Habitat</h3>
+    <p>Perlindungan habitat adalah upaya menjaga kawasan penting agar tetap utuh dan berfungsi sebagai tempat hidup spesies. Bentuknya meliputi:</p>
+    <ul>
+      <li><strong>Kawasan Lindung:</strong> Hutan lindung, daerah aliran sungai (DAS) hulu, zona penyangga taman nasional.</li>
+      <li><strong>Koridor Satwa:</strong> Jalur penghubung antar habitat yang memungkinkan satwa bermigrasi dan bertukar genetik.</li>
+      <li><strong>Zona Penyangga:</strong> Area di sekitar kawasan konservasi yang dikelola untuk mengurangi dampak aktivitas manusia.</li>
+      <li><strong>Marine Protected Areas (MPA):</strong> Kawasan laut yang dilindungi untuk konservasi biota laut.</li>
+    </ul>
+
+    <h3>1.5.2 Peran Masyarakat Adat dalam Konservasi</h3>
+    <p>Masyarakat adat di Indonesia telah mengelola hutan dan sumber daya alam secara berkelanjutan selama ribuan tahun. Kearifan lokal mereka seringkali lebih efektif daripada pendekatan konservasi modern:</p>
+    <ul>
+      <li><strong>Hutan Adat:</strong> Hutan yang dikelola oleh masyarakat adat berdasarkan hukum adat. Contoh: Hutan Adat Kasepuhan di Banten, Hutan Adat Dayak di Kalimantan.</li>
+      <li><strong>Sasi:</strong> Sistem larangan mengambil hasil alam tertentu pada waktu tertentu di Maluku dan Papua.</li>
+      <li><strong>Subak:</strong> Sistem pengelolaan air dan pertanian di Bali yang diakui UNESCO.</li>
+      <li><strong>Tumou Towa:</strong> Sistem pengelolaan hutan oleh masyarakat Toraja.</li>
+    </ul>
+
+    <h3>1.5.3 Pengakuan Hutan Adat</h3>
+    <p>Pada 2013, Mahkamah Konstitusi (MK) mengeluarkan Putusan No. 35/PUU-X/2012 yang mengakui hutan adat sebagai hak masyarakat adat, bukan lagi hutan negara. Hingga 2023, pemerintah telah mengakui lebih dari <strong>2 juta hektar hutan adat</strong> di seluruh Indonesia.</p>
+
+    <div class="tabel-wrap">
+      <table class="kunci">
+        <tr><th>Aspek</th><th>Konservasi Modern</th><th>Konservasi Berbasis Masyarakat Adat</th></tr>
+        <tr><td>Pendekatan</td><td>Top-down (dari pemerintah)</td><td>Bottom-up (dari masyarakat)</td></tr>
+        <tr><td>Pengetahuan</td><td>Berbasis ilmu pengetahuan Barat</td><td>Berbasis kearifan lokal</td></tr>
+        <tr><td>Pengelolaan</td><td>Oleh pemerintah/BKSDA</td><td>Oleh masyarakat adat</td></tr>
+        <tr><td>Keberlanjutan</td><td>Tergantung pendanaan pemerintah</td><td>Terintegrasi dengan budaya dan kehidupan sehari-hari</td></tr>
+        <tr><td>Keberhasilan</td><td>Bervariasi</td><td>Seringkali lebih berkelanjutan</td></tr>
+      </table>
+    </div>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 5: Hutan Adat Kasepuhan di Banten</div>
+      <p>Masyarakat adat Kasepuhan di Banten Selatan telah mengelola hutan seluas 12.000 hektar selama ratusan tahun dengan sistem <em>leuweung titipan</em> (hutan titipan) dan <em>leuweung balad</em> (hutan masyarakat). Mereka memiliki aturan ketat: tidak boleh menebang pohon di hutan titipan, hanya boleh mengambil hasil hutan secukupnya, dan harus melakukan ritual sebelum membuka lahan.</p>
+      <p><strong>Hasil:</strong> Hutan Kasepuhan tetap lestari meskipun surrounded oleh area yang mengalami deforestasi. Keanekaragaman hayati tinggi, mata air terjaga, dan masyarakat hidup sejahtera.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 7 — Bumi untuk Seluruh Makhluk</div>
+      <div class="arab">وَالْأَرْضَ وَضَعَهَا لِلْأَنَامِ</div>
+      <p class="terjemah">"Dan Allah telah meratakan bumi untuk makhluk(-Nya)." (QS. Ar-Rahman [55]: 10)</p>
+      <p class="sumber">Bumi disediakan untuk seluruh makhluk, bukan hanya manusia. Masyarakat adat yang mengelola hutan dengan bijaksana adalah contoh nyata penghormatan terhadap hak seluruh makhluk untuk hidup di bumi.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 8 — Keseimbangan dalam Penciptaan</div>
+      <div class="arab">وَالْأَرْضَ مَدَدْنَاهَا وَأَلْقَيْنَا فِيهَا رَوَاسِيَ وَأَنْبَتْنَا فِيهَا مِنْ كُلِّ شَيْءٍ مَوْزُونٍ</div>
+      <p class="terjemah">"Dan Kami telah menghamparkan bumi dan menjadikan padanya gunung-gunung yang kokoh dan Kami tumbuhkan padanya segala sesuatu menurut ukuran." (QS. Al-Hijr [15]: 19)</p>
+      <p class="sumber">Kata <em>mawzun</em> (terukur/berkeseimbangan) menunjukkan bahwa Allah menciptakan alam dengan keseimbangan sempurna. Konservasi dan reboisasi adalah upaya manusia untuk memelihara keseimbangan ini.</p>
+    </div>
+  </div>
+
+  <!-- 1.6 -->
+  <div class="section">
+    <h2>1.6 Teknologi dan Inovasi dalam Konservasi</h2>
+    <p>Teknologi modern semakin mendukung upaya konservasi:</p>
+
+    <h3>1.6.1 Teknologi Pemantauan</h3>
+    <ul>
+      <li><strong>Camera Trap:</strong> Kamera otomatis yang dipicu oleh gerakan satwa untuk memantau populasi.</li>
+      <li><strong>Drone:</strong> Untuk pemetaan hutan, monitoring deforestasi, dan penanaman bibit di area sulit dijangkau.</li>
+      <li><strong>Satellite Imagery:</strong> Citra satelit untuk memantau perubahan tutupan hutan secara real-time (Global Forest Watch).</li>
+      <li><strong>GPS Collar:</strong> Kalung GPS pada satwa untuk melacak pergerakan dan habitat.</li>
+      <li><strong>DNA Barcoding:</strong> Identifikasi spesies melalui analisis DNA untuk memerangi perdagangan satwa liar.</li>
+    </ul>
+
+    <h3>1.6.2 Teknologi Restorasi</h3>
+    <ul>
+      <li><strong>Drone Seed Planting:</strong> Drone yang menembakkan bibit ke tanah untuk reboisasi skala besar.</li>
+      <li><strong>3D Printed Coral Reefs:</strong> Terumbu karang buatan dari cetakan 3D untuk restorasi terumbu karang.</li>
+      <li><strong>Bioremediation:</strong> Menggunakan mikroorganisme untuk membersihkan tanah dan air tercemar.</li>
+      <li><strong>Phytoremediation:</strong> Menggunakan tumbuhan untuk menyerap polutan dari tanah dan air.</li>
+    </ul>
+
+    <h3>1.6.3 Aplikasi dan Platform Digital</h3>
+    <ul>
+      <li><strong>iNaturalist:</strong> Aplikasi untuk mengidentifikasi dan mendokumentasikan spesies.</li>
+      <li><strong>Global Forest Watch:</strong> Platform untuk memantau deforestasi secara real-time.</li>
+      <li><strong>eBird:</strong> Platform untuk mendokumentasikan pengamatan burung.</li>
+    </ul>
+
+    <div class="box box-tips">
+      <div class="judul">💡 Teknologi untuk Konservasi di Indonesia</div>
+      <ul>
+        <li><strong>WRI Indonesia:</strong> Menggunakan citra satelit untuk memantau deforestasi.</li>
+        <li><strong>Yayasan Orangutan Indonesia:</strong> Menggunakan GPS collar untuk melacak orangutan.</li>
+        <li><strong>Coral Triangle Center:</strong> Menggunakan drone untuk restorasi terumbu karang.</li>
+      </ul>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 9 — Perintah untuk Berpikir dan Berinovasi</div>
+      <div class="arab">أَفَلَا يَتَدَبَّرُونَ الْقُرْآنَ وَلَوْ كَانَ مِنْ عِنْدِ غَيْرِ اللَّهِ لَوَجَدُوا فِيهِ اخْتِلَافًا كَثِيرًا</div>
+      <p class="terjemah">"Maka apakah mereka tidak memperhatikan Al Quran? Kalau kiranya Al Quran itu bukan dari sisi Allah, tentulah mereka mendapat pertentangan yang banyak di dalamnya." (QS. An-Nisa [4]: 82)</p>
+      <p class="sumber">Ayat ini mendorong manusia untuk <em>tadabbur</em> (merenungkan) dan menggunakan akal. Pengembangan teknologi untuk konservasi adalah bentuk penggunaan akal untuk menjaga ciptaan Allah.</p>
+    </div>
+  </div>
+
+  <!-- 1.7 -->
+  <div class="section">
+    <h2>1.7 Aktivitas: Rencana Aksi Konservasi di Lingkungan Sekolah</h2>
+    <p><strong>Judul:</strong> "Green School Initiative: Merancang Program Konservasi di Sekolah" &nbsp;|&nbsp; <strong>Waktu:</strong> 2 JP &nbsp;|&nbsp; <strong>Alat:</strong> Alat tulis, kamera, peta sekolah, akses internet untuk riset.</p>
+    <ol>
+      <li>Bentuk kelompok 4-5 orang. Lakukan audit lingkungan sekolah: identifikasi area hijau, sumber air, area yang rusak, dan keanekaragaman hayati yang ada.</li>
+      <li><strong>Identifikasi Masalah:</strong> Apa masalah lingkungan di sekolah? (sampah, kurangnya pohon, erosi, kurangnya habitat satwa, dll.)</li>
+      <li><strong>Riset Solusi:</strong> Cari contoh program konservasi di sekolah lain (di Indonesia atau internasional). Apa yang berhasil? Apa yang gagal?</li>
+      <li><strong>Rancang Program:</strong> Buat proposal program konservasi untuk sekolahmu. Pilih satu atau kombinasi:
+        <ul>
+          <li>Program reboisasi (menanam pohon asli)</li>
+          <li>Taman kupu-kupu atau taman burung</li>
+          <li>Komposting dan pengurangan sampah organik</li>
+          <li>Biopori dan sumur resapan</li>
+          <li>Kebun sekolah (school garden) dengan tanaman obat</li>
+        </ul>
+      </li>
+      <li><strong>Analisis Dampak:</strong> Apa dampak ekologis, sosial, dan ekonomi dari programmu? Berapa biaya yang dibutuhkan? Siapa yang terlibat?</li>
+      <li><strong>Presentasi:</strong> Presentasikan proposal ke kelas. Kelompok lain memberikan masukan dan saran.</li>
+      <li><strong>Refleksi:</strong> Tuliskan 1 paragraf: "Mengapa program ini penting untuk sekolahku? Bagaimana kamu akan memastikan keberlanjutannya?"</li>
+    </ol>
+    <div class="box box-tips">
+      <div class="judul">💡 Indikator Keberhasilan Pertemuan 15</div>
+      <p>Setelah mempelajari pertemuan ini, peserta didik mampu: (1) menjelaskan perbedaan konservasi in-situ dan ex-situ; (2) mengidentifikasi tahapan reboisasi dan rehabilitasi hutan; (3) menganalisis peran masyarakat adat dalam konservasi; (4) mengidentifikasi teknologi modern untuk konservasi; serta (5) merancang program konservasi sederhana untuk lingkungan sekolah.</p>
+    </div>
+  </div>
+
+  <!-- KESIMPULAN -->
+  <div class="section">
+    <h2>Kesimpulan</h2>
+    <p><strong>Pelestarian lingkungan</strong> memerlukan pendekatan komprehensif yang mencakup konservasi, reboisasi, rehabilitasi, dan perlindungan habitat. <strong>Konservasi in-situ</strong> (taman nasional, cagar alam, suaka margasatwa) melindungi spesies di habitat aslinya, sementara <strong>konservasi ex-situ</strong> (kebun binatang, kebun raya, bank benih) melindungi spesies di luar habitat aslinya. Kedua pendekatan ini saling melengkapi.</p>
+    <p><strong>Reboisasi</strong> dan <strong>rehabilitasi hutan</strong> adalah upaya memulihkan hutan yang telah rusak melalui penanaman kembali pohon dan pemulihan fungsi ekologis. Reboisasi dengan spesies asli (native) lebih efektif untuk restorasi ekosistem daripada monokultur. <strong>Perlindungan habitat</strong> melalui penetapan kawasan lindung, koridor satwa, dan zona penyangga sangat penting untuk menjaga keanekaragaman hayati.</p>
+    <p><strong>Masyarakat adat</strong> memainkan peran krusial dalam konservasi melalui kearifan lokal yang telah terbukti berkelanjutan selama ribuan tahun. Pengakuan hutan adat oleh pemerintah Indonesia adalah langkah penting menuju konservasi yang lebih inklusif dan efektif. <strong>Teknologi modern</strong>—seperti camera trap, drone, citra satelit, dan DNA barcoding—semakin mendukung upaya konservasi.</p>
+    <p>Perspektif Islam menegaskan tanggung jawab manusia sebagai khalifah: QS. Al-Ahzab [33]: 72 menyebut bumi sebagai amanah; QS. Al-A'raf [7]: 56 melarang kerusakan; QS. Al-An'am [6]: 38 menyatakan setiap makhluk adalah "umat"; HR. Bukhari-Muslim menyebut menanam pohon sebagai sedekah jariyah; QS. Ar-Ra'd [13]: 11 mengajarkan perubahan dimulai dari diri sendiri; QS. Ar-Rahman [55]: 10 menyatakan bumi untuk seluruh makhluk; QS. Al-Hijr [15]: 19 menyebut segala sesuatu diciptakan berukur; dan QS. An-Nisa [4]: 82 mendorong tadabbur dan inovasi. Pertemuan berikutnya (Pertemuan 16) akan membahas pengelolaan lingkungan berkelanjutan, pengurangan sampah, dan penerapan 3R (Reduce, Reuse, Recycle).</p>
+  </div>
+
+  <!-- DAFTAR PUSTAKA -->
+  <div class="section">
+    <h2>📚 Daftar Pustaka</h2>
+    <ol>
+      <li>Convention on Biological Diversity (CBD). (1992). <em>Convention on Biological Diversity</em>. Nairobi: UNEP.</li>
+      <li>IUCN. (2023). <em>Guidelines for Applying Protected Area Management Categories</em>. Gland: IUCN.</li>
+      <li>Kementerian Lingkungan Hidup dan Kehutanan RI. (2023). <em>Statistik Kehutanan Indonesia 2023</em>. Jakarta: KLHK.</li>
+      <li>Mackinnon, K., Hatta, G., Halim, H., & Mangalik, A. (1996). <em>The Ecology of Kalimantan</em>. Hong Kong: Periplus Editions.</li>
+      <li>Myers, N., Mittermeier, R. A., Mittermeier, C. G., da Fonseca, G. A., & Kent, J. (2000). Biodiversity hotspots for conservation priorities. <em>Nature</em>, 403(6772), 853-858.</li>
+      <li>Odum, E. P., & Barrett, G. W. (2006). <em>Fundamentals of Ecology</em> (5th ed.). Thomson Brooks/Cole.</li>
+      <li>Resosardjono, S. (2004). <em>Ekologi: Lingkungan, Keanekaragaman Hayati, dan Pembangunan</em>. Jakarta: Kompas.</li>
+      <li>Smith, T. M., & Smith, R. L. (2015). <em>Elements of Ecology</em> (9th ed.). Pearson.</li>
+      <li>Wilson, E. O. (1992). <em>The Diversity of Life</em>. Cambridge: Harvard University Press.</li>
+      <li>Kementerian Pendidikan Dasar dan Menengah RI. (2025). <em>Buku Teks Biologi SMA/MA Kelas X</em>. Jakarta: Kemendikdasmen.</li>
+      <li>Putri, M. E. (2026). <em>Biologi: Ekosistem dan Interaksinya — Perubahan dan Pelestarian Lingkungan Hidup</em>. Bukittinggi: SMA IT ABI CENTER.</li>
+      <li>Al-Qur'an al-Karim: QS. Al-Ahzab [33]: 72; QS. Al-A'raf [7]: 56; QS. Al-An'am [6]: 38; QS. Ar-Ra'd [13]: 11; QS. Ar-Rahman [55]: 10; QS. Al-Hijr [15]: 19; QS. An-Nisa [4]: 82. HR. Bukhari no. 2320 & Muslim no. 1553; HR. Muslim no. 2586.</li>
+    </ol>
+  </div>
+
+  <!-- UJI FORMATIF -->
+  <div class="uji" id="uji">
+    <h2>📋 Uji Formatif Pertemuan 15</h2>
+    <p class="sub">📝 Bagian A: Pilihan Ganda (10 soal × 10 poin) &nbsp;|&nbsp; ✍️ Bagian B: Essay (5 soal × 20 poin) &nbsp;|&nbsp; 📚 Materi: Konservasi in-situ & ex-situ, reboisasi, rehabilitasi, perlindungan habitat, masyarakat adat</p>
+
+    <form id="formUji" action="https://formsubmit.co/monikaekaputri23@gmail.com" method="POST" target="_blank">
+      <input type="hidden" name="_subject" id="subjekEmail" value="Hasil Uji Formatif 15 - BIOLOGI">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_honey" style="display:none">
+      <input type="hidden" name="Skor_Bagian_A" id="skorAHidden" value="">
+      <input type="hidden" name="Skor_Bagian_B" id="skorBHidden" value="">
+      <input type="hidden" name="Skor_Total" id="skorTotalHidden" value="">
+      <input type="hidden" name="Predikat" id="predikatHidden" value="">
+
+      <div class="peringatan" id="peringatan"></div>
+
+      <!-- DATA PESERTA -->
+      <div class="fieldset">
+        <legend>📋 Data Peserta Didik</legend>
+        <div class="grid2">
+          <div><label>* Nama Lengkap <span class="wajib">*</span></label><input type="text" name="Nama_Lengkap" id="nama" placeholder="Nama lengkap"></div>
+          <div><label>* NIS / NISN <span class="wajib">*</span></label><input type="text" name="NIS_NISN" id="nis" placeholder="Nomor induk siswa"></div>
+          <div><label>* Kelas <span class="wajib">*</span></label>
+            <select name="Kelas" id="kelas">
+              <option value="">— Pilih Kelas —</option>
+              <option>X IPA</option><option>XI IPA</option><option>XII IPA</option>
+              <option>X IPS</option><option>XI IPS</option><option>XII IPS</option>
+            </select>
+          </div>
+          <div><label>📅 Tanggal Ujian <span class="wajib">*</span></label><input type="date" name="Tanggal_Ujian" id="tanggal"></div>
+          <div><label>Asrama / Non-Asrama</label>
+            <select name="Asrama"><option value="">— Opsional —</option><option>Asrama</option><option>Non-Asrama</option></select>
+          </div>
+          <div><label>Wali Kelas</label><input type="text" name="Wali_Kelas" placeholder="Opsional"></div>
+        </div>
+      </div>
+
+      <!-- BAGIAN A -->
+      <div class="fieldset">
+        <legend>📋 Bagian A – Pilihan Ganda (Skor 10/soal)</legend>
+        <div class="soal"><p class="tanya">1. Konservasi yang dilakukan di habitat asli spesies disebut...</p>
+          <label class="opsi"><input type="radio" name="pg1" value="a"> a. Konservasi ex-situ</label>
+          <label class="opsi"><input type="radio" name="pg1" value="b"> b. Konservasi in-situ</label>
+          <label class="opsi"><input type="radio" name="pg1" value="c"> c. Konservasi genetik</label>
+          <label class="opsi"><input type="radio" name="pg1" value="d"> d. Konservasi molekuler</label></div>
+        <div class="soal"><p class="tanya">2. Berikut ini yang merupakan contoh kawasan konservasi in-situ adalah...</p>
+          <label class="opsi"><input type="radio" name="pg2" value="a"> a. Kebun Raya Bogor</label>
+          <label class="opsi"><input type="radio" name="pg2" value="b"> b. Taman Safari Indonesia</label>
+          <label class="opsi"><input type="radio" name="pg2" value="c"> c. Taman Nasional Komodo</label>
+          <label class="opsi"><input type="radio" name="pg2" value="d"> d. Bank Benih LIPI</label></div>
+        <div class="soal"><p class="tanya">3. Reboisasi adalah...</p>
+          <label class="opsi"><input type="radio" name="pg3" value="a"> a. Penebangan hutan untuk pertanian</label>
+          <label class="opsi"><input type="radio" name="pg3" value="b"> b. Penanaman kembali hutan yang telah gundul atau rusak</label>
+          <label class="opsi"><input type="radio" name="pg3" value="c"> c. Pembakaran hutan untuk membuka lahan</label>
+          <label class="opsi"><input type="radio" name="pg3" value="d"> d. Konversi hutan menjadi pemukiman</label></div>
+        <div class="soal"><p class="tanya">4. Sistem pengelolaan hutan oleh masyarakat adat di Maluku dan Papua yang melarang pengambilan hasil hutan pada waktu tertentu disebut...</p>
+          <label class="opsi"><input type="radio" name="pg4" value="a"> a. Subak</label>
+          <label class="opsi"><input type="radio" name="pg4" value="b"> b. Sasi</label>
+          <label class="opsi"><input type="radio" name="pg4" value="c"> c. Tumou Towa</label>
+          <label class="opsi"><input type="radio" name="pg4" value="d"> d. Reboisasi</label></div>
+        <div class="soal"><p class="tanya">5. Taman Nasional yang didirikan untuk melindungi badak Jawa adalah...</p>
+          <label class="opsi"><input type="radio" name="pg5" value="a"> a. Taman Nasional Komodo</label>
+          <label class="opsi"><input type="radio" name="pg5" value="b"> b. Taman Nasional Ujung Kulon</label>
+          <label class="opsi"><input type="radio" name="pg5" value="c"> c. Taman Nasional Kerinci Seblat</label>
+          <label class="opsi"><input type="radio" name="pg5" value="d"> d. Taman Nasional Lorentz</label></div>
+        <div class="soal"><p class="tanya">6. Teknologi yang menggunakan kamera otomatis untuk memantau satwa liar disebut...</p>
+          <label class="opsi"><input type="radio" name="pg6" value="a"> a. Drone</label>
+          <label class="opsi"><input type="radio" name="pg6" value="b"> b. Camera trap</label>
+          <label class="opsi"><input type="radio" name="pg6" value="c"> c. GPS collar</label>
+          <label class="opsi"><input type="radio" name="pg6" value="d"> d. Satellite imagery</label></div>
+        <div class="soal"><p class="tanya">7. Putusan Mahkamah Konstitusi No. 35/PUU-X/2012 mengakui...</p>
+          <label class="opsi"><input type="radio" name="pg7" value="a"> a. Hutan produksi sebagai hutan negara</label>
+          <label class="opsi"><input type="radio" name="pg7" value="b"> b. Hutan adat sebagai hak masyarakat adat</label>
+          <label class="opsi"><input type="radio" name="pg7" value="c"> c. Taman nasional sebagai kawasan wisata</label>
+          <label class="opsi"><input type="radio" name="pg7" value="d"> d. Kebun binatang sebagai lembaga konservasi</label></div>
+        <div class="soal"><p class="tanya">8. Restorasi lahan gambut dilakukan dengan cara...</p>
+          <label class="opsi"><input type="radio" name="pg8" value="a"> a. Mengeringkan gambut untuk pertanian</label>
+          <label class="opsi"><input type="radio" name="pg8" value="b"> b. Membendung saluran drainase untuk menggenangi gambut kembali</label>
+          <label class="opsi"><input type="radio" name="pg8" value="c"> c. Membakar gambut untuk membuka lahan</label>
+          <label class="opsi"><input type="radio" name="pg8" value="d"> d. Menambang gambut untuk bahan bakar</label></div>
+        <div class="soal"><p class="tanya">9. HR. Bukhari-Muslim yang menyebut "menanam pohon adalah sedekah" relevan dengan upaya...</p>
+          <label class="opsi"><input type="radio" name="pg9" value="a"> a. Deforestasi</label>
+          <label class="opsi"><input type="radio" name="pg9" value="b"> b. Reboisasi dan konservasi</label>
+          <label class="opsi"><input type="radio" name="pg9" value="c"> c. Pertambangan</label>
+          <label class="opsi"><input type="radio" name="pg9" value="d"> d. Urbanisasi</label></div>
+        <div class="soal"><p class="tanya">10. QS. Al-A'raf [7]: 56 yang menyebutkan "janganlah kamu membuat kerusakan di muka bumi" selaras dengan konsep...</p>
+          <label class="opsi"><input type="radio" name="pg10" value="a"> a. Eksploitasi sumber daya alam</label>
+          <label class="opsi"><input type="radio" name="pg10" value="b"> b. Konservasi dan pelestarian lingkungan</label>
+          <label class="opsi"><input type="radio" name="pg10" value="c"> c. Industrialisasi tanpa batas</label>
+          <label class="opsi"><input type="radio" name="pg10" value="d"> d. Urbanisasi masif</label></div>
+      </div>
+
+      <!-- BAGIAN B -->
+      <div class="fieldset">
+        <legend>✍️ Bagian B – Essay (Skor 20/soal)</legend>
+        <div class="soal"><p class="tanya">1. Jelaskan perbedaan antara konservasi in-situ dan ex-situ! Berikan masing-masing 3 contoh dari Indonesia dan analisis kelebihan serta kekurangan masing-masing strategi!</p>
+          <textarea name="essay1" id="e1" placeholder="Tulis jawabanmu di sini (minimal 2 kalimat)..."></textarea></div>
+        <div class="soal"><p class="tanya">2. Jelaskan tahapan reboisasi dari survei hingga monitoring! Mengapa reboisasi dengan spesies asli (native) lebih efektif untuk restorasi ekosistem daripada monokultur?</p>
+          <textarea name="essay2" id="e2" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">3. Analisis peran masyarakat adat dalam konservasi! Berikan contoh sistem kearifan lokal (sasi, subak, hutan adat) dan jelaskan mengapa pendekatan berbasis masyarakat seringkali lebih berkelanjutan!</p>
+          <textarea name="essay3" id="e3" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">4. Identifikasi 3 teknologi modern yang mendukung upaya konservasi! Jelaskan cara kerja masing-masing teknologi dan berikan contoh aplikasi di Indonesia!</p>
+          <textarea name="essay4" id="e4" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">5. Kaitkan HR. Bukhari-Muslim (menanam pohon = sedekah) dan QS. Al-A'raf [7]: 56 (larangan merusak) dengan upaya pelestarian lingkungan! Tuliskan 3 aksi nyata yang dapat kamu lakukan sebagai pelajar untuk berkontribusi dalam konservasi!</p>
+          <textarea name="essay5" id="e5" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+      </div>
+
+      <!-- HASIL -->
+      <div class="hasil" id="hasil">
+        <div class="angka" id="skorTotal">0</div>
+        <div class="rincian" id="rincian"></div>
+        <div class="predikat" id="predikat"></div>
+        <div class="feedback" id="feedback"></div>
+      </div>
+      <div class="status-kirim" id="statusKirim"></div>
+
+      <!-- TOMBOL AKSI -->
+      <div class="aksi">
+        <button type="button" class="btn btn-kirim" onclick="kirimDanLihatHasil()">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+        <button type="button" class="btn btn-hijau" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+        <button type="button" class="btn btn-hijau" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+        <button type="button" class="btn btn-kecil" style="background:#fff;border:2px solid var(--hijau-gelap);color:var(--hijau-gelap)" onclick="kirimEmailDosen()">✉️ KIRIM EMAIL DOSEN</button>
+        <button type="reset" class="btn btn-merah" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="footnav">
+    <a href="14.html">← Pertemuan 14: Kerusakan Lingkungan dan Keanekaragaman Hayati</a> |
+    <a href="#top">↑ Ke Atas</a> |
+    <a href="16.html">Pertemuan 16: Pengelolaan Lingkungan Berkelanjutan dan 3R →</a>
+  </div>
+
+</div>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <p>© 2026 Monika Eka Putri, S.Pd. — SMA IT ABI CENTER | 📧 <a href="mailto:monikaekaputri23@gmail.com">monikaekaputri23@gmail.com</a><br>
+    Buku BIOLOGI • Bab 2 – Pertemuan 15 dari 18</p>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   UJI FORMATIF — PENILAIAN OTOMATIS + PENGIRIMAN FORMSUBMIT.CO
+   Email tujuan: monikaekaputri23@gmail.com
+   ============================================================ */
+
+const KUNCI_PG = { pg1:'b', pg2:'c', pg3:'b', pg4:'b', pg5:'b', pg6:'b', pg7:'b', pg8:'b', pg9:'b', pg10:'b' };
+
+const KATA_KUNCI = {
+  e1: ['in-situ','ex-situ','konservasi','taman nasional','kebun raya','kebun binatang','cagar alam','kelebihan','kekurangan','habitat','indonesia','contoh'],
+  e2: ['reboisasi','tahapan','survei','penanaman','pemeliharaan','monitoring','spesies asli','native','monokultur','restorasi','ekosistem','efektif'],
+  e3: ['masyarakat adat','kearifan lokal','sasi','subak','hutan adat','konservasi','berbasis masyarakat','berkelanjutan','tradisional','pengelolaan','indonesia'],
+  e4: ['teknologi','camera trap','drone','satellite','gps','dna barcoding','konservasi','aplikasi','indonesia','monitoring','pemantauan'],
+  e5: ['bukhari','muslim','al-araf','sedekah','merusak','konservasi','reboisasi','aksi','pelajar','menanam pohon','kurangi sampah','daur ulang','khalifah','tadabbur','lestari']
+};
+
+function hitungSkor(){
+  let benar = 0, detailPG = [];
+  for (const [q,kunci] of Object.entries(KUNCI_PG)){
+    const sel = document.querySelector(`input[name="${q}"]:checked`);
+    const jawab = sel ? sel.value : '(kosong)';
+    const ok = jawab === kunci;
+    if (ok) benar++;
+    detailPG.push(`${q.replace('pg','Soal ')}: ${ok ? '✔️ benar' : '✘ salah (kunci: '+kunci+')'}`);
+  }
+  const skorA = benar * 10;
+
+  let skorB = 0, detailEssay = [];
+  for (const [id,kw] of Object.entries(KATA_KUNCI)){
+    const teks = (document.getElementById(id).value || '').toLowerCase();
+    const cocok = kw.filter(k => teks.includes(k));
+    const s = Math.min(20, Math.round(20 * cocok.length / Math.max(kw.length,1)));
+    skorB += s;
+    detailEssay.push(`${id.toUpperCase().replace('E','Essay ')}: ${s}/20 — kata kunci terdeteksi: ${cocok.length}/${kw.length}`);
+  }
+
+  const total = Math.round((skorA + skorB) / 2);
+  let predikat;
+  if (total >= 90) predikat = 'A — Sangat Kompeten 🌟';
+  else if (total >= 80) predikat = 'B — Kompeten ✅';
+  else if (total >= 70) predikat = 'C — Cukup (perlu penguatan) 📖';
+  else predikat = 'D — Perlu Remedial 🔁';
+
+  return { skorA, skorB, total, predikat, benar, detailPG, detailEssay };
+}
+
+function validasi(){
+  const peringatan = document.getElementById('peringatan');
+  const pesan = [];
+  const nama = document.getElementById('nama').value.trim();
+  const nis = document.getElementById('nis').value.trim();
+  const kelas = document.getElementById('kelas').value;
+  const tanggal = document.getElementById('tanggal').value;
+  if (!nama) pesan.push('Nama Lengkap belum diisi.');
+  if (!nis) pesan.push('NIS/NISN belum diisi.');
+  if (!kelas) pesan.push('Kelas belum dipilih.');
+  if (!tanggal) pesan.push('Tanggal Ujian belum diisi.');
+  for (let i=1;i<=10;i++){ if(!document.querySelector(`input[name="pg${i}"]:checked`)) pesan.push(`Soal PG ${i} belum dijawab.`); }
+  for (let i=1;i<=5;i++){ if((document.getElementById('e'+i).value||'').trim().length < 15) pesan.push(`Essay ${i} belum dijawab (minimal 15 karakter).`); }
+
+  if (pesan.length){
+    peringatan.style.display = 'block';
+    peringatan.innerHTML = '⚠️ Mohon lengkapi data dan jawaban terlebih dahulu!<br>' + pesan.map(p=>'• '+p).join('<br>');
+    peringatan.scrollIntoView({behavior:'smooth', block:'center'});
+    return false;
+  }
+  peringatan.style.display = 'none';
+  return true;
+}
+
+function tampilkanHasil(h){
+  const box = document.getElementById('hasil');
+  box.style.display = 'block';
+  document.getElementById('skorTotal').textContent = h.total;
+  document.getElementById('rincian').innerHTML =
+    `Bagian A (PG): <strong>${h.benar}/10 benar → ${h.skorA}/100</strong> &nbsp;|&nbsp; Bagian B (Essay): <strong>${h.skorB}/100</strong> &nbsp;|&nbsp; Skor Total: <strong>${h.total}/100</strong>`;
+  document.getElementById('predikat').textContent = h.predikat;
+  document.getElementById('feedback').innerHTML =
+    '<strong>📌 Rincian Penilaian:</strong><br>' +
+    h.detailPG.join('<br>') + '<br><br>' + h.detailEssay.join('<br>') +
+    '<br><em>Catatan: skor essay berbasis kata kunci; guru akan memverifikasi ulang jawaban Anda.</em>';
+  box.scrollIntoView({behavior:'smooth', block:'center'});
+}
+
+function siapkanDataTersembunyi(h){
+  document.getElementById('skorAHidden').value = h.skorA;
+  document.getElementById('skorBHidden').value = h.skorB;
+  document.getElementById('skorTotalHidden').value = h.total;
+  document.getElementById('predikatHidden').value = h.predikat;
+  document.getElementById('subjekEmail').value =
+    `Hasil Uji Formatif 15 — ${document.getElementById('nama').value} (${document.getElementById('kelas').value}) — Skor ${h.total}/100`;
+}
+
+function status(msg, ok){
+  const s = document.getElementById('statusKirim');
+  s.style.display = 'block';
+  s.className = 'status-kirim ' + (ok ? 'sukses' : 'gagal');
+  s.innerHTML = msg;
+}
+
+async function kirimDanLihatHasil(){
+  if (!validasi()) return;
+  const h = hitungSkor();
+  tampilkanHasil(h);
+  siapkanDataTersembunyi(h);
+
+  const form = document.getElementById('formUji');
+  const fd = new FormData(form);
+  status('⏳ Mengirim jawaban ke email guru…', true);
+  try {
+    const res = await fetch('https://formsubmit.co/ajax/monikaekaputri23@gmail.com', {
+      method: 'POST', body: fd
+    });
+    const data = await res.json();
+    if (data.success === 'true' || data.success === true) {
+      status('✅ Jawaban berhasil dikirim ke <strong>monikaekaputri23@gmail.com</strong>. Skor Anda telah tersimpan di atas.', true);
+    } else {
+      throw new Error(data.message || 'Gagal');
+    }
+  } catch (err) {
+    status('⚠️ Pengiriman otomatis gagal ('+err.message+'). Skor tetap tampil di layar. Silakan gunakan tombol <strong>KIRIM EMAIL DOSEN</strong> sebagai alternatif.', false);
+  }
+}
+
+function kirimEmailDosen(){
+  if (!validasi()) return;
+  const h = hitungSkor();
+  tampilkanHasil(h);
+  siapkanDataTersembunyi(h);
+  document.getElementById('formUji').submit();
+}
+
+function unduhPDF(){
+  if (!validasi()) return;
+  const h = hitungSkor(); tampilkanHasil(h);
+  setTimeout(() => window.print(), 300);
+}
+
+function unduhSkor(){
+  if (!validasi()) return;
+  const h = hitungSkor(); tampilkanHasil(h);
+  const w = window.open('', '_blank');
+  w.document.write(`<!DOCTYPE html><html><head><title>Skor Uji Formatif 15</title>
+    <style>body{font-family:Segoe UI,Arial;padding:40px;color:#1f2937}
+    .box{border:2px solid #16a34a;border-radius:12px;padding:28px;max-width:640px;margin:auto}
+    h1{color:#14532d;font-size:1.3rem} .skor{font-size:2.6rem;font-weight:800;color:#14532d}
+    table{width:100%;border-collapse:collapse;margin-top:14px} td,th{border:1px solid #d1d5db;padding:8px;font-size:.9rem;text-align:left}</style>
+    </head><body><div class="box">
+    <h1>📊 Skor Uji Formatif — Pertemuan 15: Upaya Pelestarian Lingkungan</h1>
+    <p>Buku BIOLOGI — Monika Eka Putri, S.Pd. | SMA IT ABI CENTER</p>
+    <table>
+      <tr><th>Nama</th><td>${document.getElementById('nama').value}</td></tr>
+      <tr><th>NIS/NISN</th><td>${document.getElementById('nis').value}</td></tr>
+      <tr><th>Kelas</th><td>${document.getElementById('kelas').value}</td></tr>
+      <tr><th>Tanggal</th><td>${document.getElementById('tanggal').value}</td></tr>
+      <tr><th>Bagian A (PG)</th><td>${h.skorA}/100</td></tr>
+      <tr><th>Bagian B (Essay)</th><td>${h.skorB}/100</td></tr>
+      <tr><th>Skor Total</th><td class="skor">${h.total}/100</td></tr>
+      <tr><th>Predikat</th><td>${h.predikat}</td></tr>
+    </table>
+    <p style="margin-top:18px;font-size:.8rem;color:#6b7280">Dokumen ini dihasilkan otomatis oleh sistem uji formatif e-book BIOLOGI. Simpan sebagai PDF melalui menu cetak browser (Ctrl/Cmd + P).</p>
+    </div><script>window.print()</script></body></html>`);
+  w.document.close();
+}
+
+function mulaiUlang(){
+  document.getElementById('hasil').style.display = 'none';
+  document.getElementById('statusKirim').style.display = 'none';
+  document.getElementById('peringatan').style.display = 'none';
+  document.querySelectorAll('.opsi.terpilih').forEach(o=>o.classList.remove('terpilih'));
+}
+
+document.querySelectorAll('.opsi input[type=radio]').forEach(r=>{
+  r.addEventListener('change', ()=>{
+    r.closest('.soal').querySelectorAll('.opsi').forEach(o=>o.classList.remove('terpilih'));
+    r.closest('.opsi').classList.add('terpilih');
+  });
+});
+</script>
+
+</body>
+</html>

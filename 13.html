@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 13: Pemanasan Global dan Perubahan Iklim serta Dampaknya bagi Kehidupan — BIOLOGI</title>
+<meta name="description" content="Materi Pertemuan 13 Buku BIOLOGI: Pemanasan global, efek rumah kaca, perubahan iklim, dampak terhadap kehidupan, mitigasi, adaptasi, serta perspektif Islam tentang pelestarian lingkungan.">
+<style>
+  :root{
+    --hijau-gelap:#14532d; --hijau:#16a34a; --hijau-muda:#dcfce7; --krem:#f0fdf4;
+    --teks:#1f2937; --abu:#6b7280; --biru:#e0f2fe; --biru-tks:#075985;
+    --ungu:#f3e8ff; --ungu-tks:#6b21a8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}
+  html{scroll-behavior:smooth}
+  body{color:var(--teks);background:var(--krem);line-height:1.7}
+  a{text-decoration:none}
+  .container{width:min(980px,94%);margin:0 auto}
+
+  nav{position:sticky;top:0;z-index:50;background:rgba(20,83,45,.97);backdrop-filter:blur(6px)}
+  nav .container{display:flex;justify-content:space-between;align-items:center;padding:13px 0;flex-wrap:wrap;gap:8px}
+  .logo{color:#fff;font-weight:800;font-size:1.05rem}
+  .logo span{color:#86efac}
+  nav ul{display:flex;gap:18px;list-style:none;flex-wrap:wrap}
+  nav ul a{color:#d1fae5;font-size:.88rem;font-weight:600;transition:.2s}
+  nav ul a:hover{color:#fff}
+
+  header.bab{background:linear-gradient(135deg,#14532d,#166534 60%,#15803d);color:#fff;padding:64px 0 56px;text-align:center}
+  header.bab .label{display:inline-block;background:rgba(134,239,172,.2);border:1px solid rgba(134,239,172,.6);color:#bbf7d0;padding:5px 18px;border-radius:999px;font-weight:700;font-size:.85rem;margin-bottom:16px}
+  header.bab h1{font-size:clamp(1.6rem,4vw,2.5rem);margin-bottom:12px;line-height:1.25}
+  header.bab p{color:#dcfce7;max-width:680px;margin:0 auto 26px}
+  .btn{display:inline-block;padding:12px 24px;border-radius:10px;font-weight:700;transition:.25s;margin:5px}
+  .btn-primary{background:#86efac;color:#14532d}
+  .btn-primary:hover{background:#bbf7d0;transform:translateY(-2px)}
+  .btn-outline{border:2px solid #86efac;color:#86efac}
+  .btn-outline:hover{background:#86efac;color:#14532d}
+  .btn-kecil{padding:9px 18px;font-size:.85rem}
+
+  main{padding:48px 0}
+  .section{background:#fff;border-radius:14px;padding:34px;margin-bottom:30px;box-shadow:0 6px 20px rgba(20,83,45,.07)}
+  .section h2{color:var(--hijau-gelap);font-size:1.5rem;margin-bottom:16px;padding-bottom:10px;border-bottom:3px solid var(--hijau)}
+  .section h3{color:var(--hijau);font-size:1.15rem;margin:22px 0 10px}
+  .section h4{color:var(--hijau-gelap);font-size:1.02rem;margin:18px 0 8px}
+  .section p{margin-bottom:12px;text-align:justify}
+  .section ul,.section ol{margin:0 0 14px 26px}
+  .section li{margin-bottom:6px}
+  .section strong{color:var(--hijau-gelap)}
+
+  .box{border-radius:12px;padding:20px 22px;margin:18px 0;border-left:6px solid}
+  .box .judul{font-weight:800;margin-bottom:8px}
+  .box-konsep{background:var(--hijau-muda);border-color:var(--hijau)}
+  .box-kasus{background:var(--biru);border-color:var(--biru-tks)}
+  .box-kasus .judul{color:var(--biru-tks)}
+  .box-refleksi{background:var(--ungu);border-color:var(--ungu-tks)}
+  .box-refleksi .judul{color:var(--ungu-tks)}
+  .box-dalil{background:#ecfdf5;border:1px solid #059669;border-left:6px solid #059669}
+  .box-dalil .judul{color:#047857}
+  .box-dalil .arab{font-size:1.35rem;text-align:right;direction:rtl;font-family:'Traditional Arabic','Scheherazade New',serif;line-height:2;margin:8px 0;color:#065f46}
+  .box-dalil .terjemah{font-style:italic;color:#374151}
+  .box-dalil .sumber{font-size:.85rem;color:var(--abu);margin-top:6px}
+  .box-tips{background:#fefce8;border-color:#eab308}
+  .box-tips .judul{color:#a16207}
+  .box-waspada{background:#fef2f2;border-color:#dc2626}
+  .box-waspada .judul{color:#b91c1c}
+  .box-video{background:#111827;color:#e5e7eb;text-align:center;padding:26px}
+  .box-video .judul{color:#fbbf24}
+  .box-video small{color:#9ca3af}
+
+  .tabel-wrap{overflow-x:auto;margin:16px 0}
+  table{width:100%;border-collapse:collapse;font-size:.92rem;background:#fff}
+  th{background:var(--hijau-gelap);color:#fff;padding:11px 12px;text-align:left}
+  td{padding:10px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top}
+  tr:nth-child(even) td{background:#f8fafc}
+  table.kunci td:first-child{font-weight:700;color:var(--hijau-gelap)}
+
+  .uji{background:#fff;border-radius:14px;padding:34px;box-shadow:0 6px 20px rgba(20,83,45,.1);border-top:6px solid var(--hijau-gelap)}
+  .uji h2{color:var(--hijau-gelap);text-align:center;font-size:1.5rem;margin-bottom:6px}
+  .uji .sub{text-align:center;color:var(--abu);font-size:.9rem;margin-bottom:22px}
+  .fieldset{border:2px solid var(--hijau-muda);border-radius:12px;padding:20px;margin-bottom:22px}
+  .fieldset legend{font-weight:800;color:var(--hijau-gelap);padding:0 10px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font-weight:600;font-size:.9rem;margin-bottom:5px;color:#374151}
+  input[type=text],input[type=date],select,textarea{width:100%;padding:11px 13px;border:1.5px solid #d1d5db;border-radius:8px;font-size:.95rem;font-family:inherit;background:#fff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--hijau);box-shadow:0 0 0 3px rgba(22,163,74,.15)}
+  textarea{min-height:90px;resize:vertical}
+  .soal{margin-bottom:20px;padding-bottom:14px;border-bottom:1px dashed #e5e7eb}
+  .soal p.tanya{font-weight:600;margin-bottom:10px}
+  .opsi{display:block;margin-bottom:7px;padding:9px 13px;border:1.5px solid #e5e7eb;border-radius:8px;cursor:pointer;transition:.15s;font-size:.93rem}
+  .opsi:hover{border-color:var(--hijau);background:var(--krem)}
+  .opsi input{margin-right:10px;accent-color:var(--hijau)}
+  .opsi.terpilih{border-color:var(--hijau);background:var(--hijau-muda)}
+  .wajib{color:#dc2626}
+  .peringatan{display:none;background:#fef2f2;border:1.5px solid #fca5a5;color:#b91c1c;padding:14px 18px;border-radius:10px;margin-bottom:18px;font-weight:600}
+  .hasil{display:none;background:var(--hijau-muda);border:2px solid var(--hijau);border-radius:12px;padding:24px;margin:20px 0;text-align:center}
+  .hasil .angka{font-size:3rem;font-weight:800;color:var(--hijau-gelap)}
+  .hasil .rincian{color:#374151;margin:8px 0}
+  .hasil .predikat{display:inline-block;background:var(--hijau-gelap);color:#fff;padding:6px 20px;border-radius:999px;font-weight:700;margin-top:8px}
+  .hasil .feedback{text-align:left;margin-top:16px;font-size:.9rem;background:#fff;border-radius:10px;padding:16px}
+  .aksi{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
+  .aksi .btn{margin:0;font-size:.9rem}
+  .btn-kirim{background:var(--hijau-gelap);color:#fff}
+  .btn-kirim:hover{background:#166534}
+  .btn-hijau{background:var(--hijau);color:#fff}
+  .btn-hijau:hover{background:#15803d}
+  .btn-merah{background:#fff;border:2px solid #dc2626;color:#dc2626}
+  .btn-merah:hover{background:#dc2626;color:#fff}
+  .status-kirim{display:none;margin-top:14px;padding:12px 16px;border-radius:10px;font-weight:600;text-align:center}
+  .sukses{background:#dcfce7;color:#166534;border:1.5px solid #86efac}
+  .gagal{background:#fef2f2;color:#b91c1c;border:1.5px solid #fca5a5}
+
+  .footnav{text-align:center;margin:34px 0;font-size:.95rem}
+  .footnav a{color:var(--hijau-gelap);font-weight:700}
+  .footnav a:hover{text-decoration:underline}
+
+  footer.site{background:#0f2e1c;color:#9ca3af;text-align:center;padding:28px 0;font-size:.85rem}
+  footer.site a{color:#86efac}
+
+  @media(max-width:700px){.grid2{grid-template-columns:1fr}}
+  @media print{
+    nav,.btn,header.bab .aksi-top,.footnav,.aksi,.status-kirim,.peringatan{display:none!important}
+    .section,.uji{box-shadow:none;border:1px solid #ddd}
+    body{background:#fff}
+  }
+</style>
+</head>
+<body id="top">
+
+<nav>
+  <div class="container">
+    <div class="logo">🌿 BIOLOGI <span>— SMA IT ABI CENTER</span></div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+      <li><a href="respon-pembaca.html" target="_blank">Respon Pembaca</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="bab">
+  <div class="container">
+    <span class="label">📗 BAB 2 • Pertemuan 13 dari 18</span>
+    <h1>Pemanasan Global dan Perubahan Iklim serta Dampaknya bagi Kehidupan</h1>
+    <p>Menganalisis fenomena pemanasan global, efek rumah kaca, perubahan iklim, dampaknya terhadap ekosistem dan kehidupan manusia, serta strategi mitigasi dan adaptasi — dilengkapi studi kasus Indonesia dan perspektif Islam tentang menjaga keseimbangan alam.</p>
+    <div class="aksi-top">
+      <a class="btn btn-outline btn-kecil" href="12.html">← Pertemuan 12</a>
+      <a class="btn btn-primary btn-kecil" href="#sub1">📖 Mulai Membaca</a>
+      <a class="btn btn-outline btn-kecil" href="14.html">Pertemuan 14 →</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="container">
+
+  <!-- PENDAHULUAN -->
+  <div class="section">
+    <h2>Pendahuluan</h2>
+    <p>Pada pertemuan sebelumnya, kita telah mempelajari berbagai bentuk pencemaran dan jenis limbah. Salah satu dampak paling serius dari akumulasi polutan—khususnya gas rumah kaca—adalah <strong>pemanasan global (global warming)</strong> dan <strong>perubahan iklim (climate change)</strong>. Kedua fenomena ini kini menjadi tantangan lingkungan terbesar yang dihadapi umat manusia di abad ke-21.</p>
+    <p><strong>Pemanasan global</strong> adalah peningkatan suhu rata-rata permukaan bumi akibat peningkatan konsentrasi gas rumah kaca di atmosfer. <strong>Perubahan iklim</strong> adalah perubahan pola cuaca jangka panjang yang dipicu oleh pemanasan global, yang berdampak pada curah hujan, pola angin, frekuensi bencana, dan keseimbangan ekosistem.</p>
+    <p>Pertemuan ini akan membahas mekanisme efek rumah kaca, penyebab pemanasan global, dampaknya terhadap kehidupan, serta strategi mitigasi dan adaptasi. Pemahaman ini sangat krusial karena dampaknya dirasakan oleh seluruh makhluk hidup di bumi, tanpa mengenal batas negara.</p>
+
+    <div class="box box-video">
+      <div class="judul">🎬 Video: Pemanasan Global dan Perubahan Iklim</div>
+      <p>Saksikan bagaimana efek rumah kaca bekerja dan dampaknya terhadap bumi kita.</p>
+      <small>Sumber: Youtube / Kanal Pendidikan Biologi</small>
+    </div>
+
+    <div class="box box-konsep">
+      <div class="judul">🔑 Konsep Kunci</div>
+      <p><strong>Efek Rumah Kaca (Greenhouse Effect):</strong> Proses alami di mana gas-gas tertentu di atmosfer memerangkap panas matahari, menjaga suhu bumi tetap hangat.</p>
+      <p><strong>Pemanasan Global:</strong> Peningkatan suhu rata-rata bumi akibat peningkatan efek rumah kaca oleh aktivitas manusia.</p>
+      <p><strong>Perubahan Iklim:</strong> Perubahan pola cuaca jangka panjang (suhu, curah hujan, angin) di suatu wilayah atau secara global.</p>
+      <p><strong>Gas Rumah Kaca (GRK):</strong> Gas yang menyerap dan memancarkan radiasi inframerah (CO₂, CH₄, N₂O, CFC, uap air).</p>
+      <p><strong>Mitigasi:</strong> Upaya mengurangi penyebab perubahan iklim (misal: mengurangi emisi GRK).</p>
+      <p><strong>Adaptasi:</strong> Upaya menyesuaikan diri dengan dampak perubahan iklim yang sudah terjadi.</p>
+    </div>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 1: Mencairnya Es di Puncak Jaya, Papua</div>
+      <p>Puncak Jaya di Papua memiliki satu-satunya gletser (sungai es) di Indonesia dan wilayah tropis. Namun, sejak 1936, luas esnya telah menyusut lebih dari 80%. Para ilmuwan memprediksi gletser ini akan hilang sepenuhnya pada tahun 2030-an. Penyebabnya adalah peningkatan suhu global. Dampaknya: hilangnya sumber air tawar bagi masyarakat sekitar, perubahan ekosistem alpin, dan naiknya permukaan air laut.</p>
+      <p><strong>Pembelajaran:</strong> Pemanasan global bukan hanya masalah negara-negara dingin. Dampaknya terasa hingga di khatulistiwa, mengancam sumber daya vital dan keanekaragaman hayati lokal.</p>
+    </div>
+
+    <div class="box box-refleksi">
+      <div class="judul">💭 Refleksi & Tadabbur: Bumi yang Tidak Diciptakan Sia-sia</div>
+      <p>Allah SWT berfirman dalam QS. Shaad [38]: 27: <em>"Dan Kami tidak menciptakan langit dan bumi dan apa yang ada antara keduanya tanpa hikmah. Yang demikian itu adalah anggapan orang-orang kafir, maka celakalah orang-orang kafir itu karena mereka akan masuk neraka."</em> Bumi diciptakan dengan keseimbangan sempurna (mizan). Pemanasan global adalah bentuk ketidakseimbangan yang dipicu oleh ulah manusia. Menjaga iklim bumi adalah bagian dari tugas kita sebagai khalifah.</p>
+    </div>
+  </div>
+
+  <!-- 1.1 -->
+  <div class="section" id="sub1">
+    <h2>1.1 Landasan Teoretis: Efek Rumah Kaca dan Mekanisme Pemanasan Global</h2>
+
+    <h3>1.1.1 Apa itu Efek Rumah Kaca?</h3>
+    <p><strong>Efek rumah kaca</strong> adalah proses alami yang sebenarnya sangat penting bagi kehidupan di bumi. Tanpa efek rumah kaca, suhu rata-rata bumi akan menjadi -18°C, terlalu dingin untuk mendukung kehidupan. Berkat efek rumah kaca, suhu rata-rata bumi adalah sekitar 15°C.</p>
+    <p>Mekanismenya: Sinar matahari (gelombang pendek) menembus atmosfer dan menghangatkan permukaan bumi. Bumi kemudian memantulkan panas tersebut sebagai radiasi inframerah (gelombang panjang). Gas-gas rumah kaca di atmosfer (seperti CO₂, metana, uap air) menyerap radiasi ini dan memantulkannya kembali ke bumi, sehingga bumi tetap hangat.</p>
+
+    <h3>1.1.2 Pemanasan Global: Ketika Efek Rumah Kaca Berlebihan</h3>
+    <p>Masalah muncul ketika konsentrasi gas rumah kaca di atmosfer meningkat secara drastis akibat aktivitas manusia. Lebih banyak panas yang terperangkap, menyebabkan suhu bumi meningkat. Sejak era pra-industri (1850), suhu rata-rata bumi telah meningkat sekitar <strong>1,1°C</strong>. Target Perjanjian Paris (2015) adalah membatasi kenaikan suhu di bawah <strong>1,5°C</strong> untuk menghindari dampak bencana.</p>
+
+    <h3>1.1.3 Gas Rumah Kaca Utama</h3>
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Gas Rumah Kaca</th><th>Sumber Utama</th><th>Potensi Pemanasan Global (GWP)</th></tr>
+        <tr><td>Karbon Dioksida (CO₂)</td><td>Pembakaran bahan bakar fosil, deforestasi</td><td>1 (Referensi)</td></tr>
+        <tr><td>Metana (CH₄)</td><td>Peternakan (sapi), sawah, TPA, kebocoran gas alam</td><td>28-36 kali lebih kuat dari CO₂</td></tr>
+        <tr><td>Nitrous Oxide (N₂O)</td><td>Pupuk kimia, pembakaran biomassa</td><td>265-298 kali lebih kuat dari CO₂</td></tr>
+        <tr><td>CFC & HFC</td><td>AC, kulkas, aerosol (sudah dibatasi)</td><td>Ribuan kali lebih kuat dari CO₂</td></tr>
+        <tr><td>Uap Air (H₂O)</td><td>Evaporasi alami (umpan balik positif)</td><td>Bervariasi, memperkuat efek GRK lain</td></tr>
+      </table>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 1 — Larangan Berbuat Kerusakan di Bumi</div>
+      <div class="arab">وَلَا تُفْسِدُوا فِي الْأَرْضِ بَعْدَ إِصْلَاحِهَا</div>
+      <p class="terjemah">"Dan janganlah kamu membuat kerusakan di muka bumi, sesudah (Allah) memperbaikinya." (QS. Al-A'raf [7]: 56)</p>
+      <p class="sumber">Meningkatkan emisi GRK secara berlebihan adalah bentuk <em>fasad</em> (kerusakan) yang mengganggu keseimbangan atmosfer yang telah Allah ciptakan. Ayat ini menjadi dasar etis bagi umat Islam untuk mengurangi jejak karbon.</p>
+    </div>
+  </div>
+
+  <!-- 1.2 -->
+  <div class="section">
+    <h2>1.2 Penyebab Pemanasan Global</h2>
+    <p>Pemanasan global saat ini terutama disebabkan oleh aktivitas manusia (antropogenik). Berikut adalah penyebab utamanya:</p>
+
+    <h3>1.2.1 Pembakaran Bahan Bakar Fosil</h3>
+    <p>Penggunaan batu bara, minyak bumi, dan gas alam untuk energi, transportasi, dan industri melepaskan miliaran ton CO₂ ke atmosfer setiap tahunnya. Ini adalah penyumbang terbesar pemanasan global (sekitar 65% dari total emisi GRK).</p>
+
+    <h3>1.2.2 Deforestasi dan Alih Fungsi Lahan</h3>
+    <p>Hutan berfungsi sebagai <strong>penyerap karbon (carbon sink)</strong>. Ketika hutan ditebang atau dibakar, karbon yang tersimpan di pohon dan tanah dilepaskan ke atmosfer sebagai CO₂. Deforestasi menyumbang sekitar 10-15% emisi GRK global.</p>
+
+    <h3>1.2.3 Pertanian dan Peternakan</h3>
+    <p>Peternakan (terutama sapi dan domba) menghasilkan metana (CH₄) melalui proses pencernaan (enteric fermentation). Penggunaan pupuk nitrogen melepaskan N₂O. Sawah yang tergenang air juga menghasilkan metana.</p>
+
+    <h3>1.2.4 Limbah dan Sampah</h3>
+    <p>Tempat Pembuangan Akhir (TPA) yang tidak dikelola dengan baik menghasilkan metana dari dekomposisi sampah organik. Pembakaran sampah terbuka juga melepaskan CO₂ dan polutan berbahaya.</p>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 2: Emisi dari Kebakaran Hutan Gambut</h2>
+      <p>Lahan gambut di Indonesia menyimpan karbon hingga 20 kali lebih banyak per hektar dibandingkan hutan tropis biasa. Ketika gambut dikeringkan untuk perkebunan atau terbakar (seperti pada karhutla 2015), karbon yang tersimpan selama ribuan tahun dilepaskan dalam hitungan minggu. Karhutla 2015 melepaskan sekitar <strong>1,75 miliar ton CO₂</strong>, melebihi emisi harian dari seluruh sektor ekonomi Amerika Serikat.</p>
+      <p><strong>Pembelajaran:</strong> Perlindungan lahan gambut bukan hanya soal mencegah asap, tetapi juga soal mitigasi perubahan iklim global.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 2 — Kerusakan Akibat Ulah Manusia</div>
+      <div class="arab">ظَهَرَ الْفَسَادُ فِي الْبَرِّ وَالْبَحْرِ بِمَا كَسَبَتْ أَيْدِي النَّاسِ</div>
+      <p class="terjemah">"Telah tampak kerusakan di darat dan di laut disebabkan karena perbuatan tangan manusia..." (QS. Ar-Rum [30]: 41)</p>
+      <p class="sumber">Ayat ini sangat relevan dengan perubahan iklim. "Kerusakan di darat dan laut" dapat diinterpretasikan sebagai dampak pemanasan global: cuaca ekstrem, naiknya permukaan laut, dan matinya terumbu karang. Semua ini adalah akibat "perbuatan tangan manusia".</p>
+    </div>
+  </div>
+
+  <!-- 1.3 -->
+  <div class="section">
+    <h2>1.3 Dampak Pemanasan Global dan Perubahan Iklim</h2>
+    <p>Dampak pemanasan global bersifat sistemik dan saling berkaitan. Berikut adalah dampak-dampak utamanya:</p>
+
+    <h3>1.3.1 Mencairnya Es dan Naiknya Permukaan Air Laut</h3>
+    <p>Es di kutub dan gletser gunung mencair, menyebabkan volume air laut meningkat. Selain itu, air laut yang memanas juga mengalami ekspansi termal (mengembang). Dampaknya: banjir rob, intrusi air asin ke air tanah, hilangnya pulau-pulau kecil, dan ancaman bagi kota-kota pesisir (termasuk Jakarta, Semarang, Surabaya).</p>
+
+    <h3>1.3.2 Cuaca Ekstrem</h3>
+    <p>Perubahan iklim meningkatkan frekuensi dan intensitas cuaca ekstrem: badai lebih kuat, hujan lebat yang memicu banjir, kekeringan panjang, dan gelombang panas (heatwave).</p>
+
+    <h3>1.3.3 Gangguan Ekosistem dan Keanekaragaman Hayati</h3>
+    <ul>
+      <li><strong>Pemutihan Karang (Coral Bleaching):</strong> Suhu laut yang naik menyebabkan karang mengusir alga simbiotiknya, memutih, dan akhirnya mati.</li>
+      <li><strong>Perubahan Migrasi:</strong> Hewan dan tumbuhan berpindah ke daerah yang lebih dingin (ke kutub atau dataran tinggi). Spesies yang tidak mampu bermigrasi terancam punah.</li>
+      <li><strong>Asidifikasi Laut:</strong> Laut menyerap lebih banyak CO₂, menjadi lebih asam, mengganggu pembentukan cangkang organisme laut (kerang, karang, plankton).</li>
+    </ul>
+
+    <h3>1.3.4 Dampak bagi Kehidupan Manusia</h3>
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Sektor</th><th>Dampak Perubahan Iklim</th></tr>
+        <tr><td>Pertanian</td><td>Gagal panen akibat kekeringan atau banjir, perubahan musim tanam, serangan hama baru</td></tr>
+        <tr><td>Kesehatan</td><td>Penyakit tropis (DBD, malaria) menyebar ke daerah baru, heatstroke, malnutrisi</td></tr>
+        <tr><td>Air Bersih</td><td>Kekeringan mengurangi ketersediaan air, intrusi air asin mencemari air tanah</td></tr>
+        <tr><td>Ekonomi</td><td>Kerugian akibat bencana, biaya adaptasi tinggi, ancaman bagi sektor pariwisata dan perikanan</td></tr>
+        <tr><td>Sosial</td><td>Pengungsi iklim (climate refugees), konflik sumber daya, ketimpangan sosial</td></tr>
+      </table>
+    </div>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 3: Ancaman Tenggelamnya Pulau-Pulau Kecil</div>
+      <p>Indonesia sebagai negara kepulauan sangat rentan terhadap kenaikan muka air laut. Beberapa pulau kecil di Kepulauan Seribu dan Maluku sudah mengalami abrasi parah. Jika suhu global naik 2°C, permukaan laut bisa naik hingga 0,5 meter, mengancam ratusan pulau dan jutaan penduduk pesisir.</p>
+      <p><strong>Pembelajaran:</strong> Perubahan iklim adalah ancaman eksistensial bagi negara kepulauan seperti Indonesia. Aksi global dan lokal sangat mendesak.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 3 — Bumi Tidak Diciptakan Sia-sia</div>
+      <div class="arab">وَمَا خَلَقْنَا السَّمَاءَ وَالْأَرْضَ وَمَا بَيْنَهُمَا بَاطِلًا</div>
+      <p class="terjemah">"Dan Kami tidak menciptakan langit dan bumi dan apa yang ada antara keduanya tanpa hikmah." (QS. Shaad [38]: 27)</p>
+      <p class="sumber">Keseimbangan iklim bumi adalah bagian dari "hikmah" penciptaan. Mengganggu keseimbangan ini berarti mengabaikan hikmah Allah. Menjaga bumi tetap layak huni adalah bentuk syukur dan penghormatan terhadap ciptaan-Nya.</p>
+    </div>
+  </div>
+
+  <!-- 1.4 -->
+  <div class="section">
+    <h2>1.4 Mitigasi dan Adaptasi Perubahan Iklim</h2>
+    <p>Untuk menghadapi perubahan iklim, dunia melakukan dua strategi utama: <strong>mitigasi</strong> (mengurangi penyebab) dan <strong>adaptasi</strong> (menyesuaikan diri dengan dampak).</p>
+
+    <h3>1.4.1 Strategi Mitigasi</h3>
+    <ul>
+      <li><strong>Transisi Energi:</strong> Beralih dari bahan bakar fosil ke energi terbarukan (surya, angin, air, panas bumi).</li>
+      <li><strong>Efisiensi Energi:</strong> Menggunakan teknologi hemat energi, bangunan hijau, transportasi umum.</li>
+      <li><strong>Reboisasi dan Penghijauan:</strong> Menanam pohon untuk menyerap CO₂ dari atmosfer.</li>
+      <li><strong>Pengelolaan Lahan Gambut:</strong> Merestorasi gambut yang kering untuk mencegah kebakaran dan emisi.</li>
+      <li><strong>Pertanian Berkelanjutan:</strong> Mengurangi penggunaan pupuk nitrogen, mengelola limbah ternak untuk biogas.</li>
+      <li><strong>Ekonomi Sirkular:</strong> Mengurangi sampah, daur ulang, memperpanjang usia produk.</li>
+    </ul>
+
+    <h3>1.4.2 Strategi Adaptasi</h3>
+    <ul>
+      <li><strong>Infrastruktur Tahan Iklim:</strong> Membangun tanggul, sistem drainase yang lebih baik, rumah panggung di daerah rawan banjir.</li>
+      <li><strong>Pertanian Adaptif:</strong> Menggunakan varietas tanaman tahan kekeringan atau banjir, mengubah jadwal tanam.</li>
+      <li><strong>Sistem Peringatan Dini:</strong> Mengembangkan teknologi untuk memprediksi bencana iklim.</li>
+      <li><strong>Konservasi Ekosistem:</strong> Melindungi mangrove dan terumbu karang sebagai pelindung alami pesisir.</li>
+    </ul>
+
+    <h3>1.4.3 Komitmen Global: Perjanjian Paris (2015)</h3>
+    <p>Pada COP21 di Paris, 196 negara sepakat untuk membatasi kenaikan suhu global di bawah 2°C, dan berupaya membatasinya hingga 1,5°C. Setiap negara menyusun <strong>Nationally Determined Contributions (NDC)</strong>—komitmen nasional untuk mengurangi emisi. Indonesia berkomitmen mengurangi emisi 29% dengan upaya sendiri, atau 41% dengan bantuan internasional, pada tahun 2030.</p>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 4: Energi Surya di Desa Terpencil</div>
+      <p>Di beberapa desa terpencil di NTT dan Maluku, instalasi panel surya (solar cell) telah menggantikan generator diesel. Selain mengurangi emisi CO₂, energi surya memberikan listrik yang lebih murah dan andal, mendukung pendidikan, kesehatan, dan ekonomi lokal. Ini adalah contoh nyata mitigasi yang juga meningkatkan kesejahteraan masyarakat.</p>
+      <p><strong>Pembelajaran:</strong> Transisi energi tidak hanya soal lingkungan, tetapi juga keadilan sosial dan pembangunan berkelanjutan.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 4 — Menanam Pohon adalah Sedekah</div>
+      <p class="terjemah" style="font-style:normal">Rasulullah ﷺ bersabda: <em>"Tidaklah seorang muslim menanam tanaman atau menanam pohon, kemudian burung, manusia, atau hewan memakan darinya, melainkan itu menjadi sedekah baginya."</em> (HR. Bukhari no. 2320 & Muslim no. 1553)</p>
+      <p class="sumber">Reboisasi dan penghijauan adalah bentuk sedekah jariyah yang pahalanya terus mengalir. Dalam konteks perubahan iklim, menanam pohon juga merupakan aksi mitigasi konkret untuk menyerap CO₂ dan mendinginkan bumi.</p>
+    </div>
+  </div>
+
+  <!-- 1.5 -->
+  <div class="section">
+    <h2>1.5 Aktivitas: Menghitung Jejak Karbon Pribadi</h2>
+    <p><strong>Judul:</strong> "Seberapa Besar Jejak Karbonmu?" &nbsp;|&nbsp; <strong>Waktu:</strong> 1 JP &nbsp;|&nbsp; <strong>Alat:</strong> Kalkulator jejak karbon (online atau lembar kerja), alat tulis.</p>
+    <ol>
+      <li>Pahami konsep <strong>jejak karbon (carbon footprint)</strong>: total emisi GRK yang dihasilkan oleh aktivitas individu, organisasi, atau produk, dinyatakan dalam satuan ton CO₂e (ekuivalen CO₂) per tahun.</li>
+      <li>Hitung jejak karbonmu berdasarkan aktivitas sehari-hari:
+        <ul>
+          <li><strong>Transportasi:</strong> Berapa km kamu berkendara/menggunakan kendaraan umum per minggu?</li>
+          <li><strong>Energi Rumah:</strong> Berapa kWh listrik yang digunakan keluargamu per bulan?</li>
+          <li><strong>Makanan:</strong> Seberapa sering kamu mengonsumsi daging? Berapa banyak makanan yang terbuang?</li>
+          <li><strong>Sampah:</strong> Berapa banyak sampah yang kamu hasilkan? Apakah kamu mendaur ulang?</li>
+        </ul>
+      </li>
+      <li>Bandingkan hasilmu dengan rata-rata nasional (Indonesia: ~2,3 ton CO₂e/orang/tahun) dan global (~4,7 ton CO₂e/orang/tahun).</li>
+      <li><strong>Refleksi & Rencana Aksi:</strong> Tuliskan 3 perubahan kecil yang dapat kamu lakukan untuk mengurangi jejak karbonmu (misal: mengurangi daging, menggunakan transportasi umum, mematikan lampu).</li>
+      <li>Diskusikan dengan teman: Bagaimana jika semua siswa di sekolahmu melakukan perubahan tersebut? Berapa total pengurangan emisi yang bisa dicapai?</li>
+    </ol>
+    <div class="box box-tips">
+      <div class="judul">💡 Indikator Keberhasilan Pertemuan 13</div>
+      <p>Setelah mempelajari pertemuan ini, peserta didik mampu: (1) menjelaskan mekanisme efek rumah kaca dan pemanasan global; (2) mengidentifikasi penyebab utama peningkatan GRK; (3) menganalisis dampak pemanasan global terhadap ekosistem dan kehidupan manusia; (4) membedakan strategi mitigasi dan adaptasi; serta (5) menghitung jejak karbon pribadi dan merancang rencana aksi pengurangan emisi.</p>
+    </div>
+  </div>
+
+  <!-- KESIMPULAN -->
+  <div class="section">
+    <h2>Kesimpulan</h2>
+    <p><strong>Pemanasan global</strong> adalah peningkatan suhu rata-rata bumi akibat peningkatan konsentrasi gas rumah kaca (CO₂, CH₄, N₂O, CFC) di atmosfer. <strong>Perubahan iklim</strong> adalah perubahan pola cuaca jangka panjang yang dipicu oleh pemanasan global. Penyebab utamanya adalah aktivitas manusia: pembakaran bahan bakar fosil, deforestasi, pertanian, dan limbah.</p>
+    <p>Dampaknya sangat luas: mencairnya es dan naiknya permukaan air laut, cuaca ekstrem, gangguan ekosistem (pemutihan karang, perubahan migrasi), serta ancaman bagi pertanian, kesehatan, air bersih, dan ekonomi manusia. Indonesia, sebagai negara kepulauan, sangat rentan terhadap dampak ini.</p>
+    <p>Untuk menghadapinya, diperlukan strategi <strong>mitigasi</strong> (mengurangi emisi melalui transisi energi, reboisasi, efisiensi energi) dan <strong>adaptasi</strong> (menyesuaikan infrastruktur, pertanian, dan sistem peringatan dini). Komitmen global seperti Perjanjian Paris (2015) menjadi kerangka kerja bersama. Perspektif Islam menegaskan bahwa menjaga keseimbangan bumi adalah amanah khalifah: QS. Al-A'raf [7]: 56 melarang kerusakan; QS. Ar-Rum [30]: 41 mengingatkan bahwa kerusakan iklim akibat ulah manusia; QS. Shaad [38]: 27 menyatakan bumi tidak diciptakan sia-sia; dan hadits Bukhari-Muslim menyebut menanam pohon sebagai sedekah jariyah. Pertemuan berikutnya (Pertemuan 14) akan membahas kerusakan lingkungan dan penurunan keanekaragaman hayati.</p>
+  </div>
+
+  <!-- DAFTAR PUSTAKA -->
+  <div class="section">
+    <h2>📚 Daftar Pustaka</h2>
+    <ol>
+      <li>IPCC. (2021). <em>Climate Change 2021: The Physical Science Basis</em>. Cambridge: Cambridge University Press.</li>
+      <li>IPCC. (2022). <em>Climate Change 2022: Impacts, Adaptation and Vulnerability</em>. Cambridge: Cambridge University Press.</li>
+      <li>Kementerian Lingkungan Hidup dan Kehutanan RI. (2022). <em>Laporan Transparansi Nasional Perubahan Iklim Indonesia</em>. Jakarta: KLHK.</li>
+      <li>NASA. (2023). <em>Global Climate Change: Vital Signs of the Planet</em>. Diakses dari climate.nasa.gov.</li>
+      <li>Odum, E. P., & Barrett, G. W. (2006). <em>Fundamentals of Ecology</em> (5th ed.). Thomson Brooks/Cole.</li>
+      <li>Resosardjono, S. (2004). <em>Ekologi: Lingkungan, Keanekaragaman Hayati, dan Pembangunan</em>. Jakarta: Kompas.</li>
+      <li>Smith, T. M., & Smith, R. L. (2015). <em>Elements of Ecology</em> (9th ed.). Pearson.</li>
+      <li>UNFCCC. (2015). <em>The Paris Agreement</em>. Diakses dari unfccc.int.</li>
+      <li>Kementerian Pendidikan Dasar dan Menengah RI. (2025). <em>Buku Teks Biologi SMA/MA Kelas X</em>. Jakarta: Kemendikdasmen.</li>
+      <li>Putri, M. E. (2026). <em>Biologi: Ekosistem dan Interaksinya — Perubahan dan Pelestarian Lingkungan Hidup</em>. Bukittinggi: SMA IT ABI CENTER.</li>
+      <li>Al-Qur'an al-Karim: QS. Al-A'raf [7]: 56; QS. Ar-Rum [30]: 41; QS. Shaad [38]: 27. HR. Bukhari no. 2320 & Muslim no. 1553.</li>
+    </ol>
+  </div>
+
+  <!-- UJI FORMATIF -->
+  <div class="uji" id="uji">
+    <h2>📋 Uji Formatif Pertemuan 13</h2>
+    <p class="sub">📝 Bagian A: Pilihan Ganda (10 soal × 10 poin) &nbsp;|&nbsp; ✍️ Bagian B: Essay (5 soal × 20 poin) &nbsp;|&nbsp; 📚 Materi: Pemanasan global, efek rumah kaca, perubahan iklim, dampak, mitigasi, adaptasi</p>
+
+    <form id="formUji" action="https://formsubmit.co/monikaekaputri23@gmail.com" method="POST" target="_blank">
+      <input type="hidden" name="_subject" id="subjekEmail" value="Hasil Uji Formatif 13 - BIOLOGI">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_honey" style="display:none">
+      <input type="hidden" name="Skor_Bagian_A" id="skorAHidden" value="">
+      <input type="hidden" name="Skor_Bagian_B" id="skorBHidden" value="">
+      <input type="hidden" name="Skor_Total" id="skorTotalHidden" value="">
+      <input type="hidden" name="Predikat" id="predikatHidden" value="">
+
+      <div class="peringatan" id="peringatan"></div>
+
+      <!-- DATA PESERTA -->
+      <div class="fieldset">
+        <legend>📋 Data Peserta Didik</legend>
+        <div class="grid2">
+          <div><label>* Nama Lengkap <span class="wajib">*</span></label><input type="text" name="Nama_Lengkap" id="nama" placeholder="Nama lengkap"></div>
+          <div><label>* NIS / NISN <span class="wajib">*</span></label><input type="text" name="NIS_NISN" id="nis" placeholder="Nomor induk siswa"></div>
+          <div><label>* Kelas <span class="wajib">*</span></label>
+            <select name="Kelas" id="kelas">
+              <option value="">— Pilih Kelas —</option>
+              <option>X IPA</option><option>XI IPA</option><option>XII IPA</option>
+              <option>X IPS</option><option>XI IPS</option><option>XII IPS</option>
+            </select>
+          </div>
+          <div><label>📅 Tanggal Ujian <span class="wajib">*</span></label><input type="date" name="Tanggal_Ujian" id="tanggal"></div>
+          <div><label>Asrama / Non-Asrama</label>
+            <select name="Asrama"><option value="">— Opsional —</option><option>Asrama</option><option>Non-Asrama</option></select>
+          </div>
+          <div><label>Wali Kelas</label><input type="text" name="Wali_Kelas" placeholder="Opsional"></div>
+        </div>
+      </div>
+
+      <!-- BAGIAN A -->
+      <div class="fieldset">
+        <legend>📋 Bagian A – Pilihan Ganda (Skor 10/soal)</legend>
+        <div class="soal"><p class="tanya">1. Proses alami di mana gas-gas tertentu di atmosfer memerangkap panas matahari disebut...</p>
+          <label class="opsi"><input type="radio" name="pg1" value="a"> a. Efek rumah kaca</label>
+          <label class="opsi"><input type="radio" name="pg1" value="b"> b. Penipisan ozon</label>
+          <label class="opsi"><input type="radio" name="pg1" value="c"> c. Hujan asam</label>
+          <label class="opsi"><input type="radio" name="pg1" value="d"> d. Eutrofikasi</label></div>
+        <div class="soal"><p class="tanya">2. Gas rumah kaca utama yang dihasilkan dari pembakaran bahan bakar fosil adalah...</p>
+          <label class="opsi"><input type="radio" name="pg2" value="a"> a. Oksigen (O₂)</label>
+          <label class="opsi"><input type="radio" name="pg2" value="b"> b. Nitrogen (N₂)</label>
+          <label class="opsi"><input type="radio" name="pg2" value="c"> c. Karbon Dioksida (CO₂)</label>
+          <label class="opsi"><input type="radio" name="pg2" value="d"> d. Helium (He)</label></div>
+        <div class="soal"><p class="tanya">3. Salah satu dampak langsung pemanasan global terhadap daerah kutub dan pegunungan tinggi adalah...</p>
+          <label class="opsi"><input type="radio" name="pg3" value="a"> a. Mencairnya es dan gletser</label>
+          <label class="opsi"><input type="radio" name="pg3" value="b"> b. Meningkatnya salju abadi</label>
+          <label class="opsi"><input type="radio" name="pg3" value="c"> c. Menurunnya permukaan air laut</label>
+          <label class="opsi"><input type="radio" name="pg3" value="d"> d. Meningkatnya keanekaragaman hayati kutub</label></div>
+        <div class="soal"><p class="tanya">4. Sumber utama peningkatan CO₂ di atmosfer sejak era industri adalah...</p>
+          <label class="opsi"><input type="radio" name="pg4" value="a"> a. Aktivitas vulkanik</label>
+          <label class="opsi"><input type="radio" name="pg4" value="b"> b. Pembakaran bahan bakar fosil</label>
+          <label class="opsi"><input type="radio" name="pg4" value="c"> c. Pernapasan manusia</label>
+          <label class="opsi"><input type="radio" name="pg4" value="d"> d. Fotosintesis tumbuhan</label></div>
+        <div class="soal"><p class="tanya">5. Kesepakatan global tahun 2015 yang bertujuan membatasi kenaikan suhu bumi disebut...</p>
+          <label class="opsi"><input type="radio" name="pg5" value="a"> a. Protokol Kyoto</label>
+          <label class="opsi"><input type="radio" name="pg5" value="b"> b. Konvensi Stockholm</label>
+          <label class="opsi"><input type="radio" name="pg5" value="c"> c. Perjanjian Paris</label>
+          <label class="opsi"><input type="radio" name="pg5" value="d"> d. Agenda 21</label></div>
+        <div class="soal"><p class="tanya">6. Upaya menyesuaikan diri dengan dampak perubahan iklim yang sudah terjadi disebut...</p>
+          <label class="opsi"><input type="radio" name="pg6" value="a"> a. Mitigasi</label>
+          <label class="opsi"><input type="radio" name="pg6" value="b"> b. Adaptasi</label>
+          <label class="opsi"><input type="radio" name="pg6" value="c"> c. Remediasi</label>
+          <label class="opsi"><input type="radio" name="pg6" value="d"> d. Restorasi</label></div>
+        <div class="soal"><p class="tanya">7. Berikut ini yang termasuk strategi mitigasi perubahan iklim adalah...</p>
+          <label class="opsi"><input type="radio" name="pg7" value="a"> a. Membangun tanggul di pesisir</label>
+          <label class="opsi"><input type="radio" name="pg7" value="b"> b. Menggunakan varietas padi tahan kekeringan</label>
+          <label class="opsi"><input type="radio" name="pg7" value="c"> c. Beralih ke energi terbarukan (surya, angin)</label>
+          <label class="opsi"><input type="radio" name="pg7" value="d"> d. Membuat sistem peringatan dini banjir</label></div>
+        <div class="soal"><p class="tanya">8. Perubahan iklim dapat meningkatkan frekuensi dan intensitas...</p>
+          <label class="opsi"><input type="radio" name="pg8" value="a"> a. Gerhana matahari</label>
+          <label class="opsi"><input type="radio" name="pg8" value="b"> b. Gempa bumi tektonik</label>
+          <label class="opsi"><input type="radio" name="pg8" value="c"> c. Cuaca ekstrem (badai, banjir, kekeringan)</label>
+          <label class="opsi"><input type="radio" name="pg8" value="d"> d. Aktivitas vulkanik</label></div>
+        <div class="soal"><p class="tanya">9. Berikut ini yang BUKAN merupakan gas rumah kaca adalah...</p>
+          <label class="opsi"><input type="radio" name="pg9" value="a"> a. Karbon Dioksida (CO₂)</label>
+          <label class="opsi"><input type="radio" name="pg9" value="b"> b. Oksigen (O₂)</label>
+          <label class="opsi"><input type="radio" name="pg9" value="c"> c. Metana (CH₄)</label>
+          <label class="opsi"><input type="radio" name="pg9" value="d"> d. Nitrous Oxide (N₂O)</label></div>
+        <div class="soal"><p class="tanya">10. QS. Ar-Rum [30]: 41 yang menyebutkan "Telah tampak kerusakan di darat dan di laut disebabkan karena perbuatan tangan manusia" sangat relevan dengan isu...</p>
+          <label class="opsi"><input type="radio" name="pg10" value="a"> a. Suksesi ekologi alami</label>
+          <label class="opsi"><input type="radio" name="pg10" value="b"> b. Daur biogeokimia alami</label>
+          <label class="opsi"><input type="radio" name="pg10" value="c"> c. Perubahan iklim antropogenik</label>
+          <label class="opsi"><input type="radio" name="pg10" value="d"> d. Evolusi spesies</label></div>
+      </div>
+
+      <!-- BAGIAN B -->
+      <div class="fieldset">
+        <legend>✍️ Bagian B – Essay (Skor 20/soal)</legend>
+        <div class="soal"><p class="tanya">1. Jelaskan perbedaan antara efek rumah kaca alami dan peningkatan efek rumah kaca akibat aktivitas manusia! Mengapa efek rumah kaca alami justru penting bagi kehidupan di bumi?</p>
+          <textarea name="essay1" id="e1" placeholder="Tulis jawabanmu di sini (minimal 2 kalimat)..."></textarea></div>
+        <div class="soal"><p class="tanya">2. Identifikasi dan jelaskan 4 penyebab utama peningkatan gas rumah kaca di atmosfer! Berikan contoh konkret aktivitas manusia untuk masing-masing penyebab!</p>
+          <textarea name="essay2" id="e2" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">3. Analisis dampak pemanasan global terhadap: (a) ekosistem laut, (b) daerah pesisir, dan (c) sektor pertanian! Berikan contoh nyata yang terjadi di Indonesia!</p>
+          <textarea name="essay3" id="e3" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">4. Jelaskan perbedaan antara mitigasi dan adaptasi perubahan iklim! Berikan masing-masing 3 contoh strategi yang dapat diterapkan di Indonesia!</p>
+          <textarea name="essay4" id="e4" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">5. Kaitkan QS. Ar-Rum [30]: 41 dan QS. Shaad [38]: 27 dengan isu perubahan iklim! Tuliskan 3 aksi nyata yang dapat kamu lakukan sebagai pelajar untuk mengurangi jejak karbon pribadimu!</p>
+          <textarea name="essay5" id="e5" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+      </div>
+
+      <!-- HASIL -->
+      <div class="hasil" id="hasil">
+        <div class="angka" id="skorTotal">0</div>
+        <div class="rincian" id="rincian"></div>
+        <div class="predikat" id="predikat"></div>
+        <div class="feedback" id="feedback"></div>
+      </div>
+      <div class="status-kirim" id="statusKirim"></div>
+
+      <!-- TOMBOL AKSI -->
+      <div class="aksi">
+        <button type="button" class="btn btn-kirim" onclick="kirimDanLihatHasil()">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+        <button type="button" class="btn btn-hijau" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+        <button type="button" class="btn btn-hijau" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+        <button type="button" class="btn btn-kecil" style="background:#fff;border:2px solid var(--hijau-gelap);color:var(--hijau-gelap)" onclick="kirimEmailDosen()">✉️ KIRIM EMAIL DOSEN</button>
+        <button type="reset" class="btn btn-merah" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="footnav">
+    <a href="12.html">← Pertemuan 12: Jenis Limbah dan Sumber Pencemaran</a> |
+    <a href="#top">↑ Ke Atas</a> |
+    <a href="14.html">Pertemuan 14: Kerusakan Lingkungan dan Keanekaragaman Hayati →</a>
+  </div>
+
+</div>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <p>© 2026 Monika Eka Putri, S.Pd. — SMA IT ABI CENTER | 📧 <a href="mailto:monikaekaputri23@gmail.com">monikaekaputri23@gmail.com</a><br>
+    Buku BIOLOGI • Bab 2 – Pertemuan 13 dari 18</p>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   UJI FORMATIF — PENILAIAN OTOMATIS + PENGIRIMAN FORMSUBMIT.CO
+   Email tujuan: monikaekaputri23@gmail.com
+   ============================================================ */
+
+const KUNCI_PG = { pg1:'a', pg2:'c', pg3:'a', pg4:'b', pg5:'c', pg6:'b', pg7:'c', pg8:'c', pg9:'b', pg10:'c' };
+
+const KATA_KUNCI = {
+  e1: ['efek rumah kaca','alami','aktivitas manusia','gas','atmosfer','suhu','bumi','hangat','co2','penting','kehidupan','tanpa','minus','18'],
+  e2: ['penyebab','bahan bakar fosil','deforestasi','industri','pertanian','peternakan','limbah','sampah','grk','emisi','co2','metana'],
+  e3: ['dampak','laut','pesisir','pertanian','es mencair','muka air laut','cuaca ekstrem','ekosistem','karang','indonesia','gagal panen','banjir'],
+  e4: ['mitigasi','adaptasi','perbedaan','mengurangi','menyesuaikan','energi terbarukan','reboisasi','efisiensi','tanggul','varietas tahan','peringatan dini'],
+  e5: ['ar-rum','shaad','kerusakan','iklim','jejak karbon','aksi','pelajar','mengurangi','hemat energi','transportasi umum','daur ulang','khalifah','tadabbur','lestari']
+};
+
+function hitungSkor(){
+  let benar = 0, detailPG = [];
+  for (const [q,kunci] of Object.entries(KUNCI_PG)){
+    const sel = document.querySelector(`input[name="${q}"]:checked`);
+    const jawab = sel ? sel.value : '(kosong)';
+    const ok = jawab === kunci;
+    if (ok) benar++;
+    detailPG.push(`${q.replace('pg','Soal ')}: ${ok ? '✔️ benar' : '✘ salah (kunci: '+kunci+')'}`);
+  }
+  const skorA = benar * 10;
+
+  let skorB = 0, detailEssay = [];
+  for (const [id,kw] of Object.entries(KATA_KUNCI)){
+    const teks = (document.getElementById(id).value || '').toLowerCase();
+    const cocok = kw.filter(k => teks.includes(k));
+    const s = Math.min(20, Math.round(20 * cocok.length / Math.max(kw.length,1)));
+    skorB += s;
+    detailEssay.push(`${id.toUpperCase().replace('E','Essay ')}: ${s}/20 — kata kunci terdeteksi: ${cocok.length}/${kw.length}`);
+  }
+
+  const total = Math.round((skorA + skorB) / 2);
+  let predikat;
+  if (total >= 90) predikat = 'A — Sangat Kompeten 🌟';
+  else if (total >= 80) predikat = 'B — Kompeten ✅';
+  else if (total >= 70) predikat = 'C — Cukup (perlu penguatan) 📖';
+  else predikat = 'D — Perlu Remedial 🔁';
+
+  return { skorA, skorB, total, predikat, benar, detailPG, detailEssay };
+}
+
+function validasi(){
+  const peringatan = document.getElementById('peringatan');
+  const pesan = [];
+  const nama = document.getElementById('nama').value.trim();
+  const nis = document.getElementById('nis').value.trim();
+  const kelas = document.getElementById('kelas').value;
+  const tanggal = document.getElementById('tanggal').value;
+  if (!nama) pesan.push('Nama Lengkap belum diisi.');
+  if (!nis) pesan.push('NIS/NISN belum diisi.');
+  if (!kelas) pesan.push('Kelas belum dipilih.');
+  if (!tanggal) pesan.push('Tanggal Ujian belum diisi.');
+  for (let i=1;i<=10;i++){ if(!document.querySelector(`input[name="pg${i}"]:checked`)) pesan.push(`Soal PG ${i} belum dijawab.`); }
+  for (let i=1;i<=5;i++){ if((document.getElementById('e'+i).value||'').trim().length < 15) pesan.push(`Essay ${i} belum dijawab (minimal 15 karakter).`); }
+
+  if (pesan.length){
+    peringatan.style.display = 'block';
+    peringatan.innerHTML = '⚠️ Mohon lengkapi data dan jawaban terlebih dahulu!<br>' + pesan.map(p=>'• '+p).join('<br>');
+    peringatan.scrollIntoView({behavior:'smooth', block:'center'});
+    return false;
+  }
+  peringatan.style.display = 'none';
+  return true;
+}
+
+function tampilkanHasil(h){
+  const box = document.getElementById('hasil');
+  box.style.display = 'block';
+  document.getElementById('skorTotal').textContent = h.total;
+  document.getElementById('rincian').innerHTML =
+    `Bagian A (PG): <strong>${h.benar}/10 benar → ${h.skorA}/100</strong> &nbsp;|&nbsp; Bagian B (Essay): <strong>${h.skorB}/100</strong> &nbsp;|&nbsp; Skor Total: <strong>${h.total}/100</strong>`;
+  document.getElementById('predikat').textContent = h.predikat;
+  document.getElementById('feedback').innerHTML =
+    '<strong>📌 Rincian Penilaian:</strong><br>' +
+    h.detailPG.join('<br>') + '<br><br>' + h.detailEssay.join('<br>') +
+    '<br><em>Catatan: skor essay berbasis kata kunci; guru akan memverifikasi ulang jawaban Anda.</em>';
+  box.scrollIntoView({behavior:'smooth', block:'center'});
+}
+
+function siapkanDataTersembunyi(h){
+  document.getElementById('skorAHidden').value = h.skorA;
+  document.getElementById('skorBHidden').value = h.skorB;
+  document.getElementById('skorTotalHidden').value = h.total;
+  document.getElementById('predikatHidden').value = h.predikat;
+  document.getElementById('subjekEmail').value =
+    `Hasil Uji Formatif 13 — ${document.getElementById('nama').value} (${document.getElementById('kelas').value}) — Skor ${h.total}/100`;
+}
+
+function status(msg, ok){
+  const s = document.getElementById('statusKirim');
+  s.style.display = 'block';
+  s.className = 'status-kirim ' + (ok ? 'sukses' : 'gagal');
+  s.innerHTML = msg;
+}
+
+async function kirimDanLihatHasil(){
+  if (!validasi()) return;
+  const h = hitungSkor();
+  tampilkanHasil(h);
+  siapkanDataTersembunyi(h);
+
+  const form = document.getElementById('formUji');
+  const fd = new FormData(form);
+  status('⏳ Mengirim jawaban ke email guru…', true);
+  try {
+    const res = await fetch('https://formsubmit.co/ajax/monikaekaputri23@gmail.com', {
+      method: 'POST', body: fd
+    });
+    const data = await res.json();
+    if (data.success === 'true' || data.success === true) {
+      status('✅ Jawaban berhasil dikirim ke <strong>monikaekaputri23@gmail.com</strong>. Skor Anda telah tersimpan di atas.', true);
+    } else {
+      throw new Error(data.message || 'Gagal');
+    }
+  } catch (err) {
+    status('⚠️ Pengiriman otomatis gagal ('+err.message+'). Skor tetap tampil di layar. Silakan gunakan tombol <strong>KIRIM EMAIL DOSEN</strong> sebagai alternatif.', false);
+  }
+}
+
+function kirimEmailDosen(){
+  if (!validasi()) return;
+  const h = hitungSkor();
+  tampilkanHasil(h);
+  siapkanDataTersembunyi(h);
+  document.getElementById('formUji').submit();
+}
+
+function unduhPDF(){
+  if (!validasi()) return;
+  const h = hitungSkor(); tampilkanHasil(h);
+  setTimeout(() => window.print(), 300);
+}
+
+function unduhSkor(){
+  if (!validasi()) return;
+  const h = hitungSkor(); tampilkanHasil(h);
+  const w = window.open('', '_blank');
+  w.document.write(`<!DOCTYPE html><html><head><title>Skor Uji Formatif 13</title>
+    <style>body{font-family:Segoe UI,Arial;padding:40px;color:#1f2937}
+    .box{border:2px solid #16a34a;border-radius:12px;padding:28px;max-width:640px;margin:auto}
+    h1{color:#14532d;font-size:1.3rem} .skor{font-size:2.6rem;font-weight:800;color:#14532d}
+    table{width:100%;border-collapse:collapse;margin-top:14px} td,th{border:1px solid #d1d5db;padding:8px;font-size:.9rem;text-align:left}</style>
+    </head><body><div class="box">
+    <h1>📊 Skor Uji Formatif — Pertemuan 13: Pemanasan Global dan Perubahan Iklim</h1>
+    <p>Buku BIOLOGI — Monika Eka Putri, S.Pd. | SMA IT ABI CENTER</p>
+    <table>
+      <tr><th>Nama</th><td>${document.getElementById('nama').value}</td></tr>
+      <tr><th>NIS/NISN</th><td>${document.getElementById('nis').value}</td></tr>
+      <tr><th>Kelas</th><td>${document.getElementById('kelas').value}</td></tr>
+      <tr><th>Tanggal</th><td>${document.getElementById('tanggal').value}</td></tr>
+      <tr><th>Bagian A (PG)</th><td>${h.skorA}/100</td></tr>
+      <tr><th>Bagian B (Essay)</th><td>${h.skorB}/100</td></tr>
+      <tr><th>Skor Total</th><td class="skor">${h.total}/100</td></tr>
+      <tr><th>Predikat</th><td>${h.predikat}</td></tr>
+    </table>
+    <p style="margin-top:18px;font-size:.8rem;color:#6b7280">Dokumen ini dihasilkan otomatis oleh sistem uji formatif e-book BIOLOGI. Simpan sebagai PDF melalui menu cetak browser (Ctrl/Cmd + P).</p>
+    </div><script>window.print()</script></body></html>`);
+  w.document.close();
+}
+
+function mulaiUlang(){
+  document.getElementById('hasil').style.display = 'none';
+  document.getElementById('statusKirim').style.display = 'none';
+  document.getElementById('peringatan').style.display = 'none';
+  document.querySelectorAll('.opsi.terpilih').forEach(o=>o.classList.remove('terpilih'));
+}
+
+document.querySelectorAll('.opsi input[type=radio]').forEach(r=>{
+  r.addEventListener('change', ()=>{
+    r.closest('.soal').querySelectorAll('.opsi').forEach(o=>o.classList.remove('terpilih'));
+    r.closest('.opsi').classList.add('terpilih');
+  });
+});
+</script>
+
+</body>
+</html>

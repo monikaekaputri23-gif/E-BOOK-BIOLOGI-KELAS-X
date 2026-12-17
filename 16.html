@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 16: Pengelolaan Lingkungan Berkelanjutan, Pengurangan Sampah, dan Penerapan 3R — BIOLOGI</title>
+<meta name="description" content="Materi Pertemuan 16 Buku BIOLOGI: Pengelolaan lingkungan berkelanjutan, pengurangan sampah, penerapan 3R (Reduce, Reuse, Recycle), ekonomi sirkular, teknologi pengolahan sampah, serta perspektif Islam tentang gaya hidup sederhana dan menjaga kebersihan.">
+<style>
+  :root{
+    --hijau-gelap:#14532d; --hijau:#16a34a; --hijau-muda:#dcfce7; --krem:#f0fdf4;
+    --teks:#1f2937; --abu:#6b7280; --biru:#e0f2fe; --biru-tks:#075985;
+    --ungu:#f3e8ff; --ungu-tks:#6b21a8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}
+  html{scroll-behavior:smooth}
+  body{color:var(--teks);background:var(--krem);line-height:1.7}
+  a{text-decoration:none}
+  .container{width:min(980px,94%);margin:0 auto}
+
+  nav{position:sticky;top:0;z-index:50;background:rgba(20,83,45,.97);backdrop-filter:blur(6px)}
+  nav .container{display:flex;justify-content:space-between;align-items:center;padding:13px 0;flex-wrap:wrap;gap:8px}
+  .logo{color:#fff;font-weight:800;font-size:1.05rem}
+  .logo span{color:#86efac}
+  nav ul{display:flex;gap:18px;list-style:none;flex-wrap:wrap}
+  nav ul a{color:#d1fae5;font-size:.88rem;font-weight:600;transition:.2s}
+  nav ul a:hover{color:#fff}
+
+  header.bab{background:linear-gradient(135deg,#14532d,#166534 60%,#15803d);color:#fff;padding:64px 0 56px;text-align:center}
+  header.bab .label{display:inline-block;background:rgba(134,239,172,.2);border:1px solid rgba(134,239,172,.6);color:#bbf7d0;padding:5px 18px;border-radius:999px;font-weight:700;font-size:.85rem;margin-bottom:16px}
+  header.bab h1{font-size:clamp(1.6rem,4vw,2.5rem);margin-bottom:12px;line-height:1.25}
+  header.bab p{color:#dcfce7;max-width:680px;margin:0 auto 26px}
+  .btn{display:inline-block;padding:12px 24px;border-radius:10px;font-weight:700;transition:.25s;margin:5px}
+  .btn-primary{background:#86efac;color:#14532d}
+  .btn-primary:hover{background:#bbf7d0;transform:translateY(-2px)}
+  .btn-outline{border:2px solid #86efac;color:#86efac}
+  .btn-outline:hover{background:#86efac;color:#14532d}
+  .btn-kecil{padding:9px 18px;font-size:.85rem}
+
+  main{padding:48px 0}
+  .section{background:#fff;border-radius:14px;padding:34px;margin-bottom:30px;box-shadow:0 6px 20px rgba(20,83,45,.07)}
+  .section h2{color:var(--hijau-gelap);font-size:1.5rem;margin-bottom:16px;padding-bottom:10px;border-bottom:3px solid var(--hijau)}
+  .section h3{color:var(--hijau);font-size:1.15rem;margin:22px 0 10px}
+  .section h4{color:var(--hijau-gelap);font-size:1.02rem;margin:18px 0 8px}
+  .section p{margin-bottom:12px;text-align:justify}
+  .section ul,.section ol{margin:0 0 14px 26px}
+  .section li{margin-bottom:6px}
+  .section strong{color:var(--hijau-gelap)}
+
+  .box{border-radius:12px;padding:20px 22px;margin:18px 0;border-left:6px solid}
+  .box .judul{font-weight:800;margin-bottom:8px}
+  .box-konsep{background:var(--hijau-muda);border-color:var(--hijau)}
+  .box-kasus{background:var(--biru);border-color:var(--biru-tks)}
+  .box-kasus .judul{color:var(--biru-tks)}
+  .box-refleksi{background:var(--ungu);border-color:var(--ungu-tks)}
+  .box-refleksi .judul{color:var(--ungu-tks)}
+  .box-dalil{background:#ecfdf5;border:1px solid #059669;border-left:6px solid #059669}
+  .box-dalil .judul{color:#047857}
+  .box-dalil .arab{font-size:1.35rem;text-align:right;direction:rtl;font-family:'Traditional Arabic','Scheherazade New',serif;line-height:2;margin:8px 0;color:#065f46}
+  .box-dalil .terjemah{font-style:italic;color:#374151}
+  .box-dalil .sumber{font-size:.85rem;color:var(--abu);margin-top:6px}
+  .box-tips{background:#fefce8;border-color:#eab308}
+  .box-tips .judul{color:#a16207}
+  .box-waspada{background:#fef2f2;border-color:#dc2626}
+  .box-waspada .judul{color:#b91c1c}
+  .box-video{background:#111827;color:#e5e7eb;text-align:center;padding:26px}
+  .box-video .judul{color:#fbbf24}
+  .box-video small{color:#9ca3af}
+
+  .tabel-wrap{overflow-x:auto;margin:16px 0}
+  table{width:100%;border-collapse:collapse;font-size:.92rem;background:#fff}
+  th{background:var(--hijau-gelap);color:#fff;padding:11px 12px;text-align:left}
+  td{padding:10px 12px;border-bottom:1px solid #e5e7eb;vertical-align:top}
+  tr:nth-child(even) td{background:#f8fafc}
+  table.kunci td:first-child{font-weight:700;color:var(--hijau-gelap)}
+
+  .uji{background:#fff;border-radius:14px;padding:34px;box-shadow:0 6px 20px rgba(20,83,45,.1);border-top:6px solid var(--hijau-gelap)}
+  .uji h2{color:var(--hijau-gelap);text-align:center;font-size:1.5rem;margin-bottom:6px}
+  .uji .sub{text-align:center;color:var(--abu);font-size:.9rem;margin-bottom:22px}
+  .fieldset{border:2px solid var(--hijau-muda);border-radius:12px;padding:20px;margin-bottom:22px}
+  .fieldset legend{font-weight:800;color:var(--hijau-gelap);padding:0 10px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font-weight:600;font-size:.9rem;margin-bottom:5px;color:#374151}
+  input[type=text],input[type=date],select,textarea{width:100%;padding:11px 13px;border:1.5px solid #d1d5db;border-radius:8px;font-size:.95rem;font-family:inherit;background:#fff}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--hijau);box-shadow:0 0 0 3px rgba(22,163,74,.15)}
+  textarea{min-height:90px;resize:vertical}
+  .soal{margin-bottom:20px;padding-bottom:14px;border-bottom:1px dashed #e5e7eb}
+  .soal p.tanya{font-weight:600;margin-bottom:10px}
+  .opsi{display:block;margin-bottom:7px;padding:9px 13px;border:1.5px solid #e5e7eb;border-radius:8px;cursor:pointer;transition:.15s;font-size:.93rem}
+  .opsi:hover{border-color:var(--hijau);background:var(--krem)}
+  .opsi input{margin-right:10px;accent-color:var(--hijau)}
+  .opsi.terpilih{border-color:var(--hijau);background:var(--hijau-muda)}
+  .wajib{color:#dc2626}
+  .peringatan{display:none;background:#fef2f2;border:1.5px solid #fca5a5;color:#b91c1c;padding:14px 18px;border-radius:10px;margin-bottom:18px;font-weight:600}
+  .hasil{display:none;background:var(--hijau-muda);border:2px solid var(--hijau);border-radius:12px;padding:24px;margin:20px 0;text-align:center}
+  .hasil .angka{font-size:3rem;font-weight:800;color:var(--hijau-gelap)}
+  .hasil .rincian{color:#374151;margin:8px 0}
+  .hasil .predikat{display:inline-block;background:var(--hijau-gelap);color:#fff;padding:6px 20px;border-radius:999px;font-weight:700;margin-top:8px}
+  .hasil .feedback{text-align:left;margin-top:16px;font-size:.9rem;background:#fff;border-radius:10px;padding:16px}
+  .aksi{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
+  .aksi .btn{margin:0;font-size:.9rem}
+  .btn-kirim{background:var(--hijau-gelap);color:#fff}
+  .btn-kirim:hover{background:#166534}
+  .btn-hijau{background:var(--hijau);color:#fff}
+  .btn-hijau:hover{background:#15803d}
+  .btn-merah{background:#fff;border:2px solid #dc2626;color:#dc2626}
+  .btn-merah:hover{background:#dc2626;color:#fff}
+  .status-kirim{display:none;margin-top:14px;padding:12px 16px;border-radius:10px;font-weight:600;text-align:center}
+  .sukses{background:#dcfce7;color:#166534;border:1.5px solid #86efac}
+  .gagal{background:#fef2f2;color:#b91c1c;border:1.5px solid #fca5a5}
+
+  .footnav{text-align:center;margin:34px 0;font-size:.95rem}
+  .footnav a{color:var(--hijau-gelap);font-weight:700}
+  .footnav a:hover{text-decoration:underline}
+
+  footer.site{background:#0f2e1c;color:#9ca3af;text-align:center;padding:28px 0;font-size:.85rem}
+  footer.site a{color:#86efac}
+
+  @media(max-width:700px){.grid2{grid-template-columns:1fr}}
+  @media print{
+    nav,.btn,header.bab .aksi-top,.footnav,.aksi,.status-kirim,.peringatan{display:none!important}
+    .section,.uji{box-shadow:none;border:1px solid #ddd}
+    body{background:#fff}
+  }
+</style>
+</head>
+<body id="top">
+
+<nav>
+  <div class="container">
+    <div class="logo">🌿 BIOLOGI <span>— SMA IT ABI CENTER</span></div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="index.html#about">Tentang</a></li>
+      <li><a href="index.html#toc">Daftar Bab</a></li>
+      <li><a href="index.html#author">Penulis</a></li>
+      <li><a href="respon-pembaca.html" target="_blank">Respon Pembaca</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="bab">
+  <div class="container">
+    <span class="label">📗 BAB 2 • Pertemuan 16 dari 18</span>
+    <h1>Pengelolaan Lingkungan Berkelanjutan, Pengurangan Sampah, dan Penerapan 3R (Reduce, Reuse, Recycle)</h1>
+    <p>Mempelajari konsep pembangunan berkelanjutan (sustainable development), hierarki pengelolaan sampah (3R → 5R → 7R), jenis-jenis sampah dan teknologi pengolahannya, ekonomi sirkular, bank sampah, serta perspektif Islam tentang gaya hidup sederhana (zuhud), larangan berlebih-lebihan (israf), dan menjaga kebersihan.</p>
+    <div class="aksi-top">
+      <a class="btn btn-outline btn-kecil" href="15.html">← Pertemuan 15</a>
+      <a class="btn btn-primary btn-kecil" href="#sub1">📖 Mulai Membaca</a>
+      <a class="btn btn-outline btn-kecil" href="17.html">Pertemuan 17 →</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="container">
+
+  <!-- PENDAHULUAN -->
+  <div class="section">
+    <h2>Pendahuluan</h2>
+    <p>Pada pertemuan sebelumnya, kita telah mempelajari berbagai upaya pelestarian lingkungan melalui konservasi, reboisasi, dan perlindungan habitat. Namun, pelestarian lingkungan tidak hanya tentang melindungi hutan dan satwa liar—ia juga mencakup <strong>bagaimana kita mengelola sumber daya dan sampah dalam kehidupan sehari-hari</strong>.</p>
+    <p>Setiap hari, manusia menghasilkan jutaan ton sampah di seluruh dunia. Di Indonesia saja, produksi sampah mencapai <strong>67,8 juta ton per tahun</strong> (KLHK, 2022), dengan hanya sekitar 10% yang didaur ulang. Sisanya dibakar, dibuang ke TPA, atau bahkan mencemari sungai dan laut. Jika tidak dikelola dengan baik, sampah akan menjadi bom waktu bagi lingkungan dan kesehatan manusia.</p>
+    <p>Pertemuan ini akan membahas konsep <strong>pembangunan berkelanjutan</strong>, hierarki pengelolaan sampah dari <strong>3R (Reduce, Reuse, Recycle)</strong> hingga <strong>7R</strong>, jenis-jenis sampah dan teknologi pengolahannya, serta konsep <strong>ekonomi sirkular</strong> yang menjadi paradigma baru pengelolaan sumber daya. Pemahaman ini sangat praktis dan langsung dapat diterapkan dalam kehidupan sehari-hari.</p>
+
+    <div class="box box-video">
+      <div class="judul">🎬 Video: Pengelolaan Sampah dan Gaya Hidup Berkelanjutan</div>
+      <p>Saksikan bagaimana prinsip 3R dan ekonomi sirkular dapat mengubah cara kita mengelola sampah.</p>
+      <small>Sumber: Youtube / Kanal Pendidikan Biologi</small>
+    </div>
+
+    <div class="box box-konsep">
+      <div class="judul">🔑 Konsep Kunci</div>
+      <p><strong>Pembangunan Berkelanjutan (Sustainable Development):</strong> Pembangunan yang memenuhi kebutuhan generasi sekarang tanpa mengorbankan kemampuan generasi mendatang untuk memenuhi kebutuhan mereka.</p>
+      <p><strong>3R:</strong> Reduce (mengurangi), Reuse (menggunakan kembali), Recycle (mendaur ulang).</p>
+      <p><strong>5R:</strong> 3R + Refuse (menolak) + Rot (mengompos).</p>
+      <p><strong>7R:</strong> 5R + Rethink (memikirkan ulang) + Repair (memperbaiki).</p>
+      <p><strong>Ekonomi Sirkular:</strong> Model ekonomi yang meminimalkan limbah dengan menjaga produk, material, dan sumber daya tetap digunakan selama mungkin.</p>
+      <p><strong>Bank Sampah:</strong> Sistem pengelolaan sampah berbasis masyarakat di mana sampah ditabung dan ditukar dengan uang atau barang.</p>
+      <p><strong>TPS3R:</strong> Tempat Pengolahan Sampah Reduce, Reuse, Recycle di tingkat komunitas.</p>
+      <p><strong>Sanitary Landfill:</strong> TPA modern dengan sistem kedap air, pengolahan lindi, dan penangkapan gas metana.</p>
+    </div>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 1: Bank Sampah Induk "Sedekah Bumi" di Yogyakarta</div>
+      <p>Bank Sampah Induk "Sedekah Bumi" di Yogyakarta mengelola sampah dari 150 bank sampah unit di seluruh DIY. Setiap bulan, mereka mengumpulkan <strong>100+ ton sampah terpilah</strong> yang diolah menjadi produk bernilai ekonomi: plastik menjadi bijih plastik, kertas menjadi bubur kertas, organik menjadi kompos. Sampah yang "ditabung" warga ditukar dengan uang, sembako, atau bahkan pembayaran listrik.</p>
+      <p><strong>Hasil:</strong> Volume sampah ke TPA berkurang 40%, pendapatan warga meningkat, dan kesadaran lingkungan masyarakat tumbuh. Model ini telah direplikasi di berbagai kota di Indonesia.</p>
+      <p><strong>Pembelajaran:</strong> Pengelolaan sampah yang melibatkan masyarakat dan memberikan nilai ekonomi adalah kunci keberhasilan pengurangan sampah di tingkat akar rumput.</p>
+    </div>
+
+    <div class="box box-refleksi">
+      <div class="judul">💭 Refleksi & Tadabbur: Larangan Berlebih-lebihan (Israf)</div>
+      <p>Allah SWT berfirman dalam QS. Al-A'raf [7]: 31: <em>"...makan dan minumlah, dan janganlah berlebih-lebihan. Sesungguhnya Allah tidak menyukai orang-orang yang berlebih-lebihan."</em> Budaya konsumtif dan produksi sampah berlebihan adalah bentuk <em>israf</em> (berlebih-lebihan) yang dilarang Islam. Gaya hidup sederhana, hemat sumber daya, dan mengelola sampah dengan bijak adalah implementasi nyata dari ajaran ini.</p>
+    </div>
+  </div>
+
+  <!-- 1.1 -->
+  <div class="section" id="sub1">
+    <h2>1.1 Landasan Teoretis: Pembangunan Berkelanjutan</h2>
+
+    <h3>1.1.1 Definisi Pembangunan Berkelanjutan</h3>
+    <p>Konsep <strong>pembangunan berkelanjutan</strong> pertama kali dipopulerkan dalam <strong>Laporan Brundtland (1987)</strong> yang berjudul <em>"Our Common Future"</em>. Laporan ini mendefinisikan pembangunan berkelanjutan sebagai:</p>
+    <p style="text-align:center;font-style:italic;padding:14px;background:var(--hijau-muda);border-radius:8px">"Pembangunan yang memenuhi kebutuhan generasi sekarang tanpa mengorbankan kemampuan generasi mendatang untuk memenuhi kebutuhan mereka."</p>
+
+    <h3>1.1.2 Tiga Pilar Pembangunan Berkelanjutan</h3>
+    <p>Pembangunan berkelanjutan berdiri di atas tiga pilar yang saling terkait:</p>
+    <div class="tabel-wrap">
+      <table class="kunci">
+        <tr><th>Pilar</th><th>Fokus</th><th>Contoh Penerapan</th></tr>
+        <tr><td><strong>Ekonomi</strong></td><td>Pertumbuhan ekonomi yang inklusif dan berkelanjutan</td><td>UMKM hijau, ekowisata, energi terbarukan</td></tr>
+        <tr><td><strong>Sosial</strong></td><td>Keadilan sosial, pengentasan kemiskinan, kesehatan</td><td>Pendidikan lingkungan, kesehatan masyarakat, kesetaraan gender</td></tr>
+        <tr><td><strong>Lingkungan</strong></td><td>Pelestarian ekosistem dan keanekaragaman hayati</td><td>Konservasi, pengelolaan sampah, energi bersih</td></tr>
+      </table>
+    </div>
+    <p>Ketiga pilar ini harus seimbang. Pembangunan yang hanya mengejar pertumbuhan ekonomi tanpa memperhatikan sosial dan lingkungan akan menghasilkan kerusakan jangka panjang.</p>
+
+    <h3>1.1.3 Sustainable Development Goals (SDGs)</h3>
+    <p>Pada 2015, PBB meluncurkan <strong>17 Sustainable Development Goals (SDGs)</strong> sebagai agenda global hingga 2030. Beberapa SDGs yang langsung berkaitan dengan pengelolaan lingkungan dan sampah:</p>
+    <ul>
+      <li><strong>SDG 6:</strong> Air bersih dan sanitasi layak</li>
+      <li><strong>SDG 7:</strong> Energi bersih dan terjangkau</li>
+      <li><strong>SDG 11:</strong> Kota dan pemukiman berkelanjutan</li>
+      <li><strong>SDG 12:</strong> Konsumsi dan produksi yang bertanggung jawab (termasuk pengelolaan sampah)</li>
+      <li><strong>SDG 13:</strong> Penanganan perubahan iklim</li>
+      <li><strong>SDG 14:</strong> Ekosistem laut</li>
+      <li><strong>SDG 15:</strong> Ekosistem daratan</li>
+    </ul>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 1 — Bumi sebagai Amanah untuk Generasi Mendatang</div>
+      <div class="arab">إِنَّا عَرَضْنَا الْأَمَانَةَ عَلَى السَّمَاوَاتِ وَالْأَرْضِ وَالْجِبَالِ فَأَبَيْنَ أَنْ يَحْمِلْنَهَا وَأَشْفَقْنَ مِنْهَا وَحَمَلَهَا الْإِنْسَانُ</div>
+      <p class="terjemah">"Sesungguhnya Kami telah mengemukakan amanat kepada langit, bumi dan gunung-gunung, maka semuanya enggan untuk memikul amanat itu dan mereka khawatir akan mengkhianatinya, dan dipikullah amanat itu oleh manusia." (QS. Al-Ahzab [33]: 72)</p>
+      <p class="sumber">Bumi adalah amanah yang harus kita jaga dan wariskan dalam kondisi baik kepada generasi mendatang. Pembangunan berkelanjutan adalah wujud nyata pemeliharaan amanah ini.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 2 — Larangan Berlebih-lebihan (Israf)</div>
+      <div class="arab">يَا بَنِي آدَمَ خُذُوا زِينَتَكُمْ عِنْدَ كُلِّ مَسْجِدٍ وَكُلُوا وَاشْرَبُوا وَلَا تُسْرِفُوا ۚ إِنَّهُ لَا يُحِبُّ الْمُسْرِفِينَ</div>
+      <p class="terjemah">"Hai anak Adam, pakailah pakaianmu yang indah di setiap (memasuki) mesjid, makan dan minumlah, dan janganlah berlebih-lebihan. Sesungguhnya Allah tidak menyukai orang-orang yang berlebih-lebihan." (QS. Al-A'raf [7]: 31)</p>
+      <p class="sumber">Konsep <em>israf</em> (berlebih-lebihan) sangat relevan dengan produksi sampah. Konsumsi berlebihan → sampah berlebihan → kerusakan lingkungan. Islam mengajarkan gaya hidup sederhana dan bertanggung jawab.</p>
+    </div>
+  </div>
+
+  <!-- 1.2 -->
+  <div class="section">
+    <h2>1.2 Jenis-Jenis Sampah dan Karakteristiknya</h2>
+    <p>Memahami jenis-jenis sampah adalah langkah pertama dalam pengelolaan sampah yang efektif. Sampah dapat diklasifikasikan berdasarkan berbagai kriteria:</p>
+
+    <h3>1.2.1 Berdasarkan Sumber</h3>
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Jenis Sampah</th><th>Sumber</th><th>Contoh</th><th>Karakteristik</th></tr>
+        <tr><td>Sampah Rumah Tangga</td><td>Rumah tangga</td><td>Sisa makanan, plastik, kertas, kaca</td><td>Campuran organik & anorganik</td></tr>
+        <tr><td>Sampah Industri</td><td>Pabrik, manufaktur</td><td>Limbah kimia, logam, kemasan</td><td>Seringkali B3 (Berbahaya & Beracun)</td></tr>
+        <tr><td>Sampah Pertanian</td><td>Lahan pertanian</td><td>Jerami, sekam, pestisida bekas</td><td>Banyak bahan organik</td></tr>
+        <tr><td>Sampah Komersial</td><td>Pasar, toko, restoran</td><td>Kemasan, sisa makanan, kertas</td><td>Volume besar, bervariasi</td></tr>
+        <tr><td>Sampah Medis</td><td>Rumah sakit, klinik</td><td>Jarum suntik, perban, obat kadaluarsa</td><td>B3, memerlukan penanganan khusus</td></tr>
+        <tr><td>Sampah Elektronik (E-waste)</td><td>Perangkat elektronik</td><td>HP, laptop, baterai, kabel</td><td>Mengandung logam berat berbahaya</td></tr>
+      </table>
+    </div>
+
+    <h3>1.2.2 Berdasarkan Sifat</h3>
+    <ul>
+      <li><strong>Sampah Organik (Biodegradable):</strong> Dapat terurai secara alami oleh mikroorganisme. Contoh: sisa makanan, daun, kertas. Waktu urai: hari hingga bulan.</li>
+      <li><strong>Sampah Anorganik (Non-biodegradable):</strong> Tidak dapat terurai secara alami. Contoh: plastik, kaca, logam. Waktu urai: puluhan hingga ribuan tahun.</li>
+      <li><strong>Sampah B3 (Berbahaya & Beracun):</strong> Mengandung zat berbahaya. Contoh: baterai, cat, pestisida, limbah medis.</li>
+    </ul>
+
+    <h3>1.2.3 Berdasarkan Komposisi di Indonesia</h3>
+    <div class="tabel-wrap">
+      <table class="kunci">
+        <tr><th>Jenis Sampah</th><th>Persentase</th><th>Potensi Pengelolaan</th></tr>
+        <tr><td>Organik (sisa makanan, daun)</td><td>~39%</td><td>Kompos, biogas, maggot (BSF)</td></tr>
+        <tr><td>Plastik</td><td>~16%</td><td>Daur ulang, bahan bakar alternatif</td></tr>
+        <tr><td>Kertas</td><td>~10%</td><td>Daur ulang menjadi kertas baru</td></tr>
+        <tr><td>Karet/Kulit</td><td>~3%</td><td>Daur ulang, kerajinan</td></tr>
+        <tr><td>Kaca</td><td>~3%</td><td>Daur ulang tanpa batas</td></tr>
+        <tr><td>Logam</td><td>~2%</td><td>Daur ulang dengan nilai tinggi</td></tr>
+        <tr><td>Tekstil</td><td>~3%</td><td>Reuse, daur ulang serat</td></tr>
+        <tr><td>Lainnya</td><td>~24%</td><td>Bervariasi</td></tr>
+      </table>
+    </div>
+
+    <div class="box box-waspada">
+      <div class="judul">⚠️ Fakta Mengkhawatirkan tentang Sampah</div>
+      <ul>
+        <li>Indonesia menghasilkan <strong>67,8 juta ton sampah/tahun</strong> (KLHK, 2022).</li>
+        <li>Hanya <strong>10%</strong> sampah yang didaur ulang; <strong>60%</strong> dibuang ke TPA; <strong>30%</strong> tidak terkelola.</li>
+        <li><strong>Plastik</strong> membutuhkan 450-1000 tahun untuk terurai.</li>
+        <li><strong>8 juta ton plastik</strong> masuk ke laut setiap tahun di seluruh dunia.</li>
+        <li>Pada 2050, diperkirakan <strong>berat plastik di laut melebihi berat ikan</strong>.</li>
+      </ul>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 3 — Kebersihan Sebagian dari Iman</div>
+      <p class="terjemah" style="font-style:normal">Rasulullah ﷺ bersabda: <em>"Kebersihan itu sebagian dari iman."</em> (HR. Muslim no. 223)</p>
+      <p class="sumber">Hadits ini menunjukkan bahwa menjaga kebersihan—termasuk pengelolaan sampah—adalah bagian dari iman. Membuang sampah sembarangan bukan hanya masalah lingkungan, tetapi juga masalah spiritual.</p>
+    </div>
+  </div>
+
+  <!-- 1.3 -->
+  <div class="section">
+    <h2>1.3 Hierarki Pengelolaan Sampah: Dari 3R ke 7R</h2>
+    <p>Hierarki pengelolaan sampah adalah urutan prioritas dalam menangani sampah, dari yang paling disukai hingga yang paling tidak disukai. Hierarki ini berkembang dari 3R menjadi 5R dan 7R.</p>
+
+    <h3>1.3.1 3R: Reduce, Reuse, Recycle</h3>
+    <div class="tabel-wrap">
+      <table class="kunci">
+        <tr><th>Prinsip</th><th>Arti</th><th>Contoh Penerapan</th><th>Dampak</th></tr>
+        <tr><td><strong>Reduce</strong> (Mengurangi)</td><td>Mengurangi produksi sampah dari sumbernya</td><td>Membawa tas belanja sendiri, menolak sedotan plastik, membeli produk dengan kemasan minimal</td><td>Paling efektif: mencegah sampah terbentuk</td></tr>
+        <tr><td><strong>Reuse</strong> (Menggunakan Kembali)</td><td>Menggunakan barang berulang kali tanpa mengolahnya</td><td>Menggunakan botol minum isi ulang, menyumbang baju bekas, menggunakan toples bekas untuk wadah</td><td>Memperpanjang usia pakai barang</td></tr>
+        <tr><td><strong>Recycle</strong> (Mendaur Ulang)</td><td>Mengolah sampah menjadi produk baru</td><td>Mendaur ulang plastik menjadi bijih plastik, kertas menjadi kertas baru, kaleng menjadi kaleng baru</td><td>Mengurangi kebutuhan bahan baku baru</td></tr>
+      </table>
+    </div>
+
+    <h3>1.3.2 5R: 3R + Refuse + Rot</h3>
+    <ul>
+      <li><strong>Refuse (Menolak):</strong> Menolak barang yang tidak diperlukan. Contoh: menolak kantong plastik, brosur, sampel gratis yang tidak dibutuhkan.</li>
+      <li><strong>Rot (Mengompos):</strong> Mengomposkan sampah organik. Contoh: kompos rumah tangga, biopori, maggot (Black Soldier Fly).</li>
+    </ul>
+
+    <h3>1.3.3 7R: 5R + Rethink + Repair</h3>
+    <ul>
+      <li><strong>Rethink (Memikirkan Ulang):</strong> Mempertanyakan kebutuhan sebelum membeli. Contoh: "Apakah saya benar-benar butuh ini?" "Apakah ada alternatif yang lebih ramah lingkungan?"</li>
+      <li><strong>Repair (Memperbaiki):</strong> Memperbaiki barang yang rusak alih-alih membuang dan membeli baru. Contoh: memperbaiki sepatu, menjahit baju sobek, memperbaiki elektronik.</li>
+    </ul>
+
+    <div class="box box-konsep">
+      <div class="judul">📊 Hierarki Sampah (dari Paling Disukai ke Paling Tidak Disukai)</div>
+      <ol>
+        <li><strong>Refuse</strong> — Tolak yang tidak perlu</li>
+        <li><strong>Rethink</strong> — Pikirkan ulang kebutuhan</li>
+        <li><strong>Reduce</strong> — Kurangi penggunaan</li>
+        <li><strong>Reuse</strong> — Gunakan kembali</li>
+        <li><strong>Repair</strong> — Perbaiki</li>
+        <li><strong>Recycle</strong> — Daur ulang</li>
+        <li><strong>Rot</strong> — Komposkan organik</li>
+        <li><strong>Recovery</strong> — Pemulihan energi (insinerasi)</li>
+        <li><strong>Landfill</strong> — Buang ke TPA (paling terakhir)</li>
+      </ol>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 4 — Hemat dan Tidak Berlebih-lebihan</div>
+      <div class="arab">وَالَّذِينَ إِذَا أَنْفَقُوا لَمْ يُسْرِفُوا وَلَمْ يَقْتُرُوا وَكَانَ بَيْنَ ذَٰلِكَ قَوَامًا</div>
+      <p class="terjemah">"Dan orang-orang yang apabila membelanjakan (harta), mereka tidak berlebih-lebihan, dan tidak (pula) kikir, dan adalah (pembelanjaan itu) di tengah-tengah antara yang demikian." (QS. Al-Furqan [25]: 67)</p>
+      <p class="sumber">Ayat ini mengajarkan keseimbangan dalam konsumsi—tidak boros (israf) dan tidak kikir. Prinsip ini selaras dengan hierarki 7R: konsumsi secukupnya, gunakan dengan bijak, dan kelola sisa dengan bertanggung jawab.</p>
+    </div>
+  </div>
+
+  <!-- 1.4 -->
+  <div class="section">
+    <h2>1.4 Teknologi Pengolahan Sampah</h2>
+    <p>Berbagai teknologi telah dikembangkan untuk mengolah sampah secara efektif:</p>
+
+    <h3>1.4.1 Pengolahan Sampah Organik</h3>
+    <div class="tabel-wrap">
+      <table>
+        <tr><th>Teknologi</th><th>Prinsip Kerja</th><th>Produk</th><th>Skala</th></tr>
+        <tr><td>Komposting</td><td>Dekomposisi aerobik oleh mikroorganisme</td><td>Kompos (pupuk organik)</td><td>Rumah tangga hingga industri</td></tr>
+        <tr><td>Vermikomposting</td><td>Penguraian oleh cacing tanah (cacing merah)</td><td>Kompos cacing (kascing) + cairan pupuk</td><td>Rumah tangga hingga menengah</td></tr>
+        <tr><td>Biogas (Anaerobic Digestion)</td><td>Fermentasi anaerobik oleh bakteri metanogen</td><td>Biogas (CH₄) + bio-slurry (pupuk cair)</td><td>Menengah hingga industri</td></tr>
+        <tr><td>Maggot (Black Soldier Fly)</td><td>Larva BSF memakan sampah organik</td><td>Larva (pakan ternak) + bekas cacing (pupuk)</td><td>Rumah tangga hingga industri</td></tr>
+      </table>
+    </div>
+
+    <h3>1.4.2 Pengolahan Sampah Anorganik</h3>
+    <ul>
+      <li><strong>Recycling Center:</strong> Pemilahan dan pengolahan plastik, kertas, kaca, logam menjadi bahan baku baru.</li>
+      <li><strong>Pyrolysis:</strong> Pemanasan plastik tanpa oksigen menghasilkan bahan bakar cair (solar sintetis).</li>
+      <li><strong>Plastic to Road:</strong> Plastik dicampur dengan aspal untuk jalan yang lebih tahan lama (sudah diterapkan di beberapa kota di Indonesia).</li>
+    </ul>
+
+    <h3>1.4.3 Pengolahan Sampah Campuran</h3>
+    <ul>
+      <li><strong>Sanitary Landfill:</strong> TPA modern dengan lapisan kedap air, sistem pengolahan lindi (air sampah), dan penangkapan gas metana untuk energi.</li>
+      <li><strong>Insinerator:</strong> Pembakaran sampah pada suhu tinggi dengan sistem pengendalian emisi. Menghasilkan energi listrik (Waste-to-Energy).</li>
+      <li><strong>Refuse Derived Fuel (RDF):</strong> Sampah diolah menjadi bahan bakar alternatif untuk industri semen.</li>
+    </ul>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 2: Maggot BSF di TPA Benowo Surabaya</div>
+      <p>TPA Benowo di Surabaya mengolah <strong>2.000 ton sampah organik per hari</strong> menggunakan larva <em>Black Soldier Fly</em> (BSF). Larva BSF dapat mengurangi volume sampah organik hingga 50% dalam 10 hari. Larva yang sudah besar dipanen sebagai pakan ternak (kaya protein), dan bekas cacing (kasgot) menjadi pupuk organik berkualitas tinggi.</p>
+      <p><strong>Hasil:</strong> Volume sampah ke landfill berkurang drastis, menghasilkan produk bernilai ekonomi (pakan & pupuk), dan menciptakan lapangan kerja. Model ini direplikasi di berbagai TPA di Indonesia.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 5 — Perintah untuk Memperbaiki Kerusakan</div>
+      <div class="arab">إِنَّ اللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا مَا بِأَنْفُسِهِمْ</div>
+      <p class="terjemah">"Sesungguhnya Allah tidak akan mengubah keadaan suatu kaum sehingga mereka mengubah keadaan yang ada pada diri mereka sendiri." (QS. Ar-Ra'd [13]: 11)</p>
+      <p class="sumber">Perubahan dimulai dari diri sendiri. Mengubah kebiasaan konsumsi, memilah sampah, dan menerapkan 3R adalah bentuk "mengubah keadaan pada diri sendiri" yang diperintahkan Allah.</p>
+    </div>
+  </div>
+
+  <!-- 1.5 -->
+  <div class="section">
+    <h2>1.5 Ekonomi Sirkular: Paradigma Baru Pengelolaan Sumber Daya</h2>
+
+    <h3>1.5.1 Ekonomi Linier vs Ekonomi Sirkular</h3>
+    <p>Selama ini, dunia beroperasi dengan model <strong>ekonomi linier</strong>: <em>Ambil → Buat → Buang</em> (Take → Make → Dispose). Model ini menghasilkan banyak limbah dan menguras sumber daya alam.</p>
+    <p><strong>Ekonomi sirkular</strong> menawarkan paradigma baru: <em>Ambil → Buat → Gunakan → Daur Ulang → Gunakan Kembali</em>. Dalam ekonomi sirkular, limbah diminimalkan dan sumber daya digunakan selama mungkin.</p>
+
+    <div class="tabel-wrap">
+      <table class="kunci">
+        <tr><th>Aspek</th><th>Ekonomi Linier</th><th>Ekonomi Sirkular</th></tr>
+        <tr><td>Model</td><td>Ambil → Buat → Buang</td><td>Ambil → Buat → Gunakan → Daur Ulang</td></tr>
+        <tr><td>Fokus</td><td>Produksi massal, konsumsi tinggi</td><td>Durabilitas, daur ulang, penggunaan ulang</td></tr>
+        <tr><td>Limbah</td><td>Dianggap sampah</td><td>Dianggap sumber daya</td></tr>
+        <tr><td>Desain Produk</td><td>Tidak mempertimbangkan akhir hayat</td><td>Dirancang untuk dapat diperbaiki dan didaur ulang</td></tr>
+        <tr><td>Dampak Lingkungan</td><td>Tinggi (eksploitasi sumber daya)</td><td>Rendah (efisiensi sumber daya)</td></tr>
+        <tr><td>Contoh</td><td>Fast fashion, plastik sekali pakai</td><td>Fashion sewa, produk isi ulang, sharing economy</td></tr>
+      </table>
+    </div>
+
+    <h3>1.5.2 Prinsip Ekonomi Sirkular</h3>
+    <ul>
+      <li><strong>Desain untuk Durabilitas:</strong> Produk dirancang untuk tahan lama dan mudah diperbaiki.</li>
+      <li><strong>Sharing Economy:</strong> Berbagi produk alih-alih memiliki (contoh: sewa sepeda, car-sharing).</li>
+      <li><strong>Product-as-a-Service:</strong> Konsumen membayar untuk layanan, bukan produk (contoh: sewa lampu alih-alih membeli).</li>
+      <li><strong>Industrial Symbiosis:</strong> Limbah satu industri menjadi bahan baku industri lain.</li>
+    </ul>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 3: Ecobrick di Indonesia</div>
+      <p><strong>Ecobrick</strong> adalah botol plastik yang diisi padat dengan sampah plastik non-daur ulang (kemasan sachet, plastik tipis) hingga menjadi padat seperti batu bata. Ecobrick dapat digunakan untuk membangun bangku, meja, dinding, bahkan rumah. Gerakan ini populer di Indonesia melalui komunitas seperti <em>Move on Plastic</em> dan <em>Greeneration</em>.</p>
+      <p><strong>Hasil:</strong> Ribuan kilogram sampah plastik "tersimpan" dalam ecobrick, tidak mencemari lingkungan. Beberapa sekolah di Bali dan Jawa menggunakan ecobrick untuk membangun taman dan fasilitas sekolah.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 6 — Bumi Tidak Diciptakan Sia-sia</div>
+      <div class="arab">أَفَحَسِبْتُمْ أَنَّمَا خَلَقْنَاكُمْ عَبَثًا وَأَنَّكُمْ إِلَيْنَا لَا تُرْجَعُونَ</div>
+      <p class="terjemah">"Maka apakah kamu mengira, bahwa sesungguhnya Kami menciptakan kamu secara main-main (saja), dan bahwa kamu tidak akan dikembalikan kepada Kami?" (QS. Al-Mu'minun [23]: 115)</p>
+      <p class="sumber">Ayat ini menegaskan bahwa penciptaan manusia dan alam semesta bukan sia-sia. Menggunakan sumber daya dengan bijak dan tidak menyia-nyiakan adalah bentuk penghormatan terhadap hikmah penciptaan Allah.</p>
+    </div>
+  </div>
+
+  <!-- 1.6 -->
+  <div class="section">
+    <h2>1.6 Bank Sampah dan TPS3R: Pengelolaan Sampah Berbasis Masyarakat</h2>
+
+    <h3>1.6.1 Bank Sampah</h3>
+    <p><strong>Bank Sampah</strong> adalah sistem pengelolaan sampah berbasis masyarakat di mana warga "menabung" sampah terpilah dan menukarnya dengan uang atau barang. Konsep ini mengubah paradigma: <strong>sampah bukan limbah, tetapi sumber daya bernilai ekonomi</strong>.</p>
+    <ul>
+      <li><strong>Bank Sampah Unit:</strong> Di tingkat RT/RW, warga menyetor sampah terpilah.</li>
+      <li><strong>Bank Sampah Induk:</strong> Mengumpulkan dari bank sampah unit, mengolah, dan menjual ke industri daur ulang.</li>
+      <li><strong>Manfaat:</strong> Mengurangi volume sampah ke TPA, meningkatkan pendapatan warga, membangun kesadaran lingkungan.</li>
+    </ul>
+
+    <h3>1.6.2 TPS3R (Tempat Pengolahan Sampah Reduce, Reuse, Recycle)</h3>
+    <p><strong>TPS3R</strong> adalah fasilitas pengolahan sampah di tingkat komunitas (kelurahan/desa) yang menerapkan prinsip 3R. TPS3R biasanya dilengkapi dengan:</p>
+    <ul>
+      <li>Area pemilahan sampah</li>
+      <li>Unit komposting untuk sampah organik</li>
+      <li>Area daur ulang untuk sampah anorganik</li>
+      <li>Unit biogas atau maggot untuk sampah organik</li>
+    </ul>
+
+    <h3>1.6.3 Peran Pemerintah dan Regulasi</h3>
+    <ul>
+      <li><strong>UU No. 18 Tahun 2008 tentang Pengelolaan Sampah:</strong> Mengamanatkan pengurangan sampah di sumber dan penanganan sampah melalui 3R.</li>
+      <li><strong>Perpres No. 97 Tahun 2017:</strong> Kebijakan Strategis Nasional Pengelolaan Sampah Rumah Tangga dan Sampah Sejenis Sampah Rumah Tangga.</li>
+      <li><strong>Target Nasional:</strong> Pengurangan sampah 30% dan penanganan sampah 70% pada 2025.</li>
+    </ul>
+
+    <div class="box box-kasus">
+      <div class="judul">📖 Studi Kasus 4: Desa Wisata Gampong di Aceh</div>
+      <p>Desa Wisata Gampong di Aceh Besar menerapkan konsep <strong>"Zero Waste Village"</strong>. Setiap rumah tangga memilah sampah menjadi organik dan anorganik. Sampah organik dikomposkan untuk pertanian, sampah anorganik dijual ke bank sampah. Desa ini juga melarang penggunaan plastik sekali pakai di area wisata.</p>
+      <p><strong>Hasil:</strong> Volume sampah ke TPA berkurang 80%, pendapatan dari bank sampah meningkat, dan desa menjadi destinasi wisata berkelanjutan yang menarik pengunjung.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 7 — Menyingkirkan Duri dari Jalan adalah Sedekah</div>
+      <p class="terjemah" style="font-style:normal">Rasulullah ﷺ bersabda: <em>"Iman itu ada tujuh puluh lebih cabang. Yang paling utama adalah ucapan La ilaha illallah, dan yang paling rendah adalah menyingkirkan gangguan dari jalan. Dan malu adalah salah satu cabang dari iman."</em> (HR. Muslim no. 35)</p>
+      <p class="sumber">Menyingkirkan gangguan dari jalan—termasuk memungut sampah—adalah cabang dari iman. Ini menunjukkan bahwa menjaga kebersihan lingkungan adalah ibadah yang bernilai tinggi dalam Islam.</p>
+    </div>
+
+    <div class="box box-dalil">
+      <div class="judul">🕌 Dalil 8 — Allah Menyukai Orang yang Bertaubat dan Bersuci</div>
+      <div class="arab">إِنَّ اللَّهَ يُحِبُّ التَّوَّابِينَ وَيُحِبُّ الْمُتَطَهِّرِينَ</div>
+      <p class="terjemah">"Sesungguhnya Allah menyukai orang-orang yang bertaubat dan menyukai orang-orang yang mensucikan diri." (QS. Al-Baqarah [2]: 222)</p>
+      <p class="sumber">Kata <em>mutathahhirin</em> (orang-orang yang mensucikan diri) mencakup kebersihan fisik dan lingkungan. Menjaga lingkungan tetap bersih adalah bentuk penyucian diri yang dicintai Allah.</p>
+    </div>
+  </div>
+
+  <!-- 1.7 -->
+  <div class="section">
+    <h2>1.7 Aktivitas: Audit Sampah Pribadi dan Rencana Aksi 3R</h2>
+    <p><strong>Judul:</strong> "Zero Waste Challenge: Audit Sampah Pribadi dan Rencana Aksi 3R" &nbsp;|&nbsp; <strong>Waktu:</strong> 2 JP &nbsp;|&nbsp; <strong>Alat:</strong> Timbangan, kantong sampah berbeda warna, alat tulis, kamera.</p>
+    <ol>
+      <li><strong>Audit Sampah 7 Hari:</strong> Selama 7 hari, kumpulkan dan timbang semua sampah yang kamu hasilkan. Pilah menjadi: organik, plastik, kertas, kaca, logam, B3.</li>
+      <li><strong>Analisis:</strong> Hitung total sampah per hari dan per minggu. Jenis sampah apa yang paling banyak? Dari mana asalnya?</li>
+      <li><strong>Identifikasi Peluang 3R:</strong> Untuk setiap jenis sampah, identifikasi peluang Reduce, Reuse, Recycle. Contoh: botol plastik → isi ulang (Reuse); sisa makanan → kompos (Rot).</li>
+      <li><strong>Rencana Aksi 30 Hari:</strong> Buat rencana konkret untuk mengurangi sampah selama 30 hari. Target spesifik: "Saya akan mengurangi sampah plastik sebesar 50% dengan membawa tas belanja sendiri dan botol minum isi ulang."</li>
+      <li><strong>Implementasi:</strong> Jalankan rencana selama 30 hari. Catat perkembangan mingguan.</li>
+      <li><strong>Evaluasi:</strong> Setelah 30 hari, audit ulang sampah. Berapa persen pengurangan yang berhasil dicapai?</li>
+      <li><strong>Presentasi:</strong> Buat poster "Zero Waste Journey" yang mendokumentasikan perjalananmu. Presentasikan di kelas.</li>
+      <li><strong>Refleksi:</strong> Tuliskan 1 paragraf: "Apa yang paling sulit dalam menerapkan 3R? Apa yang paling mudah? Bagaimana perasaanmu setelah berhasil mengurangi sampah?"</li>
+    </ol>
+    <div class="box box-tips">
+      <div class="judul">💡 Indikator Keberhasilan Pertemuan 16</div>
+      <p>Setelah mempelajari pertemuan ini, peserta didik mampu: (1) menjelaskan konsep pembangunan berkelanjutan dan tiga pilarnya; (2) mengidentifikasi jenis-jenis sampah dan karakteristiknya; (3) menerapkan hierarki 3R/5R/7R dalam kehidupan sehari-hari; (4) menjelaskan teknologi pengolahan sampah (komposting, biogas, maggot, sanitary landfill); (5) memahami konsep ekonomi sirkular; serta (6) merancang rencana aksi pengurangan sampah pribadi.</p>
+    </div>
+  </div>
+
+  <!-- KESIMPULAN -->
+  <div class="section">
+    <h2>Kesimpulan</h2>
+    <p><strong>Pengelolaan lingkungan berkelanjutan</strong> memerlukan pendekatan holistik yang mencakup pengelolaan sampah, efisiensi sumber daya, dan perubahan gaya hidup. <strong>Pembangunan berkelanjutan</strong> berdiri di atas tiga pilar: ekonomi, sosial, dan lingkungan—ketiganya harus seimbang agar pembangunan tidak mengorbankan generasi mendatang.</p>
+    <p><strong>Hierarki pengelolaan sampah</strong> berkembang dari 3R (Reduce, Reuse, Recycle) menjadi 5R (+ Refuse, Rot) dan 7R (+ Rethink, Repair). Prinsip utamanya adalah: <strong>mencegah sampah terbentuk lebih baik daripada mengolahnya</strong>. Reduce adalah yang paling efektif, landfill adalah yang terakhir.</p>
+    <p><strong>Teknologi pengolahan sampah</strong> telah berkembang pesat: komposting dan maggot untuk organik, recycling center untuk anorganik, sanitary landfill dan insinerator untuk campuran. <strong>Ekonomi sirkular</strong> menawarkan paradigma baru di mana limbah diminimalkan dan sumber daya digunakan selama mungkin. <strong>Bank sampah dan TPS3R</strong> adalah contoh sukses pengelolaan sampah berbasis masyarakat di Indonesia.</p>
+    <p>Perspektif Islam sangat selaras dengan prinsip pengelolaan sampah berkelanjutan: QS. Al-A'raf [7]: 31 melarang berlebih-lebihan (israf); QS. Al-Furqan [25]: 67 mengajarkan keseimbangan dalam konsumsi; QS. Ar-Ra'd [13]: 11 mengajarkan perubahan dimulai dari diri sendiri; HR. Muslim no. 223 menyebut kebersihan sebagian dari iman; HR. Muslim no. 35 menyebut menyingkirkan gangguan dari jalan adalah sedekah; dan QS. Al-Baqarah [2]: 222 menyatakan Allah menyukai orang yang mensucikan diri. Pertemuan berikutnya (Pertemuan 17) akan membahas proyek aksi nyata: eco-enzyme, lubang biopori, dan kampanye sekolah peduli lingkungan.</p>
+  </div>
+
+  <!-- DAFTAR PUSTAKA -->
+  <div class="section">
+    <h2>📚 Daftar Pustaka</h2>
+    <ol>
+      <li>Ellen MacArthur Foundation. (2013). <em>Towards the Circular Economy</em>. Cowes: EMF.</li>
+      <li>Kementerian Lingkungan Hidup dan Kehutanan RI. (2022). <em>Statistik Persampahan Indonesia 2022</em>. Jakarta: KLHK.</li>
+      <li>Republik Indonesia. (2008). <em>UU No. 18 Tahun 2008 tentang Pengelolaan Sampah</em>. Jakarta: Sekretariat Negara.</li>
+      <li>Republik Indonesia. (2017). <em>Perpres No. 97 Tahun 2017 tentang Kebijakan Strategis Nasional Pengelolaan Sampah</em>. Jakarta: Sekretariat Negara.</li>
+      <li>UNEP. (2021). <em>From Pollution to Solution: A global assessment of marine litter and plastic pollution</em>. Nairobi: UNEP.</li>
+      <li>WCED. (1987). <em>Our Common Future</em> (Brundtland Report). Oxford: Oxford University Press.</li>
+      <li>World Bank. (2018). <em>What a Waste 2.0: A Global Snapshot of Solid Waste Management to 2050</em>. Washington DC: World Bank.</li>
+      <li>Kementerian Pendidikan Dasar dan Menengah RI. (2025). <em>Buku Teks Biologi SMA/MA Kelas X</em>. Jakarta: Kemendikdasmen.</li>
+      <li>Putri, M. E. (2026). <em>Biologi: Ekosistem dan Interaksinya — Perubahan dan Pelestarian Lingkungan Hidup</em>. Bukittinggi: SMA IT ABI CENTER.</li>
+      <li>Al-Qur'an al-Karim: QS. Al-Ahzab [33]: 72; QS. Al-A'raf [7]: 31; QS. Al-Furqan [25]: 67; QS. Ar-Ra'd [13]: 11; QS. Al-Baqarah [2]: 222; QS. Al-Mu'minun [23]: 115. HR. Muslim no. 35, 223.</li>
+    </ol>
+  </div>
+
+  <!-- UJI FORMATIF -->
+  <div class="uji" id="uji">
+    <h2>📋 Uji Formatif Pertemuan 16</h2>
+    <p class="sub">📝 Bagian A: Pilihan Ganda (10 soal × 10 poin) &nbsp;|&nbsp; ✍️ Bagian B: Essay (5 soal × 20 poin) &nbsp;|&nbsp; 📚 Materi: Pembangunan berkelanjutan, 3R/5R/7R, jenis sampah, teknologi pengolahan, ekonomi sirkular</p>
+
+    <form id="formUji" action="https://formsubmit.co/monikaekaputri23@gmail.com" method="POST" target="_blank">
+      <input type="hidden" name="_subject" id="subjekEmail" value="Hasil Uji Formatif 16 - BIOLOGI">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_honey" style="display:none">
+      <input type="hidden" name="Skor_Bagian_A" id="skorAHidden" value="">
+      <input type="hidden" name="Skor_Bagian_B" id="skorBHidden" value="">
+      <input type="hidden" name="Skor_Total" id="skorTotalHidden" value="">
+      <input type="hidden" name="Predikat" id="predikatHidden" value="">
+
+      <div class="peringatan" id="peringatan"></div>
+
+      <!-- DATA PESERTA -->
+      <div class="fieldset">
+        <legend>📋 Data Peserta Didik</legend>
+        <div class="grid2">
+          <div><label>* Nama Lengkap <span class="wajib">*</span></label><input type="text" name="Nama_Lengkap" id="nama" placeholder="Nama lengkap"></div>
+          <div><label>* NIS / NISN <span class="wajib">*</span></label><input type="text" name="NIS_NISN" id="nis" placeholder="Nomor induk siswa"></div>
+          <div><label>* Kelas <span class="wajib">*</span></label>
+            <select name="Kelas" id="kelas">
+              <option value="">— Pilih Kelas —</option>
+              <option>X IPA</option><option>XI IPA</option><option>XII IPA</option>
+              <option>X IPS</option><option>XI IPS</option><option>XII IPS</option>
+            </select>
+          </div>
+          <div><label>📅 Tanggal Ujian <span class="wajib">*</span></label><input type="date" name="Tanggal_Ujian" id="tanggal"></div>
+          <div><label>Asrama / Non-Asrama</label>
+            <select name="Asrama"><option value="">— Opsional —</option><option>Asrama</option><option>Non-Asrama</option></select>
+          </div>
+          <div><label>Wali Kelas</label><input type="text" name="Wali_Kelas" placeholder="Opsional"></div>
+        </div>
+      </div>
+
+      <!-- BAGIAN A -->
+      <div class="fieldset">
+        <legend>📋 Bagian A – Pilihan Ganda (Skor 10/soal)</legend>
+        <div class="soal"><p class="tanya">1. Pembangunan berkelanjutan didefinisikan sebagai pembangunan yang...</p>
+          <label class="opsi"><input type="radio" name="pg1" value="a"> a. Mengutamakan pertumbuhan ekonomi di atas segalanya</label>
+          <label class="opsi"><input type="radio" name="pg1" value="b"> b. Memenuhi kebutuhan generasi sekarang tanpa mengorbankan generasi mendatang</label>
+          <label class="opsi"><input type="radio" name="pg1" value="c"> c. Hanya fokus pada pelestarian lingkungan</label>
+          <label class="opsi"><input type="radio" name="pg1" value="d"> d. Menghentikan semua aktivitas industri</label></div>
+        <div class="soal"><p class="tanya">2. Dalam hierarki 3R, "R" yang paling efektif untuk mencegah sampah terbentuk adalah...</p>
+          <label class="opsi"><input type="radio" name="pg2" value="a"> a. Recycle</label>
+          <label class="opsi"><input type="radio" name="pg2" value="b"> b. Reuse</label>
+          <label class="opsi"><input type="radio" name="pg2" value="c"> c. Reduce</label>
+          <label class="opsi"><input type="radio" name="pg2" value="d"> d. Rot</label></div>
+        <div class="soal"><p class="tanya">3. Prinsip "Refuse" dalam 5R berarti...</p>
+          <label class="opsi"><input type="radio" name="pg3" value="a"> a. Mendaur ulang sampah</label>
+          <label class="opsi"><input type="radio" name="pg3" value="b"> b. Menolak barang yang tidak diperlukan</label>
+          <label class="opsi"><input type="radio" name="pg3" value="c"> c. Mengomposkan sampah organik</label>
+          <label class="opsi"><input type="radio" name="pg3" value="d"> d. Menggunakan kembali barang</label></div>
+        <div class="soal"><p class="tanya">4. Larva Black Soldier Fly (BSF) digunakan untuk mengolah...</p>
+          <label class="opsi"><input type="radio" name="pg4" value="a"> a. Sampah plastik</label>
+          <label class="opsi"><input type="radio" name="pg4" value="b"> b. Sampah organik</label>
+          <label class="opsi"><input type="radio" name="pg4" value="c"> c. Sampah B3</label>
+          <label class="opsi"><input type="radio" name="pg4" value="d"> d. Sampah elektronik</label></div>
+        <div class="soal"><p class="tanya">5. Model ekonomi yang meminimalkan limbah dengan menjaga produk tetap digunakan selama mungkin disebut...</p>
+          <label class="opsi"><input type="radio" name="pg5" value="a"> a. Ekonomi linier</label>
+          <label class="opsi"><input type="radio" name="pg5" value="b"> b. Ekonomi sirkular</label>
+          <label class="opsi"><input type="radio" name="pg5" value="c"> c. Ekonomi tradisional</label>
+          <label class="opsi"><input type="radio" name="pg5" value="d"> d. Ekonomi pasar bebas</label></div>
+        <div class="soal"><p class="tanya">6. Bank Sampah adalah...</p>
+          <label class="opsi"><input type="radio" name="pg6" value="a"> a. Bank yang hanya menerima uang</label>
+          <label class="opsi"><input type="radio" name="pg6" value="b"> b. Sistem pengelolaan sampah berbasis masyarakat di mana sampah ditabung dan ditukar</label>
+          <label class="opsi"><input type="radio" name="pg6" value="c"> c. Tempat pembuangan akhir sampah</label>
+          <label class="opsi"><input type="radio" name="pg6" value="d"> d. Pabrik daur ulang plastik</label></div>
+        <div class="soal"><p class="tanya">7. TPA modern dengan sistem kedap air, pengolahan lindi, dan penangkapan gas metana disebut...</p>
+          <label class="opsi"><input type="radio" name="pg7" value="a"> a. Open dumping</label>
+          <label class="opsi"><input type="radio" name="pg7" value="b"> b. Sanitary landfill</label>
+          <label class="opsi"><input type="radio" name="pg7" value="c"> c. Incinerator</label>
+          <label class="opsi"><input type="radio" name="pg7" value="d"> d. Composting</label></div>
+        <div class="soal"><p class="tanya">8. Persentase sampah organik dalam komposisi sampah di Indonesia adalah sekitar...</p>
+          <label class="opsi"><input type="radio" name="pg8" value="a"> a. 10%</label>
+          <label class="opsi"><input type="radio" name="pg8" value="b"> b. 25%</label>
+          <label class="opsi"><input type="radio" name="pg8" value="c"> c. 39%</label>
+          <label class="opsi"><input type="radio" name="pg8" value="d"> d. 60%</label></div>
+        <div class="soal"><p class="tanya">9. Ecobrick adalah...</p>
+          <label class="opsi"><input type="radio" name="pg9" value="a"> a. Bata dari tanah liat</label>
+          <label class="opsi"><input type="radio" name="pg9" value="b"> b. Botol plastik yang diisi padat dengan sampah plastik non-daur ulang</label>
+          <label class="opsi"><input type="radio" name="pg9" value="c"> c. Batu bata ramah lingkungan</label>
+          <label class="opsi"><input type="radio" name="pg9" value="d"> d. Kemasan makanan dari daun</label></div>
+        <div class="soal"><p class="tanya">10. QS. Al-A'raf [7]: 31 yang menyebutkan "janganlah berlebih-lebihan" selaras dengan prinsip...</p>
+          <label class="opsi"><input type="radio" name="pg10" value="a"> a. Konsumsi berlebihan</label>
+          <label class="opsi"><input type="radio" name="pg10" value="b"> b. Reduce (mengurangi) dalam 3R</label>
+          <label class="opsi"><input type="radio" name="pg10" value="c"> c. Produksi massal</label>
+          <label class="opsi"><input type="radio" name="pg10" value="d"> d. Eksploitasi sumber daya</label></div>
+      </div>
+
+      <!-- BAGIAN B -->
+      <div class="fieldset">
+        <legend>✍️ Bagian B – Essay (Skor 20/soal)</legend>
+        <div class="soal"><p class="tanya">1. Jelaskan konsep pembangunan berkelanjutan dan tiga pilarnya (ekonomi, sosial, lingkungan)! Mengapa ketiga pilar ini harus seimbang? Berikan contoh konkret dari Indonesia!</p>
+          <textarea name="essay1" id="e1" placeholder="Tulis jawabanmu di sini (minimal 2 kalimat)..."></textarea></div>
+        <div class="soal"><p class="tanya">2. Jelaskan hierarki pengelolaan sampah dari 3R hingga 7R! Mengapa Reduce lebih diutamakan daripada Recycle? Berikan 3 contoh penerapan masing-masing R dalam kehidupan sehari-hari!</p>
+          <textarea name="essay2" id="e2" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">3. Bandingkan ekonomi linier dan ekonomi sirkular! Jelaskan prinsip-prinsip ekonomi sirkular dan berikan contoh penerapannya di Indonesia!</p>
+          <textarea name="essay3" id="e3" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">4. Jelaskan teknologi pengolahan sampah: komposting, biogas, maggot (BSF), dan sanitary landfill! Bandingkan kelebihan dan kekurangan masing-masing teknologi!</p>
+          <textarea name="essay4" id="e4" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+        <div class="soal"><p class="tanya">5. Kaitkan QS. Al-A'raf [7]: 31 (larangan israf) dan HR. Muslim no. 223 (kebersihan sebagian dari iman) dengan pengelolaan sampah! Tuliskan rencana aksi 3R pribadi yang dapat kamu terapkan selama 30 hari!</p>
+          <textarea name="essay5" id="e5" placeholder="Tulis jawabanmu di sini..."></textarea></div>
+      </div>
+
+      <!-- HASIL -->
+      <div class="hasil" id="hasil">
+        <div class="angka" id="skorTotal">0</div>
+        <div class="rincian" id="rincian"></div>
+        <div class="predikat" id="predikat"></div>
+        <div class="feedback" id="feedback"></div>
+      </div>
+      <div class="status-kirim" id="statusKirim"></div>
+
+      <!-- TOMBOL AKSI -->
+      <div class="aksi">
+        <button type="button" class="btn btn-kirim" onclick="kirimDanLihatHasil()">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+        <button type="button" class="btn btn-hijau" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+        <button type="button" class="btn btn-hijau" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+        <button type="button" class="btn btn-kecil" style="background:#fff;border:2px solid var(--hijau-gelap);color:var(--hijau-gelap)" onclick="kirimEmailDosen()">✉️ KIRIM EMAIL DOSEN</button>
+        <button type="reset" class="btn btn-merah" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="footnav">
+    <a href="15.html">← Pertemuan 15: Upaya Pelestarian Lingkungan</a> |
+    <a href="#top">↑ Ke Atas</a> |
+    <a href="17.html">Pertemuan 17: Proyek Aksi Nyata →</a>
+  </div>
+
+</div>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <p>© 2026 Monika Eka Putri, S.Pd. — SMA IT ABI CENTER | 📧 <a href="mailto:monikaekaputri23@gmail.com">monikaekaputri23@gmail.com</a><br>
+    Buku BIOLOGI • Bab 2 – Pertemuan 16 dari 18</p>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   UJI FORMATIF — PENILAIAN OTOMATIS + PENGIRIMAN FORMSUBMIT.CO
+   Email tujuan: monikaekaputri23@gmail.com
+   ============================================================ */
+
+const KUNCI_PG = { pg1:'b', pg2:'c', pg3:'b', pg4:'b', pg5:'b', pg6:'b', pg7:'b', pg8:'c', pg9:'b', pg10:'b' };
+
+const KATA_KUNCI = {
+  e1: ['pembangunan berkelanjutan','sustainable development','ekonomi','sosial','lingkungan','tiga pilar','generasi','kebutuhan','seimbang','indonesia','contoh'],
+  e2: ['3r','5r','7r','reduce','reuse','recycle','refuse','rot','rethink','repair','hierarki','efektif','contoh','kehidupan sehari-hari'],
+  e3: ['ekonomi linier','ekonomi sirkular','circular economy','ambil buat buang','durabilitas','sharing economy','indonesia','contoh','limbah','sumber daya'],
+  e4: ['komposting','biogas','maggot','bsf','black soldier fly','sanitary landfill','teknologi','kelebihan','kekurangan','pengolahan','sampah'],
+  e5: ['al-araf','muslim','israf','kebersihan','iman','3r','rencana aksi','30 hari','reduce','reuse','recycle','kurangi plastik','kompos','bank sampah','khalifah','tadabbur']
+};
+
+function hitungSkor(){
+  let benar = 0, detailPG = [];
+  for (const [q,kunci] of Object.entries(KUNCI_PG)){
+    const sel = document.querySelector(`input[name="${q}"]:checked`);
+    const jawab = sel ? sel.value : '(kosong)';
+    const ok = jawab === kunci;
+    if (ok) benar++;
+    detailPG.push(`${q.replace('pg','Soal ')}: ${ok ? '✔️ benar' : '✘ salah (kunci: '+kunci+')'}`);
+  }
+  const skorA = benar * 10;
+
+  let skorB = 0, detailEssay = [];
+  for (const [id,kw] of Object.entries(KATA_KUNCI)){
+    const teks = (document.getElementById(id).value || '').toLowerCase();
+    const cocok = kw.filter(k => teks.includes(k));
+    const s = Math.min(20, Math.round(20 * cocok.length / Math.max(kw.length,1)));
+    skorB += s;
+    detailEssay.push(`${id.toUpperCase().replace('E','Essay ')}: ${s}/20 — kata kunci terdeteksi: ${cocok.length}/${kw.length}`);
+  }
+
+  const total = Math.round((skorA + skorB) / 2);
+  let predikat;
+  if (total >= 90) predikat = 'A — Sangat Kompeten 🌟';
+  else if (total >= 80) predikat = 'B — Kompeten ✅';
+  else if (total >= 70) predikat = 'C — Cukup (perlu penguatan) 📖';
+  else predikat = 'D — Perlu Remedial 🔁';
+
+  return { skorA, skorB, total, predikat, benar, detailPG, detailEssay };
+}
+
+function validasi(){
+  const peringatan = document.getElementById('peringatan');
+  const pesan = [];
+  const nama = document.getElementById('nama').value.trim();
+  const nis = document.getElementById('nis').value.trim();
+  const kelas = document.getElementById('kelas').value;
+  const tanggal = document.getElementById('tanggal').value;
+  if (!nama) pesan.push('Nama Lengkap belum diisi.');
+  if (!nis) pesan.push('NIS/NISN belum diisi.');
+  if (!kelas) pesan.push('Kelas belum dipilih.');
+  if (!tanggal) pesan.push('Tanggal Ujian belum diisi.');
+  for (let i=1;i<=10;i++){ if(!document.querySelector(`input[name="pg${i}"]:checked`)) pesan.push(`Soal PG ${i} belum dijawab.`); }
+  for (let i=1;i<=5;i++){ if((document.getElementById('e'+i).value||'').trim().length < 15) pesan.push(`Essay ${i} belum dijawab (minimal 15 karakter).`); }
+
+  if (pesan.length){
+    peringatan.style.display = 'block';
+    peringatan.innerHTML = '⚠️ Mohon lengkapi data dan jawaban terlebih dahulu!<br>' + pesan.map(p=>'• '+p).join('<br>');
+    peringatan.scrollIntoView({behavior:'smooth', block:'center'});
+    return false;
+  }
+  peringatan.style.display = 'none';
+  return true;
+}
+
+function tampilkanHasil(h){
+  const box = document.getElementById('hasil');
+  box.style.display = 'block';
+  document.getElementById('skorTotal').textContent = h.total;
+  document.getElementById('rincian').innerHTML =
+    `Bagian A (PG): <strong>${h.benar}/10 benar → ${h.skorA}/100</strong> &nbsp;|&nbsp; Bagian B (Essay): <strong>${h.skorB}/100</strong> &nbsp;|&nbsp; Skor Total: <strong>${h.total}/100</strong>`;
+  document.getElementById('predikat').textContent = h.predikat;
+  document.getElementById('feedback').innerHTML =
+    '<strong>📌 Rincian Penilaian:</strong><br>' +
+    h.detailPG.join('<br>') + '<br><br>' + h.detailEssay.join('<br>') +
+    '<br><em>Catatan: skor essay berbasis kata kunci; guru akan memverifikasi ulang jawaban Anda.</em>';
+  box.scrollIntoView({behavior:'smooth', block:'center'});
+}
+
+function siapkanDataTersembunyi(h){
+  document.getElementById('skorAHidden').value = h.skorA;
+  document.getElementById('skorBHidden').value = h.skorB;
+  document.getElementById('skorTotalHidden').value = h.total;
+  document.getElementById('predikatHidden').value = h.predikat;
+  document.getElementById('subjekEmail').value =
+    `Hasil Uji Formatif 16 — ${document.getElementById('nama').value} (${document.getElementById('kelas').value}) — Skor ${h.total}/100`;
+}
+
+function status(msg, ok){
+  const s = document.getElementById('statusKirim');
+  s.style.display = 'block';
+  s.className = 'status-kirim ' + (ok ? 'sukses' : 'gagal');
+  s.innerHTML = msg;
+}
+
+async function kirimDanLihatHasil(){
+  if (!validasi()) return;
+  const h = hitungSkor();
+  tampilkanHasil(h);
+  siapkanDataTersembunyi(h);
+
+  const form = document.getElementById('formUji');
+  const fd = new FormData(form);
+  status('⏳ Mengirim jawaban ke email guru…', true);
+  try {
+    const res = await fetch('https://formsubmit.co/ajax/monikaekaputri23@gmail.com', {
+      method: 'POST', body: fd
+    });
+    const data = await res.json();
+    if (data.success === 'true' || data.success === true) {
+      status('✅ Jawaban berhasil dikirim ke <strong>monikaekaputri23@gmail.com</strong>. Skor Anda telah tersimpan di atas.', true);
+    } else {
+      throw new Error(data.message || 'Gagal');
+    }
+  } catch (err) {
+    status('⚠️ Pengiriman otomatis gagal ('+err.message+'). Skor tetap tampil di layar. Silakan gunakan tombol <strong>KIRIM EMAIL DOSEN</strong> sebagai alternatif.', false);
+  }
+}
+
+function kirimEmailDosen(){
+  if (!validasi()) return;
+  const h = hitungSkor();
+  tampilkanHasil(h);
+  siapkanDataTersembunyi(h);
+  document.getElementById('formUji').submit();
+}
+
+function unduhPDF(){
+  if (!validasi()) return;
+  const h = hitungSkor(); tampilkanHasil(h);
+  setTimeout(() => window.print(), 300);
+}
+
+function unduhSkor(){
+  if (!validasi()) return;
+  const h = hitungSkor(); tampilkanHasil(h);
+  const w = window.open('', '_blank');
+  w.document.write(`<!DOCTYPE html><html><head><title>Skor Uji Formatif 16</title>
+    <style>body{font-family:Segoe UI,Arial;padding:40px;color:#1f2937}
+    .box{border:2px solid #16a34a;border-radius:12px;padding:28px;max-width:640px;margin:auto}
+    h1{color:#14532d;font-size:1.3rem} .skor{font-size:2.6rem;font-weight:800;color:#14532d}
+    table{width:100%;border-collapse:collapse;margin-top:14px} td,th{border:1px solid #d1d5db;padding:8px;font-size:.9rem;text-align:left}</style>
+    </head><body><div class="box">
+    <h1>📊 Skor Uji Formatif — Pertemuan 16: Pengelolaan Lingkungan Berkelanjutan dan 3R</h1>
+    <p>Buku BIOLOGI — Monika Eka Putri, S.Pd. | SMA IT ABI CENTER</p>
+    <table>
+      <tr><th>Nama</th><td>${document.getElementById('nama').value}</td></tr>
+      <tr><th>NIS/NISN</th><td>${document.getElementById('nis').value}</td></tr>
+      <tr><th>Kelas</th><td>${document.getElementById('kelas').value}</td></tr>
+      <tr><th>Tanggal</th><td>${document.getElementById('tanggal').value}</td></tr>
+      <tr><th>Bagian A (PG)</th><td>${h.skorA}/100</td></tr>
+      <tr><th>Bagian B (Essay)</th><td>${h.skorB}/100</td></tr>
+      <tr><th>Skor Total</th><td class="skor">${h.total}/100</td></tr>
+      <tr><th>Predikat</th><td>${h.predikat}</td></tr>
+    </table>
+    <p style="margin-top:18px;font-size:.8rem;color:#6b7280">Dokumen ini dihasilkan otomatis oleh sistem uji formatif e-book BIOLOGI. Simpan sebagai PDF melalui menu cetak browser (Ctrl/Cmd + P).</p>
+    </div><script>window.print()</script></body></html>`);
+  w.document.close();
+}
+
+function mulaiUlang(){
+  document.getElementById('hasil').style.display = 'none';
+  document.getElementById('statusKirim').style.display = 'none';
+  document.getElementById('peringatan').style.display = 'none';
+  document.querySelectorAll('.opsi.terpilih').forEach(o=>o.classList.remove('terpilih'));
+}
+
+document.querySelectorAll('.opsi input[type=radio]').forEach(r=>{
+  r.addEventListener('change', ()=>{
+    r.closest('.soal').querySelectorAll('.opsi').forEach(o=>o.classList.remove('terpilih'));
+    r.closest('.opsi').classList.add('terpilih');
+  });
+});
+</script>
+
+</body>
+</html>
